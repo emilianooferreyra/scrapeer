@@ -18,16 +18,18 @@ export function Ambient({ covers }: { covers: string[] }) {
     return () => clearInterval(timer);
   }, [count, covers]);
 
-  // Two layers: the current cover and the previous one fading out under it.
-  const current = covers[index % Math.max(count, 1)];
-  const previous = count > 1 ? covers[(index - 1 + count) % count] : undefined;
-
+  // Every cover stays mounted (and so loaded); only .on moves, which runs the fade.
   return (
     <div className={styles.ambient} aria-hidden="true">
-      {previous ? <img key={previous + ':prev'} className={styles.layer} src={previous} alt="" /> : null}
-      {current ? (
-        <img key={current} className={`${styles.layer} ${styles.on}`} src={current} alt="" />
-      ) : null}
+      {covers.map((cover, i) => (
+        <img
+          key={cover}
+          className={`${styles.layer} ${i === index % Math.max(count, 1) ? styles.on : ''}`}
+          src={cover}
+          alt=""
+          loading={i === 0 ? 'eager' : 'lazy'}
+        />
+      ))}
     </div>
   );
 }

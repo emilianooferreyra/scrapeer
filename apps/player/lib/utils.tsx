@@ -17,20 +17,3 @@ export function formatDuration(durationInSeconds: number) {
 
   return `${minutes}:${formattedSeconds}`;
 }
-
-export function highlightText(text: string, query: string | undefined) {
-  if (!query) return text;
-  // The query is user text: escape it so characters like ( or [ match literally.
-  const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const parts = text.split(new RegExp(`(${escaped})`, 'gi'));
-
-  return parts.map((part, i) =>
-    part.toLowerCase() === query.toLowerCase() ? (
-      <mark key={i} className="bg-yellow-200 text-black">
-        {part}
-      </mark>
-    ) : (
-      part
-    )
-  );
-}

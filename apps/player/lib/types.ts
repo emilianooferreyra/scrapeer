@@ -12,7 +12,7 @@ export type Song = {
   isrcs: string[];
 };
 
-/** A resolved link in the sidebar: an album, or a single recording. */
+/** A resolved link in the library: an album, or a single recording. */
 export type Playlist = {
   id: string;
   name: string;

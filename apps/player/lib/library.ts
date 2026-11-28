@@ -107,16 +107,6 @@ export function getExport(id: string, format: ExportFormat): ExportFile | null {
   return entry ? exportResource(entry.resource, format) : null;
 }
 
-export async function getSongs(query?: string): Promise<Song[]> {
-  await connection();
-  const songs = [...library.values()].reverse().flatMap(({ playlist }) => playlist.songs);
-  const needle = query?.trim().toLowerCase();
-  if (!needle) return songs;
-  return songs.filter((song) =>
-    [song.name, song.artist, song.album].some((field) => field.toLowerCase().includes(needle))
-  );
-}
-
 /** A song already in the library; the YouTube search only runs for these. */
 export function findSong(id: string): Song | null {
   for (const { playlist } of library.values()) {

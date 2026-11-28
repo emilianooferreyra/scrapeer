@@ -32,16 +32,14 @@ function RecentCard({ playlist, eyebrow }: { playlist: Playlist; eyebrow: string
             </Link>
           </h3>
           <p>{playlist.artist}</p>
-          {playlist.kind === 'album' ? (
-            <div className={styles.acts}>
-              <a className={styles.pill} href={exportHref(playlist.id, 'csv')} download>
-                CSV
-              </a>
-              <a className={styles.pill} href={exportHref(playlist.id, 'json')} download>
-                JSON
-              </a>
-            </div>
-          ) : null}
+          <div className={styles.acts}>
+            <a className={styles.pill} href={exportHref(playlist.id, 'csv')} download>
+              CSV
+            </a>
+            <a className={styles.pill} href={exportHref(playlist.id, 'json')} download>
+              JSON
+            </a>
+          </div>
         </div>
         <Cover id={playlist.id} src={playlist.coverUrl} className={styles.cardCover} />
       </div>

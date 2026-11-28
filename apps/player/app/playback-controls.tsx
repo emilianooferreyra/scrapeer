@@ -334,7 +334,7 @@ export function PlaybackControls() {
   }, [currentTrack]);
 
   return (
-    <div className={`${styles.dock} ${currentTrack ? styles.open : ''}`} aria-hidden={currentTrack ? undefined : true}>
+    <div className={`${styles.dock} ${currentTrack ? styles.open : ''}`} inert={!currentTrack}>
       <div className={styles.inner}>
         <TrackInfo />
         <div className="flex flex-col items-center w-1/3">

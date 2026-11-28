@@ -3,12 +3,8 @@
 import { useState } from 'react';
 import type { Suggestion } from '@/lib/suggestions';
 import { releaseUrl } from '@/lib/suggestions';
+import { isMusicBrainzLink } from '@/lib/links';
 import styles from './paste-box.module.css';
-
-function isMusicBrainz(value: string): boolean {
-  const url = URL.parse(value.trim());
-  return url !== null && url.hostname.replace(/^www\./, '') === 'musicbrainz.org';
-}
 
 /** The paste field; /resolve resolves the link and shows the CLI's error line if it fails. */
 export function PasteBox({ examples }: { examples: Suggestion[] }) {
@@ -33,7 +29,7 @@ export function PasteBox({ examples }: { examples: Suggestion[] }) {
         </button>
       </form>
       <div className={styles.hint} aria-live="polite">
-        {isMusicBrainz(value) ? (
+        {isMusicBrainzLink(value) ? (
           <>
             <span className={styles.chip}>MusicBrainz</span>
             <span>link detectado</span>
