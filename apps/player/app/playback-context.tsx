@@ -14,7 +14,8 @@ import type { YouTubeAnswer } from '@/app/api/youtube/route';
 import type { Song } from '@/lib/types';
 import { YouTubeMedia } from '@/lib/youtube-media';
 
-type Panel = 'sidebar' | 'tracklist';
+/** Panels that take j/k navigation; the sidebar that also used h/l is gone. */
+type Panel = 'tracklist';
 
 /** Where the selected track's audio stands: searched on click, then played on YouTube. */
 export type TrackStatus =
@@ -48,16 +49,23 @@ type PlaybackContextType = {
   handleKeyNavigation: (e: React.KeyboardEvent, panel: Panel) => void;
 };
 
+/** Where a key press is text input, so global shortcuts must leave it alone. */
+function isTyping(target: EventTarget | null): boolean {
+  return (
+    target instanceof HTMLElement &&
+    (target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName))
+  );
+}
+
 const PlaybackContext = createContext<PlaybackContextType | undefined>(
   undefined
 );
 
 function useKeyboardNavigation() {
-  const [activePanel, setActivePanel] = useState<Panel>('sidebar');
+  const [activePanel, setActivePanel] = useState<Panel>('tracklist');
   const panelRefs = useRef<
     Record<Panel, React.RefObject<HTMLElement | null> | null>
   >({
-    sidebar: null,
     tracklist: null,
   });
 
@@ -90,28 +98,6 @@ function useKeyboardNavigation() {
           e.preventDefault();
           const prevIndex = (currentIndex - 1 + items.length) % items.length;
           (items[prevIndex] as HTMLElement).focus();
-          break;
-        case 'h':
-          if (panel === 'tracklist') {
-            e.preventDefault();
-            setActivePanel('sidebar');
-            const sidebarFirstItem =
-              panelRefs.current.sidebar?.current?.querySelector(
-                '[tabindex="0"]'
-              ) as HTMLElement | null;
-            sidebarFirstItem?.focus();
-          }
-          break;
-        case 'l':
-          if (panel === 'sidebar') {
-            e.preventDefault();
-            setActivePanel('tracklist');
-            const tracklistFirstItem =
-              panelRefs.current.tracklist?.current?.querySelector(
-                '[tabindex="0"]'
-              ) as HTMLElement | null;
-            tracklistFirstItem?.focus();
-          }
           break;
       }
     },
@@ -228,12 +214,13 @@ export function PlaybackProvider({ children }: { children: ReactNode }) {
       if (e.key === ' ' && e.target === document.body) {
         e.preventDefault();
         togglePlayPause();
-      } else if (e.key === '/') {
-        e.preventDefault();
-        const searchInput = document.querySelector(
-          'input[type="search"]'
-        ) as HTMLInputElement | null;
-        searchInput?.focus();
+      } else if (e.key === '/' && !isTyping(e.target)) {
+        // "/" jumps to the paste box, but never while typing: links are full of slashes.
+        const pasteBox = document.getElementById('paste-url');
+        if (pasteBox) {
+          e.preventDefault();
+          pasteBox.focus();
+        }
       }
     };
 

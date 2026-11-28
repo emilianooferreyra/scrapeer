@@ -1,0 +1,97 @@
+.dock {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  background: rgb(16 13 19 / 0.86);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid var(--sc-line);
+  transform: translateY(110%);
+  transition: transform 0.35s ease;
+}
+
+.open {
+  transform: none;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 72px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+.card {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 86px);
+  z-index: 30;
+  width: 232px;
+  padding: 16px;
+  border-radius: 16px;
+  background: rgb(20 17 23 / 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--sc-line);
+  box-shadow: 0 24px 60px rgb(0 0 0 / 0.5);
+  display: grid;
+  gap: 8px;
+}
+
+/* YouTube asks for a visible player of at least 200 x 200 px. */
+.player {
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+}
+
+.eyebrow {
+  font-family: var(--sc-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sc-muted);
+}
+
+.status {
+  font-size: 12px;
+  color: var(--sc-muted);
+}
+
+.links {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--sc-muted);
+}
+
+.links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.links a:hover {
+  color: var(--sc-fg);
+}
+
+@media (max-width: 767px) {
+  .card {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dock {
+    transition: none;
+  }
+}

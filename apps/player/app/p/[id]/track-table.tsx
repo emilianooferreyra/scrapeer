@@ -2,47 +2,17 @@
 
 import { usePlayback } from '@/app/playback-context';
 import type { Song } from '@/lib/types';
-import { formatDuration, highlightText } from '@/lib/utils';
-import { useRef, useEffect, useState } from 'react';
-import { Button } from '@/components/ui/button';
-import { MoreHorizontal, Play, Pause } from 'lucide-react';
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu';
-import Image from 'next/image';
+import { formatDuration } from '@/lib/utils';
+import { useEffect, useRef } from 'react';
+import styles from './track-table.module.css';
 
-function TrackRow({
-  track,
-  index,
-  query,
-  isSelected,
-  onSelect,
-}: {
-  track: Song;
-  index: number;
-  query?: string;
-  isSelected: boolean;
-  onSelect: () => void;
-}) {
-  let {
-    currentTrack,
-    playTrack,
-    togglePlayPause,
-    isPlaying,
-    setActivePanel,
-    handleKeyNavigation,
-  } = usePlayback();
+function TrackRow({ track, index, albumArtist }: { track: Song; index: number; albumArtist: string }) {
+  const { currentTrack, playTrack, togglePlayPause, isPlaying, setActivePanel, handleKeyNavigation } =
+    usePlayback();
+  const isCurrentTrack = currentTrack?.id === track.id;
 
-  let [isFocused, setIsFocused] = useState(false);
-  let isCurrentTrack = currentTrack?.id === track.id;
-
-  function onClickTrackRow(e: React.MouseEvent) {
-    e.preventDefault();
+  function activate() {
     setActivePanel('tracklist');
-    onSelect();
     if (isCurrentTrack) {
       togglePlayPause();
     } else {
@@ -50,121 +20,59 @@ function TrackRow({
     }
   }
 
-  function onKeyDownTrackRow(e: React.KeyboardEvent<HTMLTableRowElement>) {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault();
-      onSelect();
-      if (isCurrentTrack) {
-        togglePlayPause();
-      } else {
-        playTrack(track);
-      }
-    } else {
-      handleKeyNavigation(e, 'tracklist');
-    }
-  }
-
   return (
     <tr
-      className={`group cursor-pointer hover:bg-[#1A1A1A] select-none relative ${
-        isCurrentTrack ? 'bg-[#1A1A1A]' : ''
-      } ${
-        // An outline on the row itself: a <div> inside <tr> is invalid HTML and breaks hydration.
-        isSelected || isFocused ? 'outline outline-1 -outline-offset-1 outline-[#1e3a8a]' : ''
-      }`}
+      className={`${styles.row} ${isCurrentTrack ? styles.current : ''}`}
       tabIndex={0}
-      onClick={onClickTrackRow}
-      onKeyDown={onKeyDownTrackRow}
-      onFocus={() => setIsFocused(true)}
-      onBlur={() => setIsFocused(false)}
+      aria-current={isCurrentTrack ? 'true' : undefined}
+      onClick={(e) => {
+        e.preventDefault();
+        activate();
+      }}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          activate();
+        } else {
+          handleKeyNavigation(e, 'tracklist');
+        }
+      }}
     >
-      <td className="py-[2px] pl-3 pr-2 tabular-nums w-10 text-center">
+      <td className={styles.num}>
         {isCurrentTrack && isPlaying ? (
-          <div className="flex items-end justify-center space-x-[2px] size-[0.65rem] mx-auto">
-            <div className="w-1 bg-neutral-600 animate-now-playing-1"></div>
-            <div className="w-1 bg-neutral-600 animate-now-playing-2 [animation-delay:0.2s]"></div>
-            <div className="w-1 bg-neutral-600 animate-now-playing-3 [animation-delay:0.4s]"></div>
-          </div>
+          <span className={styles.bars} aria-label="Playing">
+            <i />
+            <i />
+            <i />
+          </span>
         ) : (
-          <span className="text-gray-400">{index + 1}</span>
+          <>
+            <span className={styles.index}>{index + 1}</span>
+            <span className={styles.playIcon} aria-hidden="true">
+              ▶
+            </span>
+          </>
         )}
       </td>
-      <td className="py-[2px] px-2">
-        <div className="flex items-center">
-          <div className="relative size-5 mr-2">
-            <Image
-              src={track.imageUrl || '/placeholder.svg'}
-              alt={`${track.album || track.name} cover`}
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="font-medium truncate max-w-[180px] sm:max-w-[200px] text-[#d1d5db]">
-            {highlightText(track.name, query)}
-            <span className="sm:hidden text-gray-400 ml-1">
-              • {highlightText(track.artist, query)}
-            </span>
-          </div>
-        </div>
+      <td>
+        <div className={styles.name}>{track.name}</div>
+        {track.artist && track.artist !== albumArtist ? <div className={styles.artist}>{track.artist}</div> : null}
       </td>
-      <td className="py-[2px] px-2 hidden sm:table-cell text-[#d1d5db] max-w-40 truncate">
-        {highlightText(track.artist, query)}
+      <td className={styles.isrc}>{track.isrcs.length > 0 ? `${track.isrcs.length} ISRC` : '—'}</td>
+      <td>
+        <span className={styles.src} title="MusicBrainz">
+          <i />
+          MB
+        </span>
       </td>
-      <td className="py-[2px] px-2 hidden md:table-cell text-[#d1d5db]">
-        {highlightText(track.album, query)}
-      </td>
-      <td className="py-[2px] px-2 tabular-nums text-[#d1d5db]">
-        {formatDuration(track.duration)}
-      </td>
-      <td className="py-[2px] px-2">
-        <div className="opacity-0 group-hover:opacity-100 transition-opacity">
-          <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-              <Button
-                variant="ghost"
-                size="icon"
-                className="h-5 w-5 text-gray-400 hover:text-white focus:text-white"
-              >
-                <MoreHorizontal className="size-4" />
-                <span className="sr-only">Track options</span>
-              </Button>
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end" className="w-48">
-              <DropdownMenuItem
-                className="text-xs"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  if (isCurrentTrack) {
-                    togglePlayPause();
-                  } else {
-                    playTrack(track);
-                  }
-                }}
-              >
-                {isCurrentTrack && isPlaying ? (
-                  <>
-                    <Pause className="mr-2 size-3 stroke-[1.5]" />
-                    Pause
-                  </>
-                ) : (
-                  <>
-                    <Play className="mr-2 size-3 stroke-[1.5]" />
-                    Play
-                  </>
-                )}
-              </DropdownMenuItem>
-            </DropdownMenuContent>
-          </DropdownMenu>
-        </div>
-      </td>
+      <td className={`${styles.dur}`}>{track.duration ? formatDuration(track.duration) : '—'}</td>
     </tr>
   );
 }
 
-export function TrackTable({ songs, query }: { songs: Song[]; query?: string }) {
-  let tableRef = useRef<HTMLTableElement>(null);
-  let { registerPanelRef, setActivePanel, setPlaylist } = usePlayback();
-  const [selectedTrackId, setSelectedTrackId] = useState<string | null>(null);
+export function TrackTable({ songs, albumArtist = '' }: { songs: Song[]; albumArtist?: string }) {
+  const tableRef = useRef<HTMLTableElement>(null);
+  const { registerPanelRef, setActivePanel, setPlaylist } = usePlayback();
 
   useEffect(() => {
     registerPanelRef('tracklist', tableRef);
@@ -175,31 +83,19 @@ export function TrackTable({ songs, query }: { songs: Song[]; query?: string }) 
   }, [songs, setPlaylist]);
 
   return (
-    <table
-      ref={tableRef}
-      className="w-full text-xs"
-      onClick={() => setActivePanel('tracklist')}
-    >
-      <thead className="sticky top-0 bg-[#0A0A0A] z-10 border-b border-[#282828]">
-        <tr className="text-left text-gray-400">
-          <th className="py-2 pl-3 pr-2 font-medium w-10">#</th>
-          <th className="py-2 px-2 font-medium">Title</th>
-          <th className="py-2 px-2 font-medium hidden sm:table-cell">Artist</th>
-          <th className="py-2 px-2 font-medium hidden md:table-cell">Album</th>
-          <th className="py-2 px-2 font-medium">Duration</th>
-          <th className="py-2 px-2 font-medium w-8"></th>
+    <table ref={tableRef} className={styles.table} onClick={() => setActivePanel('tracklist')}>
+      <thead>
+        <tr>
+          <th className={styles.num}>#</th>
+          <th>Título</th>
+          <th>ISRC</th>
+          <th>Fuente</th>
+          <th className={styles.dur}>Dur.</th>
         </tr>
       </thead>
-      <tbody className="mt-[1px]">
-        {songs.map((track: Song, index: number) => (
-          <TrackRow
-            key={track.id}
-            track={track}
-            index={index}
-            query={query}
-            isSelected={selectedTrackId === track.id}
-            onSelect={() => setSelectedTrackId(track.id)}
-          />
+      <tbody>
+        {songs.map((track, index) => (
+          <TrackRow key={track.id} track={track} index={index} albumArtist={albumArtist} />
         ))}
       </tbody>
     </table>

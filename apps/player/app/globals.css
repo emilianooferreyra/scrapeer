@@ -69,7 +69,69 @@
   }
 }
 
+/* scrapeer tokens: one dark look; the ambient cover art sits behind everything. */
+:root {
+  --sc-bg: #0e0c10;
+  --sc-fg: #f4f0f5;
+  --sc-muted: #a69fab;
+  --sc-line: rgba(255, 255, 255, 0.09);
+  --sc-surface: rgba(255, 255, 255, 0.06);
+  --sc-surface-hi: rgba(255, 255, 255, 0.11);
+  --sc-accent: #ff5a72;
+  --sc-on-accent: #140a0d;
+  --sc-danger: #ff8a8a;
+  --sc-ok: #5ee39a;
+  --sc-display: var(--font-display), 'Arial Narrow', sans-serif;
+  --sc-body: var(--font-body), system-ui, sans-serif;
+  --sc-mono: var(--font-mono), ui-monospace, monospace;
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: var(--sc-bg);
+  color: var(--sc-fg);
+}
+
+body {
+  font-family: var(--sc-body);
+}
+
+:focus-visible {
+  outline: 2px solid var(--sc-accent);
+  outline-offset: 2px;
+}
+
 /* There's custom focus styles for the TrackTable */
 tr:focus {
   outline: none;
+}
+
+/* View Transitions: the cover morphs between Inicio and the album; pages crossfade. */
+::view-transition-group(.morph) {
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+::view-transition-image-pair(.morph) {
+  animation-name: via-blur;
+}
+
+@keyframes via-blur {
+  30% {
+    filter: blur(3px);
+  }
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 220ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
 }
