@@ -2,16 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import { usePlayback, type TrackStatus } from './playback-context';
-import { formatDuration } from '@/lib/utils';
-
-function Field({ label, value }: { label: string; value: string }) {
-  return (
-    <div className="space-y-1">
-      <p className="text-xs text-muted-foreground">{label}</p>
-      <p className="text-xs truncate">{value || '-'}</p>
-    </div>
-  );
-}
+import styles from './dock.module.css';
 
 function statusText(status: TrackStatus): string | null {
   switch (status.kind) {
@@ -28,7 +19,7 @@ function statusText(status: TrackStatus): string | null {
   }
 }
 
-/** The YouTube player (visible, as YouTube requires) and the selected track's data. */
+/** The YouTube player (visible, as YouTube requires) and where the track came from. */
 export function NowPlaying() {
   const { currentTrack, audioRef, trackStatus } = usePlayback();
   const playerRef = useRef<HTMLDivElement>(null);
@@ -51,39 +42,22 @@ export function NowPlaying() {
 
   const status = statusText(trackStatus);
 
+  // A floating card above the dock: the YouTube player must stay visible while it plays.
   return (
-    <div className="hidden md:flex flex-col w-56 p-3 bg-[#121212] overflow-auto">
-      <h2 className="mb-3 text-sm font-semibold text-gray-200">Now Playing</h2>
-      <div ref={playerRef} className="w-full aspect-square mb-2 bg-black" />
-      {status ? <p className="mb-2 text-xs text-gray-400">{status}</p> : null}
-      <div className="w-full space-y-2">
-        <Field label="Title" value={currentTrack.name} />
-        <Field label="Artist" value={currentTrack.artist} />
-        <Field label="Album" value={currentTrack.album} />
-        <Field
-          label="Duration"
-          value={currentTrack.duration ? formatDuration(currentTrack.duration) : ''}
-        />
-        <Field label="ISRC" value={currentTrack.isrcs.join(', ')} />
-        <a
-          href={currentTrack.sourceUrl}
-          target="_blank"
-          rel="noreferrer"
-          className="block text-xs text-gray-400 underline hover:text-white"
-        >
-          Open in MusicBrainz
+    <aside className={styles.card} aria-label="Now playing">
+      <div className={styles.eyebrow}>Sonando · YouTube</div>
+      <div ref={playerRef} className={styles.player} />
+      {status ? <p className={styles.status}>{status}</p> : null}
+      <div className={styles.links}>
+        <a href={currentTrack.sourceUrl} target="_blank" rel="noreferrer">
+          MusicBrainz
         </a>
         {trackStatus.kind === 'ready' ? (
-          <a
-            href={trackStatus.match.url}
-            target="_blank"
-            rel="noreferrer"
-            className="block text-xs text-gray-400 underline hover:text-white"
-          >
-            Open on YouTube
+          <a href={trackStatus.match.url} target="_blank" rel="noreferrer">
+            YouTube
           </a>
         ) : null}
       </div>
-    </div>
+    </aside>
   );
 }

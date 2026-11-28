@@ -12,6 +12,7 @@ import {
   VolumeX,
 } from 'lucide-react';
 import { usePlayback } from '@/app/playback-context';
+import styles from './dock.module.css';
 
 export function TrackInfo() {
   let { currentTrack } = usePlayback();
@@ -23,7 +24,7 @@ export function TrackInfo() {
           <img
             src={currentTrack.imageUrl || '/placeholder.svg'}
             alt="Now playing"
-            className="w-10 h-10 object-cover"
+            className="w-11 h-11 object-cover rounded-md"
           />
           <div className="flex-shrink min-w-0">
             <div className="text-sm font-medium truncate max-w-[120px] sm:max-w-[200px] text-gray-200">
@@ -124,7 +125,7 @@ export function ProgressBar() {
         onClick={handleProgressChange}
       >
         <div
-          className="absolute top-0 left-0 h-full bg-white rounded-full"
+          className="absolute top-0 left-0 h-full bg-[var(--sc-accent)] rounded-full"
           style={{
             width: `${(currentTime / duration) * 100}%`,
           }}
@@ -327,15 +328,22 @@ export function PlaybackControls() {
     setCurrentTime,
   ]);
 
+  // The dock appears with the first track; pages leave room for it (body.docked).
+  useEffect(() => {
+    document.body.classList.toggle('docked', currentTrack !== null);
+  }, [currentTrack]);
+
   return (
-    <div className="fixed bottom-0 left-0 right-0 flex items-center justify-between p-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] bg-[#181818] border-t border-[#282828]">
-      <TrackInfo />
-      <div className="flex flex-col items-center w-1/3">
-        <PlaybackButtons />
-        <ProgressBar />
-      </div>
-      <div className="flex items-center justify-end space-x-2 w-1/3">
-        <Volume />
+    <div className={`${styles.dock} ${currentTrack ? styles.open : ''}`} aria-hidden={currentTrack ? undefined : true}>
+      <div className={styles.inner}>
+        <TrackInfo />
+        <div className="flex flex-col items-center w-1/3">
+          <PlaybackButtons />
+          <ProgressBar />
+        </div>
+        <div className="flex items-center justify-end space-x-2 w-1/3">
+          <Volume />
+        </div>
       </div>
     </div>
   );

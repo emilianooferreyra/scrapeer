@@ -1,17 +1,15 @@
 import './globals.css';
 import type { Metadata, Viewport } from 'next';
-import { Inter } from 'next/font/google';
 import { Suspense } from 'react';
 import { NowPlaying } from './now-playing';
 import { PlaybackProvider } from './playback-context';
-import { getPlaylists } from '@/lib/library';
-import { OptimisticPlaylists } from './optimistic-playlists';
-import { PlaylistProvider } from './hooks/use-playlist';
 import { PlaybackControls } from './playback-controls';
+import { TopNav } from './top-nav';
+import { body, display, mono } from './fonts';
 
 export const metadata: Metadata = {
-  title: 'Next.js Music Player',
-  description: 'A music player built with Next.js.',
+  title: 'scrapeer',
+  description: 'Paste a music link, get one clean table with provenance.',
 };
 
 export const viewport: Viewport = {
@@ -19,28 +17,21 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 1,
   viewportFit: 'cover',
-  themeColor: '#0A0A0A',
+  themeColor: '#0e0c10',
 };
 
-const inter = Inter({ subsets: ['latin'] });
-
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  const playlistsPromise = getPlaylists();
-
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={inter.className}>
-      <body className="dark flex flex-col md:flex-row h-[100dvh] text-gray-200 bg-[#0A0A0A]">
+    <html lang="es" className={`${display.variable} ${body.variable} ${mono.variable}`}>
+      <body className="dark min-h-[100dvh]">
         <PlaybackProvider>
-          <Suspense fallback={null}>
-            <PlaylistProvider playlistsPromise={playlistsPromise}>
-              <OptimisticPlaylists />
-              {children}
-            </PlaylistProvider>
+          {/* usePathname is request data: under Cache Components it needs its own boundary. */}
+          <Suspense fallback={<div className="h-[61px]" />}>
+            <TopNav />
           </Suspense>
+          <main className="relative z-[1] pb-32">
+            <Suspense fallback={null}>{children}</Suspense>
+          </main>
           <NowPlaying />
           <PlaybackControls />
         </PlaybackProvider>

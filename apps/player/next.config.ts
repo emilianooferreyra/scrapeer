@@ -11,6 +11,8 @@ try {
 
 const nextConfig: NextConfig = {
   cacheComponents: true,
+  // React <ViewTransition>: album covers morph between Inicio and the album page.
+  experimental: { viewTransition: true },
   reactCompiler: true,
   // @scrapeer/core ships TypeScript source; Next compiles it with the app.
   transpilePackages: ['@scrapeer/core'],

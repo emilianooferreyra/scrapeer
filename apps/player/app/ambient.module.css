@@ -1,0 +1,36 @@
+.ambient {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.layer {
+  position: absolute;
+  inset: -10%;
+  width: 120%;
+  height: 120%;
+  max-width: none;
+  object-fit: cover;
+  filter: blur(90px) saturate(1.7) brightness(0.38);
+  opacity: 0;
+  transition: opacity 1.6s ease;
+}
+
+.on {
+  opacity: 1;
+}
+
+.ambient::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(14 12 16 / 0.25) 0%, rgb(14 12 16 / 0.7) 55%, var(--sc-bg) 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .layer {
+    transition: none;
+  }
+}

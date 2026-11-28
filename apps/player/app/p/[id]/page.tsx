@@ -1,18 +1,14 @@
-import { Button } from '@/components/ui/button';
-import { ScrollArea, ScrollBar } from '@/components/ui/scroll-area';
-import { ChevronLeft, ChevronRight, Shuffle } from 'lucide-react';
-import { TrackTable } from './track-table';
-import { getPlaylistWithSongs } from '@/lib/library';
-import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { ViewTransition } from 'react';
+import { getPlaylistWithSongs } from '@/lib/library';
 import { formatDuration } from '@/lib/utils';
-import { CoverImage } from './cover-image';
+import { Ambient } from '@/app/ambient';
+import { TrackTable } from './track-table';
+import { PlayAll } from './play-all';
+import styles from './album.module.css';
 
-export default async function PlaylistPage({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
+export default async function PlaylistPage({ params }: { params: Promise<{ id: string }> }) {
   const id = (await params).id;
   const playlist = await getPlaylistWithSongs(id);
 
@@ -20,71 +16,72 @@ export default async function PlaylistPage({
     notFound();
   }
 
+  const exportHref = (format: 'csv' | 'json') =>
+    `/p/${encodeURIComponent(playlist.id)}/export?format=${format}`;
+  const minutes = Math.round(playlist.duration / 60);
+  const tracks = `${playlist.trackCount} ${playlist.trackCount === 1 ? 'track' : 'tracks'}`;
+
   return (
-    <div className="flex-1 flex flex-col overflow-hidden bg-[#0A0A0A] pb-[69px]">
-      <div className="flex items-center justify-between p-3 bg-[#0A0A0A]">
-        <div className="flex items-center space-x-1">
-          <Link href="/" passHref>
-            <Button variant="ghost" size="icon" className="h-7 w-7">
-              <ChevronLeft className="w-4 h-4" />
-            </Button>
-          </Link>
-          <Button variant="ghost" size="icon" className="h-7 w-7" disabled>
-            <ChevronRight className="w-4 h-4" />
-          </Button>
-          <span className="text-sm">{playlist.name}</span>
-        </div>
-        <div className="flex items-center space-x-2">
-          <Button
-            variant="secondary"
-            className="h-7 text-xs bg-[#282828] hover:bg-[#3E3E3E] text-white"
-          >
-            Play All
-          </Button>
-          <Button variant="ghost" size="icon" className="h-7 w-7">
-            <Shuffle className="w-4 h-4" />
-          </Button>
-          {(['csv', 'json'] as const).map((format) => (
-            <Button
-              key={format}
-              asChild
-              variant="secondary"
-              className="h-7 text-xs bg-[#282828] hover:bg-[#3E3E3E] text-white"
-            >
-              <a href={`/p/${encodeURIComponent(playlist.id)}/export?format=${format}`} download>
-                {format.toUpperCase()}
+    <>
+      <Ambient covers={playlist.coverUrl ? [playlist.coverUrl] : []} />
+      <div className={styles.wrap}>
+        <Link href="/" className={styles.back}>
+          ‹ Inicio
+        </Link>
+        <header className={styles.head}>
+          <ViewTransition name={`cover-${playlist.id}`} share="morph">
+            {playlist.coverUrl ? (
+              <img className={styles.cover} src={playlist.coverUrl} alt={`Cover of ${playlist.name}`} />
+            ) : (
+              <div className={styles.cover} />
+            )}
+          </ViewTransition>
+          <div>
+            <div className={styles.eyebrow}>{playlist.kind === 'album' ? 'Álbum' : 'Track'} · MusicBrainz</div>
+            <h1 className={styles.title}>{playlist.name}</h1>
+            <div className={styles.meta}>
+              {playlist.artist ? <span>{playlist.artist}</span> : null}
+              <span>{tracks}</span>
+              {minutes > 0 ? <span>{minutes} min</span> : null}
+              <span>
+                <a href={playlist.sourceUrl} target="_blank" rel="noreferrer">
+                  MusicBrainz
+                </a>
+              </span>
+            </div>
+            {playlist.notice ? (
+              <p role="status" className={styles.notice}>
+                Export: {playlist.notice}
+              </p>
+            ) : null}
+            <div className={styles.acts}>
+              <PlayAll songs={playlist.songs} className={`${styles.btn} ${styles.primary}`} />
+              <a className={styles.btn} href={exportHref('csv')} download>
+                CSV
               </a>
-            </Button>
-          ))}
+              <a className={styles.btn} href={exportHref('json')} download>
+                JSON
+              </a>
+            </div>
+          </div>
+        </header>
+
+        <div className={styles.tableBox}>
+          <TrackTable songs={playlist.songs} albumArtist={playlist.artist} />
+        </div>
+
+        <div className={styles.sumbar}>
+          <div className={styles.sum}>
+            <b>{tracks}</b> · {formatDuration(playlist.duration)} en total
+          </div>
+          <a className={`${styles.btn} ${styles.mini}`} href={exportHref('csv')} download>
+            CSV
+          </a>
+          <a className={`${styles.btn} ${styles.mini}`} href={exportHref('json')} download>
+            JSON
+          </a>
         </div>
       </div>
-
-      <div className="flex items-center py-3 px-4 space-x-3 bg-[#0A0A0A]">
-        <CoverImage url={playlist.coverUrl} alt={playlist.name} />
-        <div>
-          <h1 className="text-xl sm:text-2xl font-semibold text-white">{playlist.name}</h1>
-          {playlist.artist ? <p className="text-xs sm:text-sm text-gray-300">{playlist.artist}</p> : null}
-          <p className="text-xs sm:text-sm text-gray-400">
-            {playlist.trackCount} {playlist.trackCount === 1 ? 'track' : 'tracks'} •{' '}
-            {formatDuration(playlist.duration)} •{' '}
-            <a href={playlist.sourceUrl} target="_blank" rel="noreferrer" className="underline hover:text-white">
-              MusicBrainz
-            </a>
-          </p>
-          {playlist.notice ? (
-            <p role="status" className="text-xs sm:text-sm text-amber-400">
-              Export: {playlist.notice}
-            </p>
-          ) : null}
-        </div>
-      </div>
-
-      <ScrollArea className="flex-1 mt-3">
-        <div className="min-w-max">
-          <TrackTable songs={playlist.songs} />
-        </div>
-        <ScrollBar orientation="horizontal" />
-      </ScrollArea>
-    </div>
+    </>
   );
 }
