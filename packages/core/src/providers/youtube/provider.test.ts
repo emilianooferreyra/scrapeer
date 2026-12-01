@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 import type { ScrapeError } from "../../core/errors";
 import { silentLogger } from "../../core/logger";
-import { ok, type Result } from "../../core/result";
+import { err, ok, type Result } from "../../core/result";
 import type { HttpTransport, TransportResponse } from "../../core/transport/http";
 import { ApiVideoList } from "./api";
 import { youtube } from "./provider";
@@ -173,5 +173,62 @@ describe("youtube.resolve of a video", () => {
       JSON.stringify({ items: [{ id: 3 }] }),
     );
     expect(!result.ok && result.error.kind).toBe("parse_failed");
+  });
+});
+
+async function refused(error: ScrapeError) {
+  const get = vi.fn<HttpTransport["get"]>(async () => err(error));
+  return youtube.resolve(new URL("https://youtu.be/dQw4w9WgXcQ"), {
+    transport: { id: "http", get },
+    logger: silentLogger,
+    apiKey: KEY,
+  });
+}
+
+describe("youtube.resolve failures", () => {
+  it("a video without a title is parse_failed, never an empty title", async () => {
+    const item = video("video-rick-astley.json");
+    const { result } = await resolve(
+      "https://youtu.be/dQw4w9WgXcQ",
+      listOf({ ...item, snippet: { ...item.snippet, title: "   " } }),
+    );
+    expect(result).toMatchObject({
+      ok: false,
+      error: { kind: "parse_failed", message: "YouTube video has no title.", provider: "youtube" },
+    });
+  });
+
+  it.each([
+    [
+      "www.googleapis.com refused the request (403); it may need credentials.",
+      "auth_required",
+      "YouTube refused the key (403): today's quota may be used up, or YouTube Data API v3 is not enabled for it. Check SCRAPEER_YOUTUBE_API_KEY.",
+    ],
+    [
+      "www.googleapis.com answered 400.",
+      "upstream_error",
+      "YouTube rejected the request (400): SCRAPEER_YOUTUBE_API_KEY may not be a valid API key.",
+    ],
+  ] as const)(
+    "says what to check when YouTube refuses the key: %s",
+    async (message, kind, says) => {
+      expect(await refused({ kind, message })).toStrictEqual({
+        ok: false,
+        error: { kind: "auth_required", message: says, provider: "youtube" },
+      });
+    },
+  );
+
+  it("passes other upstream errors through", async () => {
+    expect(
+      await refused({ kind: "upstream_error", message: "www.googleapis.com answered 500." }),
+    ).toStrictEqual({
+      ok: false,
+      error: {
+        kind: "upstream_error",
+        message: "www.googleapis.com answered 500.",
+        provider: "youtube",
+      },
+    });
   });
 });

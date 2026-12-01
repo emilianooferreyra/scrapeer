@@ -11,7 +11,9 @@ export {
   type ExportFormat,
 } from "./formats/export";
 export {
+  checkExport,
   createScrapeer,
+  type ExportCheck,
   SOURCES,
   sourceLabel,
   type SourceInfo,
@@ -33,6 +35,7 @@ export {
 } from "./core/transport/http";
 export { musicbrainz } from "./providers/musicbrainz/provider";
 export { youtube } from "./providers/youtube/provider";
+export { parseYouTubeUrl } from "./providers/youtube/url";
 export {
   findYouTubeVideo,
   YOUTUBE_API,

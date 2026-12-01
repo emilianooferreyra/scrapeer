@@ -1,5 +1,5 @@
-/** A source as the paste box needs it: its name and the hosts of its links. */
-export type LinkSource = { readonly label: string; readonly linkHosts: readonly string[] };
+/** A source as the paste box needs it: its name and the links it resolves. */
+export type LinkSource = { readonly label: string; readonly linkPatterns: readonly string[] };
 
 /** Parses a link without the static URL.parse, which older browsers lack. */
 function parse(value: string): URL | null {
@@ -10,10 +10,16 @@ function parse(value: string): URL | null {
   }
 }
 
-/** Which source a pasted link belongs to, by host; null when none. Only a hint: /resolve decides. */
+/**
+ * Which source resolves a pasted link, by the service's link patterns; null when none.
+ * Only a hint: /resolve decides.
+ */
 export function detectSource(value: string, sources: readonly LinkSource[]): string | null {
   const url = parse(value);
   if (url === null || (url.protocol !== 'https:' && url.protocol !== 'http:')) return null;
-  const host = url.hostname.toLowerCase();
-  return sources.find((source) => source.linkHosts.includes(host))?.label ?? null;
+  const text = `${url.hostname.toLowerCase()}${url.pathname}${url.search}`;
+  return (
+    sources.find(({ linkPatterns }) => linkPatterns.some((pattern) => new RegExp(pattern).test(text)))
+      ?.label ?? null
+  );
 }

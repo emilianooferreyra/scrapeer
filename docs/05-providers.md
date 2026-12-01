@@ -90,6 +90,9 @@ Un provider con `export: false` permite `resolve` y `search`, no guarda tracks e
 - `artist` solo sale de un canal "Artista - Topic" (generado por YouTube); el canal de quien sube el video no es el artista, así que queda `null`.
 - `publishedAt` es la fecha de subida del video, no la del lanzamiento.
 - Un video privado o borrado → `not_found`.
+- Una clave inválida (400) o sin cuota / sin la API habilitada (403) → `auth_required`, con qué revisar.
+- **Export cerrado** hasta completar la puerta (falta la atribución): `policy.export: false`. La CLI guarda igual con `--allow-unreviewed` (solo desarrollo, con un aviso); el player no muestra CSV ni JSON.
+- Un rate limit no se reintenta: cada intento gasta cuota.
 - La clave viaja en la query (`key=`): se redacta en logs, provenance y fixtures.
 - Una playlist pagina con `pageToken`; cada página consume cuota y se cuenta en el budget del run.
 - `viewCount` va a `plays`. Videos privados o eliminados dentro de una playlist → `availability: 'unavailable'`.
@@ -135,6 +138,8 @@ export const provider: Provider = {
 | Salida validada              | zod antes de devolver.                                                                       |
 
 > Durante el desarrollo, el autor puede exportar localmente una fuente pendiente con `--allow-unreviewed`; queda registrado en el manifest. No aplica a una fuente ya revisada con `export: false`.
+>
+> **Hoy:** `checkExport` (servicio) aplica la puerta en la CLI y el player. MusicBrainz está abierta (`reviewedAt: 2026-11-26`, [Data License](https://musicbrainz.org/doc/About/Data_License)); YouTube, pendiente. Sin manifest todavía: `--allow-unreviewed` avisa por stderr.
 
 ## Checklist: provider "done"
 

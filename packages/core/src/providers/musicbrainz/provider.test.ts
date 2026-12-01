@@ -52,7 +52,7 @@ async function resolveOk(url: string, body: string, fetchedAt = FETCHED_AT) {
 }
 
 describe("musicbrainz provider", () => {
-  it("declares its host, official API, capabilities and a closed export policy", () => {
+  it("declares its host, official API, capabilities and its reviewed export policy", () => {
     expect(musicbrainz.id).toBe("musicbrainz");
     expect(musicbrainz.hosts).toStrictEqual(["musicbrainz.org"]);
     expect(musicbrainz.officialApi).toStrictEqual([
@@ -63,7 +63,11 @@ describe("musicbrainz provider", () => {
       },
     ]);
     expect([...musicbrainz.capabilities]).toStrictEqual(["track", "collection"]);
-    expect(musicbrainz.policy.export).toBe(false);
+    expect(musicbrainz.policy).toStrictEqual({
+      export: true,
+      reviewedAt: "2026-11-26",
+      termsUrl: "https://musicbrainz.org/doc/About/Data_License",
+    });
     expect(musicbrainz.match(new URL(`https://musicbrainz.org/release/${IN_RAINBOWS}`))).toBe(true);
   });
 

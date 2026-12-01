@@ -8,8 +8,13 @@ import { run } from "./cli";
 // player's; variables already set win. No .env is fine: links that need no key still work.
 try {
   process.loadEnvFile(".env");
-} catch {
-  // No .env here.
+} catch (error) {
+  // No .env is fine; one that exists but cannot be read must not fail silently.
+  const code = error instanceof Error && "code" in error ? error.code : undefined;
+  if (code !== "ENOENT") {
+    const reason = typeof code === "string" ? code : "unreadable";
+    process.stderr.write(`scrapeer: could not read .env (${reason}); its keys are ignored.\n`);
+  }
 }
 
 /** Entry point: `pnpm scrapeer resolve <url>`. */

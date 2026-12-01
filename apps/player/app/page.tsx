@@ -104,7 +104,7 @@ export default async function Home() {
             <br />
             sacá la <em>tabla</em>
           </h1>
-          <PasteBox examples={shelves[0]?.albums.slice(0, 2) ?? []} sources={SOURCES.map(({ label, linkHosts }) => ({ label, linkHosts }))} />
+          <PasteBox examples={shelves[0]?.albums.slice(0, 2) ?? []} sources={SOURCES.map(({ label, linkPatterns }) => ({ label, linkPatterns }))} />
         </section>
 
         {recent.length > 0 ? (

@@ -2,7 +2,7 @@ import process from "node:process";
 import type { ScrapeError } from "./core/errors";
 import { silentLogger, type Logger } from "./core/logger";
 import type { Provider } from "./core/provider";
-import { err, type Result } from "./core/result";
+import { err, ok, type Result } from "./core/result";
 import type { Resource } from "./core/schema";
 import { createHttpTransport, type HttpTransport } from "./core/transport/http";
 import type { HostLimit } from "./core/transport/rate-limiter";
@@ -31,8 +31,13 @@ type Registered = {
   readonly provider: Provider;
   /** How surfaces name the source ("MusicBrainz", "YouTube"), so none hardcodes one. */
   readonly label: string;
-  /** Hosts of the links people paste (not the API hosts), for a quick hint before resolving. */
-  readonly linkHosts: readonly string[];
+  /**
+   * The links people paste (not the API calls), as patterns over `host + path + query`: a quick
+   * hint before resolving. The SOURCES test keeps them in step with each provider's `match`.
+   */
+  readonly linkPatterns: readonly RegExp[];
+  /** Retry once after a rate limit. Off where every lookup spends daily quota (YouTube). */
+  readonly retryOnRateLimit: boolean;
   /** Completes "For now only ... work." in the unsupported-link message. */
   readonly accepts: string;
   readonly limits: Readonly<Record<string, HostLimit>>;
@@ -43,7 +48,10 @@ const PROVIDERS: readonly Registered[] = [
   {
     provider: musicbrainz,
     label: "MusicBrainz",
-    linkHosts: ["musicbrainz.org", "www.musicbrainz.org"],
+    linkPatterns: [
+      /^(www\.)?musicbrainz\.org\/(release|recording)\/[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}\/?$/i,
+    ],
+    retryOnRateLimit: true,
     accepts: "MusicBrainz release or recording links",
     // MusicBrainz allows 1 request per second (docs/05-providers.md).
     limits: { "musicbrainz.org": { capacity: 1, refillPerSec: 1, jitterMs: 250 } },
@@ -51,7 +59,12 @@ const PROVIDERS: readonly Registered[] = [
   {
     provider: youtube,
     label: "YouTube",
-    linkHosts: ["youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"],
+    linkPatterns: [
+      /^((www|m|music)\.)?youtube\.com\/watch\?(.*&)?v=[\w-]{11}(&.*)?$/,
+      /^((www|m|music)\.)?youtube\.com\/(shorts|embed|live)\/[\w-]{11}\/?(\?.*)?$/,
+      /^youtu\.be\/[\w-]{11}\/?(\?.*)?$/,
+    ],
+    retryOnRateLimit: false,
     accepts: "YouTube video links",
     // Quota, not rate, is YouTube's limit; this only keeps bursts polite.
     limits: { "www.googleapis.com": { capacity: 5, refillPerSec: 5, jitterMs: 100 } },
@@ -63,17 +76,18 @@ export type SourceInfo = {
   readonly id: string;
   readonly label: string;
   readonly accepts: string;
-  readonly linkHosts: readonly string[];
+  /** RegExp sources of the links the source resolves, matched against `host + path + query`. */
+  readonly linkPatterns: readonly string[];
   /** The env variable with the user's key, or null when the source needs none. */
   readonly keyEnv: string | null;
 };
 
 export const SOURCES: readonly SourceInfo[] = PROVIDERS.map(
-  ({ provider, label, accepts, linkHosts }) => ({
+  ({ provider, label, accepts, linkPatterns }) => ({
     id: provider.id,
     label,
     accepts,
-    linkHosts,
+    linkPatterns: linkPatterns.map(({ source }) => source),
     keyEnv: provider.credentialEnv ?? null,
   }),
 );
@@ -81,6 +95,35 @@ export const SOURCES: readonly SourceInfo[] = PROVIDERS.map(
 /** The display name of a provider id; the id itself for one the service does not know. */
 export function sourceLabel(id: string): string {
   return PROVIDERS.find(({ provider }) => provider.id === id)?.label ?? id;
+}
+
+export type ExportCheck = {
+  /** True when the export went through only because `allowUnreviewed` was set. */
+  readonly unreviewed: boolean;
+};
+
+/**
+ * The terms gate (ADR-020, docs/05-providers.md): only a source whose review allows it exports.
+ * A source still waiting for its review can export locally with `allowUnreviewed`; a reviewed
+ * source that does not allow export never can.
+ */
+export function checkExport(
+  resource: Resource,
+  { allowUnreviewed = false }: { readonly allowUnreviewed?: boolean } = {},
+): Result<ExportCheck, ScrapeError> {
+  const id = resource.kind === "track" ? resource.track.provider : resource.collection.provider;
+  const registered = PROVIDERS.find(({ provider }) => provider.id === id);
+  if (registered === undefined) {
+    return err({ kind: "unsupported", message: `scrapeer has no source named ${id}.` });
+  }
+  const { policy } = registered.provider;
+  if (policy.export) return ok({ unreviewed: false });
+  if (policy.reviewedAt === null && allowUnreviewed) return ok({ unreviewed: true });
+  const message =
+    policy.reviewedAt === null
+      ? `${registered.label} data cannot be exported until its terms review is recorded (ADR-020); for local development, the CLI's --allow-unreviewed skips this.`
+      : `${registered.label} terms do not allow exporting its data.`;
+  return err({ kind: "unsupported", message, provider: id });
 }
 
 /** Longest wait honored before the single retry of a rate-limited lookup. */
@@ -146,8 +189,9 @@ export function createScrapeer(options: ScrapeerOptions = {}): Scrapeer {
     async resolve(input, { signal } = {}) {
       const url = URL.parse(input.trim());
       if (url === null) return err({ kind: "invalid_input", message: "That is not a link." });
-      const provider = PROVIDERS.find(({ provider: candidate }) => candidate.match(url))?.provider;
-      if (provider === undefined) return err({ kind: "unsupported", message: UNSUPPORTED });
+      const registered = PROVIDERS.find(({ provider: candidate }) => candidate.match(url));
+      if (registered === undefined) return err({ kind: "unsupported", message: UNSUPPORTED });
+      const { provider } = registered;
       // Keys come only from env (AGENTS.md), and each provider gets only its own.
       const apiKey =
         provider.credentialEnv === undefined ? "" : (env[provider.credentialEnv] ?? "").trim();
@@ -160,7 +204,9 @@ export function createScrapeer(options: ScrapeerOptions = {}): Scrapeer {
       const first = await provider.resolve(url, ctx);
       // MusicBrainz often answers 503 to the first lookup right after robots.txt; one retry,
       // after the wait it asks for (capped), is enough. General backoff is Phase 4.
-      if (first.ok || first.error.kind !== "rate_limited") return first;
+      if (first.ok || first.error.kind !== "rate_limited" || !registered.retryOnRateLimit) {
+        return first;
+      }
       const waitSec = Math.min(first.error.retryAfterSec ?? 1, MAX_RETRY_WAIT_SEC);
       await sleep(waitSec * 1000, signal);
       if (signal?.aborted) {

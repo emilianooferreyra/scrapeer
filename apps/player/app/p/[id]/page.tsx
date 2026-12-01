@@ -64,12 +64,16 @@ export default async function PlaylistPage({
             ) : null}
             <div className={styles.acts}>
               <PlayAll songs={playlist.songs} className={`${styles.btn} ${styles.primary}`} />
-              <a className={styles.btn} href={exportHref('csv')} download>
-                CSV
-              </a>
-              <a className={styles.btn} href={exportHref('json')} download>
-                JSON
-              </a>
+              {playlist.exportable ? (
+                <>
+                  <a className={styles.btn} href={exportHref('csv')} download>
+                    CSV
+                  </a>
+                  <a className={styles.btn} href={exportHref('json')} download>
+                    JSON
+                  </a>
+                </>
+              ) : null}
             </div>
           </div>
         </header>
@@ -82,12 +86,18 @@ export default async function PlaylistPage({
           <div className={styles.sum}>
             <b>{tracks}</b> · {formatDuration(playlist.duration)} en total
           </div>
-          <a className={`${styles.btn} ${styles.mini}`} href={exportHref('csv')} download>
-            CSV
-          </a>
-          <a className={`${styles.btn} ${styles.mini}`} href={exportHref('json')} download>
-            JSON
-          </a>
+          {playlist.exportable ? (
+            <>
+              <a className={`${styles.btn} ${styles.mini}`} href={exportHref('csv')} download>
+                CSV
+              </a>
+              <a className={`${styles.btn} ${styles.mini}`} href={exportHref('json')} download>
+                JSON
+              </a>
+            </>
+          ) : (
+            <span className={styles.sum}>Export pendiente: falta la revisión de términos de {playlist.source}</span>
+          )}
         </div>
       </div>
     </>

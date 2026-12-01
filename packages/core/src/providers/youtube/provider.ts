@@ -77,6 +77,7 @@ const watchUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
 
 function toTrack(
   video: ApiVideo,
+  title: string,
   provenance: Omit<TrackInput["provenance"], "contentHash">,
 ): TrackInput {
   const views = video.statistics?.viewCount;
@@ -89,7 +90,7 @@ function toTrack(
     id: video.id,
     url: watchUrl(video.id),
     artist: artist(video.snippet.channelTitle),
-    title: cleanText(video.snippet.title) ?? "",
+    title,
     durationSec: parseIsoDuration(video.contentDetails.duration),
     // Views are a count of plays; never a popularity index (docs/03-schema.md).
     plays: views === undefined ? null : Number(views),
@@ -120,6 +121,29 @@ function apiUrl(videoId: string, apiKey: string): URL {
   return url;
 }
 
+/**
+ * The transport only sees a status; YouTube's 400 and 403 almost always mean the key is wrong,
+ * spent for the day, or lacks the API, so say what to check.
+ */
+function apiFailure(error: ScrapeError): ScrapeError {
+  if (error.kind === "auth_required") {
+    return {
+      ...error,
+      message: `YouTube refused the key (403): today's quota may be used up, or YouTube Data API v3 is not enabled for it. Check ${KEY_ENV}.`,
+      provider: ID,
+    };
+  }
+  if (error.kind === "upstream_error" && error.message.endsWith(" answered 400.")) {
+    return {
+      ...error,
+      kind: "auth_required",
+      message: `YouTube rejected the request (400): ${KEY_ENV} may not be a valid API key.`,
+      provider: ID,
+    };
+  }
+  return { ...error, provider: ID };
+}
+
 export const youtube: Provider = {
   id: ProviderId.parse(ID),
   hosts: YOUTUBE_API.hosts,
@@ -142,7 +166,7 @@ export const youtube: Provider = {
       accept: "application/json",
       ...(ctx.signal === undefined ? {} : { signal: ctx.signal }),
     });
-    if (!response.ok) return err({ ...response.error, provider: ID });
+    if (!response.ok) return err(apiFailure(response.error));
 
     let data: unknown;
     try {
@@ -165,6 +189,8 @@ export const youtube: Provider = {
         ),
       );
     }
+    const title = cleanText(video.snippet.title);
+    if (title === null) return err(failure("parse_failed", "YouTube video has no title.", url));
     const provenance = {
       sourceUrl: redactUrl(url),
       requestUrl: redactUrl(response.value.requestUrl),
@@ -173,7 +199,7 @@ export const youtube: Provider = {
       rawHash: sha256(response.value.body),
       providerVersion: PROVIDER_VERSION,
     };
-    const resource: ResourceInput = { kind: "track", track: toTrack(video, provenance) };
+    const resource: ResourceInput = { kind: "track", track: toTrack(video, title, provenance) };
     const valid = Resource.safeParse(resource);
     if (!valid.success) {
       const issue = valid.error.issues[0];

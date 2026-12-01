@@ -29,6 +29,8 @@ export type Playlist = {
 export type PlaylistWithSongs = Playlist & {
   /** Set when the source has more pages than were fetched: the export is partial. */
   notice: string | null;
+  /** False while the source's terms review is pending (ADR-020): no CSV or JSON. */
+  exportable: boolean;
   songs: Song[];
   trackCount: number;
   duration: number;
