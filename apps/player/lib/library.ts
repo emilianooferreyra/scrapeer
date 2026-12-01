@@ -10,6 +10,7 @@ import {
   type Scrapeer,
   type Track,
 } from '@scrapeer/core';
+import { matchSongs } from './search';
 import type { Playlist, PlaylistWithSongs, Song } from './types';
 
 /**
@@ -99,6 +100,13 @@ export async function getPlaylists(): Promise<Playlist[]> {
 export async function getPlaylistWithSongs(id: string): Promise<PlaylistWithSongs | null> {
   await connection();
   return library.get(id)?.playlist ?? null;
+}
+
+/** Library tracks matching a title, artist or album, newest album first. */
+export async function searchSongs(query: string): Promise<Song[]> {
+  await connection();
+  const songs = [...library.values()].reverse().flatMap(({ playlist }) => playlist.songs);
+  return matchSongs(songs, query);
 }
 
 /** The same file `scrapeer resolve --format` saves, for a link already in the library. */

@@ -1,0 +1,95 @@
+.list {
+  display: grid;
+  gap: 14px;
+  max-width: 760px;
+}
+
+.card {
+  border: 1px solid var(--sc-line);
+  background: rgb(20 17 23 / 0.6);
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: grid;
+  gap: 10px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.card h2 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.card p {
+  margin: 0;
+  color: var(--sc-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.card code,
+.field {
+  font-family: var(--sc-mono);
+  font-size: 12.5px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--sc-mono);
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--sc-surface-hi);
+}
+
+.badge i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.ok i {
+  background: var(--sc-ok);
+}
+
+.missing i {
+  background: #ffc36b;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgb(0 0 0 / 0.35);
+  border: 1px solid var(--sc-line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  color: var(--sc-muted);
+}
+
+.lock {
+  margin-left: auto;
+  font-size: 11px;
+}
+
+.steps {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--sc-muted);
+  font-size: 14px;
+  display: grid;
+  gap: 4px;
+}
+
+.steps code {
+  color: var(--sc-fg);
+}
