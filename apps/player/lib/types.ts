@@ -9,6 +9,8 @@ export type Song = {
   duration: number;
   imageUrl: string | null;
   sourceUrl: string;
+  /** Display name of the source the row came from ("MusicBrainz", "YouTube"). */
+  source: string;
   isrcs: string[];
 };
 
@@ -20,6 +22,8 @@ export type Playlist = {
   kind: 'album' | 'track';
   coverUrl: string | null;
   sourceUrl: string;
+  /** Display name of the source, from the service. */
+  source: string;
 };
 
 export type PlaylistWithSongs = Playlist & {

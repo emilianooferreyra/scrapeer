@@ -45,7 +45,7 @@ export default async function PlaylistPage({
             )}
           </ViewTransition>
           <div>
-            <div className={styles.eyebrow}>{playlist.kind === 'album' ? 'Álbum' : 'Track'} · MusicBrainz</div>
+            <div className={styles.eyebrow}>{playlist.kind === 'album' ? 'Álbum' : 'Track'} · {playlist.source}</div>
             <h1 className={styles.title}>{playlist.name}</h1>
             <div className={styles.meta}>
               {playlist.artist ? <span>{playlist.artist}</span> : null}
@@ -53,7 +53,7 @@ export default async function PlaylistPage({
               {minutes > 0 ? <span>{minutes} min</span> : null}
               <span>
                 <a href={playlist.sourceUrl} target="_blank" rel="noreferrer">
-                  MusicBrainz
+                  {playlist.source}
                 </a>
               </span>
             </div>

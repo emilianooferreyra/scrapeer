@@ -83,10 +83,17 @@ Un provider con `export: false` permite `resolve` y `search`, no guarda tracks e
 
 ### YouTube
 
+**Soporta hoy:** links de video (`watch?v=`, `youtu.be/`, `shorts/`, `embed/`, `live/`, `music.youtube.com`). Un video dentro de una playlist (`watch?v=…&list=…`) resuelve ese video. **Todavía no:** playlists (Fase 3, Y2).
+
+- La clave sale de `SCRAPEER_YOUTUBE_API_KEY` (el provider la declara en `credentialEnv`; el servicio la lee del entorno o del `.env` y la pasa en `ctx.apiKey`). Sin clave → `auth_required` sin tocar la red.
+- Un video cuesta 1 unidad de cuota (`videos.list` con `snippet,contentDetails,statistics,status`).
+- `artist` solo sale de un canal "Artista - Topic" (generado por YouTube); el canal de quien sube el video no es el artista, así que queda `null`.
+- `publishedAt` es la fecha de subida del video, no la del lanzamiento.
+- Un video privado o borrado → `not_found`.
 - La clave viaja en la query (`key=`): se redacta en logs, provenance y fixtures.
 - Una playlist pagina con `pageToken`; cada página consume cuota y se cuenta en el budget del run.
 - `viewCount` va a `plays`. Videos privados o eliminados dentro de una playlist → `availability: 'unavailable'`.
-- `status.license` = `creativeCommon` → `License` CC; `youtube` → `all-rights-reserved`. Confirmar el mapeo en la puerta.
+- `status.license` = `creativeCommon` → `License` CC con `code: "by"` (la opción CC de YouTube es Atribución) y `version: null`; `youtube` → `all-rights-reserved`. Confirmar la versión en la puerta.
 - **Solo metadata.** Nunca se descarga audio ni video.
 
 ---

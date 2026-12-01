@@ -12,6 +12,9 @@ export {
 } from "./formats/export";
 export {
   createScrapeer,
+  SOURCES,
+  sourceLabel,
+  type SourceInfo,
   USER_AGENT,
   type ResolveOptions,
   type Scrapeer,
@@ -29,6 +32,7 @@ export {
   type HttpTransportOptions,
 } from "./core/transport/http";
 export { musicbrainz } from "./providers/musicbrainz/provider";
+export { youtube } from "./providers/youtube/provider";
 export {
   findYouTubeVideo,
   YOUTUBE_API,

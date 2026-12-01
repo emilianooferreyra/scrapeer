@@ -21,7 +21,8 @@ export const DEFAULT_OUT_DIR = "exports";
 
 export const USAGE = `Usage:
   scrapeer resolve <url> [--format json|csv] [--out <dir> | --stdout]
-      Resolve a link into a track or an album and save it as a file.
+      Resolve a MusicBrainz or YouTube link into a track or an album and save it as a file.
+      YouTube needs your key in SCRAPEER_YOUTUBE_API_KEY (environment or ./.env).
 
 Options:
   --format <json|csv>   json: the full resource (default); csv: one row per track, album order

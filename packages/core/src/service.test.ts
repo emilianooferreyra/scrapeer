@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from "vitest";
 import type { ScrapeError } from "./core/errors";
 import { err, ok, type Result } from "./core/result";
 import type { HttpTransport, TransportResponse } from "./core/transport/http";
-import { createScrapeer } from "./service";
+import { createScrapeer, SOURCES, sourceLabel } from "./service";
 
 const IN_RAINBOWS = "https://musicbrainz.org/release/200f0a5a-41c4-49f3-b997-1ef5f975f060";
 const release = readFileSync(
@@ -66,7 +66,8 @@ describe("createScrapeer().resolve", () => {
       ok: false,
       error: {
         kind: "unsupported",
-        message: "For now only MusicBrainz release or recording links work.",
+        message:
+          "For now only MusicBrainz release or recording links and YouTube video links work.",
       },
     });
     expect(get).not.toHaveBeenCalled();
@@ -129,5 +130,62 @@ describe("createScrapeer().resolve", () => {
     expect(result).toMatchObject({ ok: false, error: { kind: "not_found" } });
     expect(get).toHaveBeenCalledTimes(1);
     expect(sleep).not.toHaveBeenCalled();
+  });
+});
+
+describe("provider keys", () => {
+  const video = readFileSync(
+    new URL("../fixtures/youtube/video-rick-astley.json", import.meta.url),
+    "utf8",
+  );
+
+  function youtubeSetup(env: Record<string, string | undefined>) {
+    const get = vi.fn<HttpTransport["get"]>(async (url) =>
+      ok({
+        status: 200,
+        requestUrl: url,
+        finalUrl: url,
+        headers: new Headers({ "content-type": "application/json" }),
+        body: new TextEncoder().encode(video),
+        fetchedAt: "2026-12-01T15:00:00.000Z",
+        access: "official_api",
+      }),
+    );
+    return { get, scrapeer: createScrapeer({ transport: { id: "http", get }, env }) };
+  }
+
+  it("passes the provider's key from the environment, trimmed", async () => {
+    const { get, scrapeer } = youtubeSetup({ SCRAPEER_YOUTUBE_API_KEY: " test-key \n" });
+    const result = await scrapeer.resolve("https://youtu.be/dQw4w9WgXcQ");
+    expect(result.ok).toBe(true);
+    expect(get.mock.calls[0]?.[0].searchParams.get("key")).toBe("test-key");
+  });
+
+  it("without the variable the provider answers auth_required", async () => {
+    const { get, scrapeer } = youtubeSetup({});
+    const result = await scrapeer.resolve("https://youtu.be/dQw4w9WgXcQ");
+    expect(!result.ok && result.error.kind).toBe("auth_required");
+    expect(get).not.toHaveBeenCalled();
+  });
+
+  it("a MusicBrainz link never receives another provider's key", async () => {
+    const { get, scrapeer } = youtubeSetup({ SCRAPEER_YOUTUBE_API_KEY: "test-key" });
+    await scrapeer.resolve(IN_RAINBOWS);
+    expect(get.mock.calls[0]?.[0].searchParams.has("key")).toBe(false);
+  });
+});
+
+describe("SOURCES", () => {
+  it("names every source, its link hosts and the key it needs", () => {
+    expect(SOURCES.map(({ id, label, keyEnv }) => [id, label, keyEnv])).toEqual([
+      ["musicbrainz", "MusicBrainz", null],
+      ["youtube", "YouTube", "SCRAPEER_YOUTUBE_API_KEY"],
+    ]);
+    expect(SOURCES.find(({ id }) => id === "youtube")?.linkHosts).toContain("youtu.be");
+  });
+
+  it("sourceLabel names a provider id, and falls back to the id itself", () => {
+    expect(sourceLabel("youtube")).toBe("YouTube");
+    expect(sourceLabel("somewhere")).toBe("somewhere");
   });
 });

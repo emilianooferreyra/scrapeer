@@ -32,6 +32,11 @@ export type Ctx = {
   readonly transport: HttpTransport;
   readonly logger: Logger;
   readonly signal?: AbortSignal;
+  /**
+   * The user's key for this provider, read by the service from `credentialEnv` (docs/04-pipeline.md).
+   * It may travel only through the transport, which redacts it from logs, errors and provenance.
+   */
+  readonly apiKey?: string;
 };
 
 export interface Provider {
@@ -40,6 +45,8 @@ export interface Provider {
   readonly hosts: readonly string[];
   /** Documented official API routes: there robots.txt is logged, not blocking (ADR-024). */
   readonly officialApi: readonly OfficialApi[];
+  /** The env variable holding the user's key, when the source needs one; keys come only from env. */
+  readonly credentialEnv?: string;
   readonly policy: ProviderPolicy;
   readonly capabilities: ReadonlySet<Capability>;
 

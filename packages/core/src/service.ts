@@ -1,3 +1,4 @@
+import process from "node:process";
 import type { ScrapeError } from "./core/errors";
 import { silentLogger, type Logger } from "./core/logger";
 import type { Provider } from "./core/provider";
@@ -6,6 +7,7 @@ import type { Resource } from "./core/schema";
 import { createHttpTransport, type HttpTransport } from "./core/transport/http";
 import type { HostLimit } from "./core/transport/rate-limiter";
 import { musicbrainz } from "./providers/musicbrainz/provider";
+import { youtube } from "./providers/youtube/provider";
 
 /** What adapters need besides `resolve`: they import only from the service (AGENTS.md). */
 export { resourceToCsv } from "./formats/csv";
@@ -27,6 +29,10 @@ export const USER_AGENT = "scrapeer/0.0.0 ( https://github.com/emilianooferreyra
 /** What the service knows about each provider beyond its contract: its links and its pace. */
 type Registered = {
   readonly provider: Provider;
+  /** How surfaces name the source ("MusicBrainz", "YouTube"), so none hardcodes one. */
+  readonly label: string;
+  /** Hosts of the links people paste (not the API hosts), for a quick hint before resolving. */
+  readonly linkHosts: readonly string[];
   /** Completes "For now only ... work." in the unsupported-link message. */
   readonly accepts: string;
   readonly limits: Readonly<Record<string, HostLimit>>;
@@ -36,11 +42,46 @@ type Registered = {
 const PROVIDERS: readonly Registered[] = [
   {
     provider: musicbrainz,
+    label: "MusicBrainz",
+    linkHosts: ["musicbrainz.org", "www.musicbrainz.org"],
     accepts: "MusicBrainz release or recording links",
     // MusicBrainz allows 1 request per second (docs/05-providers.md).
     limits: { "musicbrainz.org": { capacity: 1, refillPerSec: 1, jitterMs: 250 } },
   },
+  {
+    provider: youtube,
+    label: "YouTube",
+    linkHosts: ["youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"],
+    accepts: "YouTube video links",
+    // Quota, not rate, is YouTube's limit; this only keeps bursts polite.
+    limits: { "www.googleapis.com": { capacity: 5, refillPerSec: 5, jitterMs: 100 } },
+  },
 ];
+
+/** One line per source for surfaces that list them (the player's Ajustes). */
+export type SourceInfo = {
+  readonly id: string;
+  readonly label: string;
+  readonly accepts: string;
+  readonly linkHosts: readonly string[];
+  /** The env variable with the user's key, or null when the source needs none. */
+  readonly keyEnv: string | null;
+};
+
+export const SOURCES: readonly SourceInfo[] = PROVIDERS.map(
+  ({ provider, label, accepts, linkHosts }) => ({
+    id: provider.id,
+    label,
+    accepts,
+    linkHosts,
+    keyEnv: provider.credentialEnv ?? null,
+  }),
+);
+
+/** The display name of a provider id; the id itself for one the service does not know. */
+export function sourceLabel(id: string): string {
+  return PROVIDERS.find(({ provider }) => provider.id === id)?.label ?? id;
+}
 
 /** Longest wait honored before the single retry of a rate-limited lookup. */
 const MAX_RETRY_WAIT_SEC = 5;
@@ -51,6 +92,8 @@ export type ScrapeerOptions = {
   readonly transport?: HttpTransport;
   /** Replaces the wait before a retry; tests use it to skip real time. Ends early on abort. */
   readonly sleep?: (ms: number, signal?: AbortSignal) => Promise<void>;
+  /** Where provider keys are read from; defaults to process.env. Tests pass their own. */
+  readonly env?: Readonly<Record<string, string | undefined>>;
 };
 
 export type ResolveOptions = { readonly signal?: AbortSignal };
@@ -97,6 +140,7 @@ export function createScrapeer(options: ScrapeerOptions = {}): Scrapeer {
   const logger = options.logger ?? silentLogger;
   const transport = options.transport ?? defaultTransport(logger);
   const sleep = options.sleep ?? realSleep;
+  const env = options.env ?? process.env;
 
   return {
     async resolve(input, { signal } = {}) {
@@ -104,7 +148,15 @@ export function createScrapeer(options: ScrapeerOptions = {}): Scrapeer {
       if (url === null) return err({ kind: "invalid_input", message: "That is not a link." });
       const provider = PROVIDERS.find(({ provider: candidate }) => candidate.match(url))?.provider;
       if (provider === undefined) return err({ kind: "unsupported", message: UNSUPPORTED });
-      const ctx = { transport, logger, ...(signal === undefined ? {} : { signal }) };
+      // Keys come only from env (AGENTS.md), and each provider gets only its own.
+      const apiKey =
+        provider.credentialEnv === undefined ? "" : (env[provider.credentialEnv] ?? "").trim();
+      const ctx = {
+        transport,
+        logger,
+        ...(signal === undefined ? {} : { signal }),
+        ...(apiKey === "" ? {} : { apiKey }),
+      };
       const first = await provider.resolve(url, ctx);
       // MusicBrainz often answers 503 to the first lookup right after robots.txt; one retry,
       // after the wait it asks for (capped), is enough. General backoff is Phase 4.

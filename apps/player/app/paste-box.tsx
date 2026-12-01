@@ -3,12 +3,14 @@
 import { useState } from 'react';
 import type { Suggestion } from '@/lib/suggestions';
 import { releaseUrl } from '@/lib/suggestions';
-import { isMusicBrainzLink } from '@/lib/links';
+import { detectSource, type LinkSource } from '@/lib/links';
 import styles from './paste-box.module.css';
 
 /** The paste field; /resolve resolves the link and shows the CLI's error line if it fails. */
-export function PasteBox({ examples }: { examples: Suggestion[] }) {
+export function PasteBox({ examples, sources }: { examples: Suggestion[]; sources: readonly LinkSource[] }) {
   const [value, setValue] = useState('');
+  const source = detectSource(value, sources);
+  const names = sources.map(({ label }) => label).join(' o ');
 
   return (
     <>
@@ -19,8 +21,8 @@ export function PasteBox({ examples }: { examples: Suggestion[] }) {
           type="text"
           required
           className={styles.input}
-          placeholder="https://musicbrainz.org/release/…"
-          aria-label="MusicBrainz album or recording link"
+          placeholder={`Pegá un link de ${names}`}
+          aria-label={`Link de ${names}`}
           value={value}
           onChange={(e) => setValue(e.currentTarget.value)}
         />
@@ -29,9 +31,9 @@ export function PasteBox({ examples }: { examples: Suggestion[] }) {
         </button>
       </form>
       <div className={styles.hint} aria-live="polite">
-        {isMusicBrainzLink(value) ? (
+        {source !== null ? (
           <>
-            <span className={styles.chip}>MusicBrainz</span>
+            <span className={styles.chip}>{source}</span>
             <span>link detectado</span>
           </>
         ) : value.trim() === '' && examples.length > 0 ? (

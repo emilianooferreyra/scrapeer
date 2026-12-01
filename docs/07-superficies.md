@@ -24,6 +24,7 @@ Si un adaptador tiene lógica de negocio, está mal ubicado.
 
 ```
 scrapeer resolve <url>              # URL → track o colección; guarda en exports/ (--format json|csv, --out <dir>, --stdout)
+                                    # MusicBrainz sin clave; YouTube con SCRAPEER_YOUTUBE_API_KEY (env o .env del directorio)
 scrapeer search <query> --provider  # búsqueda normalizada
 scrapeer export --run <runId>       # dataset (jsonl + csv), ver 06-dataset.md
 scrapeer providers                  # lista + capabilities

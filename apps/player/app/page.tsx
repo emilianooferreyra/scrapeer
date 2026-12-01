@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { SOURCES } from '@scrapeer/core';
 import { ViewTransition } from 'react';
 import { getPlaylists } from '@/lib/library';
 import { SHELVES, coverOf, releaseUrl, type Suggestion } from '@/lib/suggestions';
@@ -97,13 +98,13 @@ export default async function Home() {
       <Ambient covers={covers} />
       <div className={styles.wrap}>
         <section className={styles.hero}>
-          <div className={styles.eyebrow}>MusicBrainz → CSV · JSON</div>
+          <div className={styles.eyebrow}>{SOURCES.map(({ label }) => label).join(' · ')} → CSV · JSON</div>
           <h1 className={styles.title}>
             Pegá un link,
             <br />
             sacá la <em>tabla</em>
           </h1>
-          <PasteBox examples={shelves[0]?.albums.slice(0, 2) ?? []} />
+          <PasteBox examples={shelves[0]?.albums.slice(0, 2) ?? []} sources={SOURCES.map(({ label, linkHosts }) => ({ label, linkHosts }))} />
         </section>
 
         {recent.length > 0 ? (
