@@ -83,10 +83,13 @@ Un provider con `export: false` permite `resolve` y `search`, no guarda tracks e
 
 ### YouTube
 
-**Soporta hoy:** links de video (`watch?v=`, `youtu.be/`, `shorts/`, `embed/`, `live/`, `music.youtube.com`). Un video dentro de una playlist (`watch?v=…&list=…`) resuelve ese video. **Todavía no:** playlists (Fase 3, Y2).
+**Soporta hoy:** links de video (`watch?v=`, `youtu.be/`, `shorts/`, `embed/`, `live/`, `music.youtube.com`) y de playlist (`/playlist?list=…`). Un video dentro de una playlist (`watch?v=…&list=…`) resuelve ese video. **Todavía no:** seguir el cursor a las páginas siguientes (Y3); los Mix (`RD…`) no existen en la API → `not_found`.
 
 - La clave sale de `SCRAPEER_YOUTUBE_API_KEY` (el provider la declara en `credentialEnv`; el servicio la lee del entorno o del `.env` y la pasa en `ctx.apiKey`). Sin clave → `auth_required` sin tocar la red.
 - Un video cuesta 1 unidad de cuota (`videos.list` con `snippet,contentDetails,statistics,status`).
+- Una playlist cuesta 3 unidades por la primera página de hasta 50 entradas: `playlists.list` (título y `itemCount` → `trackCount`), `playlistItems.list` (orden) y `videos.list` (detalles). Si hay más, `nextPageToken` va a `page.nextCursor` y el export avisa que es parcial.
+- La colección es `type: "playlist"` con `artist: null`: el dueño de la lista no es el artista. `collection.position` sale de la posición en la playlist.
+- Un video privado o borrado dentro de una playlist conserva su lugar como `availability: 'unavailable'`, con el título que muestra YouTube ("Private video", "Deleted video") y el resto `null`.
 - `artist` solo sale de un canal "Artista - Topic" (generado por YouTube); el canal de quien sube el video no es el artista, así que queda `null`.
 - `publishedAt` es la fecha de subida del video, no la del lanzamiento.
 - Un video privado o borrado → `not_found`.

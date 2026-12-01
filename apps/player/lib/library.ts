@@ -56,7 +56,7 @@ function toPlaylist(resource: Resource): PlaylistWithSongs {
       id: collection.id,
       name: collection.title,
       artist: collection.artist ?? '',
-      kind: 'album',
+      kind: collection.type,
       coverUrl: songs[0]?.imageUrl ?? null,
       sourceUrl: collection.url,
       source: sourceLabel(collection.provider),

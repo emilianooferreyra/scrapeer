@@ -1,0 +1,3258 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "oz4lVaShRdaDXz3MtJpOhiD8dPk",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "S6wqkxOssuA3FjQgxnLA72Rfk2g",
+      "id": "D7-DIrje0Fw",
+      "snippet": {
+        "publishedAt": "2014-11-07T23:16:56Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet & Patrick Topping - Voicemail",
+        "description": "Green Velvet & Patrick Topping - Voicemail Lyrics...\n\nHi Velvet, this is Taniqua\nMy, time sure does fly\nNot a day goes by where I don't think about you\nI didn't appreciate you putting me on blast \nOn that last record, by the way\nBut I've forgiven you\nAnyway, I'm not calling to have you put me on the guest list for tonight\nBut I was wondering if I could ride with you\nI have to get my hair and nails did \nSo please tell the limo driver to wait for me\n\nMeet me at the club\n\nHi Velvet, this is LeShaun\nYour mom told me that you made your way back to the Lord\nHallelujah \nThe Lord wants you to pick me up on the way to the party\nIt's not all about you, Boo\n\nMeet me at the club\n\nYo Velvet, what's up this is yo boy Tyrone\nMan, I'm so sorry about what happened back in the day\nBut you know it was that californication stuff man\nBut anyway, I've started singing and I want you to sign me to a million Dollar contract \nCheck it out...\nWhat do you desire\nLove or material things\nI can take you higher\nThan you've ever been\n\nMeet me at the club",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "Green",
+          "Velvet",
+          "Patrick",
+          "Topping",
+          "Voicemail",
+          "Forget",
+          "bigger",
+          "than",
+          "prince",
+          "relief",
+          "rosalie"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet & Patrick Topping - Voicemail",
+          "description": "Green Velvet & Patrick Topping - Voicemail Lyrics...\n\nHi Velvet, this is Taniqua\nMy, time sure does fly\nNot a day goes by where I don't think about you\nI didn't appreciate you putting me on blast \nOn that last record, by the way\nBut I've forgiven you\nAnyway, I'm not calling to have you put me on the guest list for tonight\nBut I was wondering if I could ride with you\nI have to get my hair and nails did \nSo please tell the limo driver to wait for me\n\nMeet me at the club\n\nHi Velvet, this is LeShaun\nYour mom told me that you made your way back to the Lord\nHallelujah \nThe Lord wants you to pick me up on the way to the party\nIt's not all about you, Boo\n\nMeet me at the club\n\nYo Velvet, what's up this is yo boy Tyrone\nMan, I'm so sorry about what happened back in the day\nBut you know it was that californication stuff man\nBut anyway, I've started singing and I want you to sign me to a million Dollar contract \nCheck it out...\nWhat do you desire\nLove or material things\nI can take you higher\nThan you've ever been\n\nMeet me at the club"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "8885408",
+        "likeCount": "71603",
+        "favoriteCount": "0",
+        "commentCount": "828"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "-Wao02U1T60dT9JVeaCq8VmzDCA",
+      "id": "UV9Zi9rUHx8",
+      "snippet": {
+        "publishedAt": "2013-10-17T15:21:38Z",
+        "channelId": "UCXTEjQA4NhfnR5N2Ejz7qvA",
+        "title": "Green Velvet - Bigger Than Prince (Hot Since 82 Remix)",
+        "description": "►FOLLOW NEW DEEP HOUSE CHANNEL \nhttp://www.youtube.com/user/DeepHouseMatrioshka\n\n___________________________________\n\n\nTO OWNERS & COPYRIGHT HOLDERS:\n\nIf any of the artists/labels have a problem with the use of their content, please message me at alphastudios@yandex.ru\nIf you wish for a track to be removed, please let me know so i can remove it immediately.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/UV9Zi9rUHx8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/UV9Zi9rUHx8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/UV9Zi9rUHx8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/UV9Zi9rUHx8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/UV9Zi9rUHx8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Deep Connection",
+        "tags": [
+          "Remix (Industry)",
+          "Prince (Record Producer)",
+          "Green Velvet (Musical Artist)",
+          "Than",
+          "Better",
+          "Blue",
+          "Gone",
+          "Robbie",
+          "Deep House (Musical Genre)",
+          "deep",
+          "house",
+          "mix",
+          "remix",
+          "hot since 82",
+          "Dance",
+          "Electro",
+          "Techno",
+          "Original",
+          "Minimal",
+          "Electro (Fictional Character)",
+          "Electro (Musical Genre)",
+          "Minimal Techno (Musical Genre)"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Bigger Than Prince (Hot Since 82 Remix)",
+          "description": "►FOLLOW NEW DEEP HOUSE CHANNEL \nhttp://www.youtube.com/user/DeepHouseMatrioshka\n\n___________________________________\n\n\nTO OWNERS & COPYRIGHT HOLDERS:\n\nIf any of the artists/labels have a problem with the use of their content, please message me at alphastudios@yandex.ru\nIf you wish for a track to be removed, please let me know so i can remove it immediately."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT6M38S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "regionRestriction": {
+          "blocked": [
+            "RU"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "6471154",
+        "likeCount": "49997",
+        "favoriteCount": "0",
+        "commentCount": "837"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "VkJ-PfsN1_yxuoF1lJhx_HIyec8",
+      "id": "NMD_cv4fM4s",
+      "snippet": {
+        "publishedAt": "2012-05-29T17:32:09Z",
+        "channelId": "UCT_Hy8nzSc0kPgGT3y8zIsw",
+        "title": "Green Velvet - La la land",
+        "description": " ",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NMD_cv4fM4s/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NMD_cv4fM4s/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NMD_cv4fM4s/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NMD_cv4fM4s/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Jc Fabela",
+        "tags": [
+          "Green",
+          "Velvet",
+          "La",
+          "la",
+          "land"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "es",
+        "localized": {
+          "title": "Green Velvet - La la land",
+          "description": " "
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M21S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "4669963",
+        "likeCount": "47951",
+        "favoriteCount": "0",
+        "commentCount": "1115"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "PWObdFq0RINT9s7KMpkQTKqFq5Q",
+      "id": "huFMl67qc18",
+      "snippet": {
+        "publishedAt": "2009-01-22T16:43:24Z",
+        "channelId": "UCuED6By6MiMj4Zv7P7Zq3Og",
+        "title": "Green Velvet feat. Walter Phillips - Shake And Pop",
+        "description": "Follow TMRW’s Brand New playlist ► https://ffm.to/brandnewplaylist.oyd\nSubscribe here ► https://TMRW.lnk.to/YouTubeID\n\nClick the 🔔 to stay updated with our new uploads! \n\nThis music industry legend, trailblazer, and currently one of the hottest DJ’s and producers on the underground electronic music scene...Green Velvet... came into existence more than 25 years ago.\n\nWhen this very eccentric, green Mohawk wearing Green Velvet emerged, he sent shock waves throughout the House and Techno music scenes. Crowds everywhere sing along \"Shake & Pop\" along with other notable hits like: 'Bigger than Prince', 'Flash', 'La La Land', 'Lazer Beams' and 'Voicemail' just to name a few.  Even today, more than 25 years later...it is difficult to go to any electronic music festival or set and not hear music from Green Velvet/Relief Records\n\n--\n\nWelcome to the official TMRW Music YouTube channel, where we bring you the biggest dance hits first. If you like what you see, don't forget to Subscribe for more: https://TMRW.lnk.to/YouTube\n\nFollow TMRW Music: \nll Spotify: https://ffm.to/musthavehitsplaylist.oyd\nll Youtube: https://TMRW.lnk.to/YouTube\nll Instagram: http://instagram.com/tmrw_music\nll Facebook: http://www.facebook.com/musictmrw \nll Twitter: https://twitter.com/tmrw_music\nll TikTok: https://TMRW.lnk.to/TikTokID\n\nFollow Green Velvet:\nll Spotify: https://downright.lnk.to/InteruptSpotifyID\nll Facebook: https://www.facebook.com/GreenVelvetFanpage/\nll Instagram: https://www.instagram.com/officialgreenvelvet/\nll Twitter: https://twitter.com/GreenVelvet_\nll Soundcloud: https://soundcloud.com/green-velvet-1\n\n#GreenVelvet\n#WalterPhillips\n#Shake&Pop\n#TMRWmusic",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/huFMl67qc18/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/huFMl67qc18/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/huFMl67qc18/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/huFMl67qc18/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/huFMl67qc18/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "TMRW Music",
+        "tags": [
+          "Green",
+          "Velvet",
+          "feat.",
+          "Walter",
+          "Phillips",
+          "Shake",
+          "And",
+          "Pop",
+          "mosau",
+          "cajmere",
+          "deceiver",
+          "chris lake",
+          "what you talking bout",
+          "i see your lips moving",
+          "voicemail",
+          "meet me at the club",
+          "jolean",
+          "get real",
+          "claude von stroke",
+          "suga",
+          "lazer beam",
+          "hit me with those lazer beams",
+          "space date",
+          "barbee",
+          "brighter days",
+          "pillz",
+          "flosstradamus",
+          "bigger than prince",
+          "hot since 82",
+          "remix",
+          "mark knight",
+          "adam beyer",
+          "house",
+          "chicago house",
+          "house music",
+          "eats everything",
+          "detlef",
+          "prok & fitch",
+          "shiba san",
+          "mason maynard",
+          "mihalis",
+          "safras"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet feat. Walter Phillips - Shake And Pop",
+          "description": "Follow TMRW’s Brand New playlist ► https://ffm.to/brandnewplaylist.oyd\nSubscribe here ► https://TMRW.lnk.to/YouTubeID\n\nClick the 🔔 to stay updated with our new uploads! \n\nThis music industry legend, trailblazer, and currently one of the hottest DJ’s and producers on the underground electronic music scene...Green Velvet... came into existence more than 25 years ago.\n\nWhen this very eccentric, green Mohawk wearing Green Velvet emerged, he sent shock waves throughout the House and Techno music scenes. Crowds everywhere sing along \"Shake & Pop\" along with other notable hits like: 'Bigger than Prince', 'Flash', 'La La Land', 'Lazer Beams' and 'Voicemail' just to name a few.  Even today, more than 25 years later...it is difficult to go to any electronic music festival or set and not hear music from Green Velvet/Relief Records\n\n--\n\nWelcome to the official TMRW Music YouTube channel, where we bring you the biggest dance hits first. If you like what you see, don't forget to Subscribe for more: https://TMRW.lnk.to/YouTube\n\nFollow TMRW Music: \nll Spotify: https://ffm.to/musthavehitsplaylist.oyd\nll Youtube: https://TMRW.lnk.to/YouTube\nll Instagram: http://instagram.com/tmrw_music\nll Facebook: http://www.facebook.com/musictmrw \nll Twitter: https://twitter.com/tmrw_music\nll TikTok: https://TMRW.lnk.to/TikTokID\n\nFollow Green Velvet:\nll Spotify: https://downright.lnk.to/InteruptSpotifyID\nll Facebook: https://www.facebook.com/GreenVelvetFanpage/\nll Instagram: https://www.instagram.com/officialgreenvelvet/\nll Twitter: https://twitter.com/GreenVelvet_\nll Soundcloud: https://soundcloud.com/green-velvet-1\n\n#GreenVelvet\n#WalterPhillips\n#Shake&Pop\n#TMRWmusic"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT3M44S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": false,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "320579",
+        "likeCount": "3854",
+        "favoriteCount": "0",
+        "commentCount": "105"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "YhYz8m7Yfwz9jeBKpIDH8x1tdKs",
+      "id": "g6rzavjW6IA",
+      "snippet": {
+        "publishedAt": "2011-06-24T19:53:13Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet ft. Russoul- Millie Vanillie",
+        "description": "Green Velvet and Russoul hit the studio again to create another fun and soulful track. This song speaks to those who are fake, phony, fabricated, and MILLIE VANILLIE! Lyrics:\nI'm tired of you playin' me\nAw baby naw\nYou ain't even foolin' me\nThe act is fake and you don't even have to be\nyou're lookin' so Millie Vanillie\nYea, Yea, Yea,\nOne minute you're telling me\nhow much you love me\nthen front like you're not feelin' me\nYou must be chasin' after my money\nGirl you are so Millie Vanillie\nYou ain't gonna worry me\nnaw, naw, naw\nHave me in emergency\nIf I let you'll be the end of me\nJust like Millie Vanillie\nYea, yea, yea\nSaid you were my lady ummm hummm\nTalked about marrying\nI turn around and what do I see\nOooh, you're sleepin' with my homie\nYou both are so\nMillie Vanillie\nImitators, instigators, perpetrators and the haters \nAct like they profound, they ain't movers and shakers. \nThey say they﻿ all get paper they're just crackheads pulling capers.\nLet me drop some knowledge, flowers wither into vapor just like\nMillie Vanillie",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/g6rzavjW6IA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/g6rzavjW6IA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/g6rzavjW6IA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/g6rzavjW6IA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "green velvet",
+          "russoul",
+          "milli vanilli",
+          "millie vanillie",
+          "relief records",
+          "house",
+          "disco",
+          "dance",
+          "electro",
+          "techno",
+          "cajual records",
+          "chicago",
+          "music"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet ft. Russoul- Millie Vanillie",
+          "description": "Green Velvet and Russoul hit the studio again to create another fun and soulful track. This song speaks to those who are fake, phony, fabricated, and MILLIE VANILLIE! Lyrics:\nI'm tired of you playin' me\nAw baby naw\nYou ain't even foolin' me\nThe act is fake and you don't even have to be\nyou're lookin' so Millie Vanillie\nYea, Yea, Yea,\nOne minute you're telling me\nhow much you love me\nthen front like you're not feelin' me\nYou must be chasin' after my money\nGirl you are so Millie Vanillie\nYou ain't gonna worry me\nnaw, naw, naw\nHave me in emergency\nIf I let you'll be the end of me\nJust like Millie Vanillie\nYea, yea, yea\nSaid you were my lady ummm hummm\nTalked about marrying\nI turn around and what do I see\nOooh, you're sleepin' with my homie\nYou both are so\nMillie Vanillie\nImitators, instigators, perpetrators and the haters \nAct like they profound, they ain't movers and shakers. \nThey say they﻿ all get paper they're just crackheads pulling capers.\nLet me drop some knowledge, flowers wither into vapor just like\nMillie Vanillie"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M52S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "716761",
+        "likeCount": "4628",
+        "favoriteCount": "0",
+        "commentCount": "100"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "t17-wwyZ1PZPAwdLBb5jNCCprAY",
+      "id": "xgXBbs8PKks",
+      "snippet": {
+        "publishedAt": "2011-10-09T23:03:20Z",
+        "channelId": "UCCiQZrXzAZEjqK8Qs5QYBxQ",
+        "title": "Green Velvet - Thoughts",
+        "description": "Thoughts by Green Velvet\nOn the album Green Velvet",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xgXBbs8PKks/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xgXBbs8PKks/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xgXBbs8PKks/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xgXBbs8PKks/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Brian Wright",
+        "tags": [
+          "thoughts",
+          "green",
+          "velvet"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Thoughts",
+          "description": "Thoughts by Green Velvet\nOn the album Green Velvet"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M17S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "111437",
+        "likeCount": "1237",
+        "favoriteCount": "0",
+        "commentCount": "38"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "usxmXBRA2qKU698Ghtyohcl5RW4",
+      "id": "HhmwXpeledY",
+      "snippet": {
+        "publishedAt": "2014-04-01T18:40:11Z",
+        "channelId": "UCKHAbUbHCYP-_SLy4l0VA0A",
+        "title": "Green Velvet, Harvard Bass - Lazer Beams (Original Mix) [Relief Records]",
+        "description": "Release: LAZER BEAMS - Lazer Beams (Original Mix)\nArtist(s): Green Velvet, Harvard Bass\nLabel: Relief Records (Katalog # RR2057)\nErscheinungsdatum: 2012-10-08",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HhmwXpeledY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HhmwXpeledY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HhmwXpeledY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HhmwXpeledY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HhmwXpeledY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Alexander Stöshel",
+        "tags": [
+          "Green Velvet",
+          "Harvard Bass",
+          "Lazer Beams Original Mix",
+          "Relief Records",
+          "techno"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet, Harvard Bass - Lazer Beams (Original Mix) [Relief Records]",
+          "description": "Release: LAZER BEAMS - Lazer Beams (Original Mix)\nArtist(s): Green Velvet, Harvard Bass\nLabel: Relief Records (Katalog # RR2057)\nErscheinungsdatum: 2012-10-08"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT6M20S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "1932864",
+        "likeCount": "29215",
+        "favoriteCount": "0",
+        "commentCount": "604"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "KjgLsVHnbD2NIrfPWu7qInpKPds",
+      "id": "l_RfediFJFQ",
+      "snippet": {
+        "publishedAt": "2011-09-19T22:55:26Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet - Flash (1995)",
+        "description": "1995 Classic by Green Velvet",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/l_RfediFJFQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/l_RfediFJFQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/l_RfediFJFQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/l_RfediFJFQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/l_RfediFJFQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "green velvet",
+          "flash",
+          "remix",
+          "remixes",
+          "chicago",
+          "techno",
+          "dance",
+          "underground"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Flash (1995)",
+          "description": "1995 Classic by Green Velvet"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT7M11S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "3444190",
+        "likeCount": "30368",
+        "favoriteCount": "0",
+        "commentCount": "1294"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "wIxYzL7ddsWbT8xe72B1y2995hM",
+      "id": "qfHGGQxPsTM",
+      "snippet": {
+        "publishedAt": "2017-05-08T15:03:22Z",
+        "channelId": "UC91ZniZQnL2y5qCI4_iCGvQ",
+        "title": "Green Velvet - Genedefekt",
+        "description": "From the album \"Green Velvet - Whatever\"\n\nLabel - Hussle Recordings ‎\nReleased - 18 November 2002",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qfHGGQxPsTM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qfHGGQxPsTM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qfHGGQxPsTM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qfHGGQxPsTM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "withoutSugar",
+        "tags": [
+          "techno",
+          "underground",
+          "detroit",
+          "electronic",
+          "detroit techno"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Genedefekt",
+          "description": "From the album \"Green Velvet - Whatever\"\n\nLabel - Hussle Recordings ‎\nReleased - 18 November 2002"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT2M39S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "12050",
+        "likeCount": "198",
+        "favoriteCount": "0",
+        "commentCount": "9"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "-o8kAJmWisXE938tlQxuMmJQ9WY",
+      "id": "TsXGPk8SFF0",
+      "snippet": {
+        "publishedAt": "2014-08-18T19:16:16Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet & Jay Lumen - It's All About Me (Original Mix)",
+        "description": "Download on Beatport\nhttp://www.beatport.com/track/its-all-about-me-original-mix/5665867",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TsXGPk8SFF0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TsXGPk8SFF0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TsXGPk8SFF0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TsXGPk8SFF0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "Green",
+          "Velvet",
+          "Jay",
+          "Lumen",
+          "It's",
+          "All",
+          "About",
+          "Me",
+          "Cajmere",
+          "Remix",
+          "Relief",
+          "Records"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet & Jay Lumen - It's All About Me (Original Mix)",
+          "description": "Download on Beatport\nhttp://www.beatport.com/track/its-all-about-me-original-mix/5665867"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M26S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "517031",
+        "likeCount": "4689",
+        "favoriteCount": "0",
+        "commentCount": "51"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "8r9BgOQMzEl-7MVg5qA6Mszd3Bg",
+      "id": "tyGPlglKXg0",
+      "snippet": {
+        "publishedAt": "2013-12-19T19:53:06Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet & Riva Starr - Robots (Weiss Remix)",
+        "description": "Weiss takes Robots on an eye-opening deep house voyage. Enjoy the ride!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tyGPlglKXg0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tyGPlglKXg0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tyGPlglKXg0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tyGPlglKXg0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "Green",
+          "Velvet",
+          "Riva",
+          "Starr",
+          "Weiss",
+          "Mind",
+          "Against",
+          "Robots",
+          "Harvey",
+          "McKay",
+          "Unshakable",
+          "Flash",
+          "La",
+          "Land",
+          "Bigger",
+          "Than",
+          "Prince"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet & Riva Starr - Robots (Weiss Remix)",
+          "description": "Weiss takes Robots on an eye-opening deep house voyage. Enjoy the ride!"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M41S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "764044",
+        "likeCount": "5884",
+        "favoriteCount": "0",
+        "commentCount": "125"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "7XgZSRNURKtTp3CpIAWElbaNjrA",
+      "id": "WIfaQXBBBWQ",
+      "snippet": {
+        "publishedAt": "2016-03-24T02:38:26Z",
+        "channelId": "UCLSRJhiFYx_RsyWZZrYLbeg",
+        "title": "Green Velvet - temptation",
+        "description": "Album: Walk in Love\nYear: 2005\nLabel: Relief Records (http://tinyurl.com/ht2quu7)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WIfaQXBBBWQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WIfaQXBBBWQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WIfaQXBBBWQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WIfaQXBBBWQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WIfaQXBBBWQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Babes Papes",
+        "tags": [
+          "green velvet temptation",
+          "green velvet walkin love playlist",
+          "green velvet walkin love",
+          "green velvet playlist",
+          "walkin love",
+          "green velvet walk in love album",
+          "temptation",
+          "green velvet",
+          "temptation walk in love",
+          "green",
+          "velvet",
+          "walk",
+          "love",
+          "album",
+          "playlist"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "de",
+        "localized": {
+          "title": "Green Velvet - temptation",
+          "description": "Album: Walk in Love\nYear: 2005\nLabel: Relief Records (http://tinyurl.com/ht2quu7)"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "7230",
+        "likeCount": "87",
+        "favoriteCount": "0",
+        "commentCount": "3"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "oExTo7gy0n-1q1RDJkCIjsf2qww",
+      "id": "NCxvNy5XSiM",
+      "snippet": {
+        "publishedAt": "2009-11-18T11:21:50Z",
+        "channelId": "UCjpU3vXyhmTw-6XdCHmznXA",
+        "title": "Green Velvet feat. Kid Sister - everybody wants",
+        "description": "hot new",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NCxvNy5XSiM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NCxvNy5XSiM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NCxvNy5XSiM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Electrotrends",
+        "tags": [
+          "Green",
+          "Velvet",
+          "Kid",
+          "Sister",
+          "everybody",
+          "wants",
+          "electro",
+          "dance",
+          "nikolaymollov"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet feat. Kid Sister - everybody wants",
+          "description": "hot new"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M57S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "61369",
+        "likeCount": "477",
+        "favoriteCount": "0",
+        "commentCount": "16"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "i0BZBDvev2iSLaQrGt7WXAYonfc",
+      "id": "51nFdsSEYns",
+      "snippet": {
+        "publishedAt": "2008-05-06T13:31:54Z",
+        "channelId": "UCuDm1R5cOmdLGc8VXfgduIw",
+        "title": "Green Velvet - Lalalalala feat Jamie Principle",
+        "description": "Green Velvet - Lalalalala feat Jamie Principle",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/51nFdsSEYns/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/51nFdsSEYns/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/51nFdsSEYns/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Alberto Gonzalez Moure",
+        "tags": [
+          "Green",
+          "Velvet",
+          "Lalalalala",
+          "Jamie",
+          "PrinTemazo",
+          "House",
+          "Soho",
+          "Ourense"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "es",
+        "localized": {
+          "title": "Green Velvet - Lalalalala feat Jamie Principle",
+          "description": "Green Velvet - Lalalalala feat Jamie Principle"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT7M49S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "1030288",
+        "likeCount": "3575",
+        "favoriteCount": "0",
+        "commentCount": "117"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "QaV7zCTeOYMUMbsB7mcH3pnILD4",
+      "id": "v_fiBk3BH1Q",
+      "snippet": {
+        "publishedAt": "2011-10-09T22:57:08Z",
+        "channelId": "UCCiQZrXzAZEjqK8Qs5QYBxQ",
+        "title": "Green Velvet - The Stalker",
+        "description": "The Stalker by Green Velvet\nOn the album Green Velvet",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/v_fiBk3BH1Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/v_fiBk3BH1Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/v_fiBk3BH1Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/v_fiBk3BH1Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Brian Wright",
+        "tags": [
+          "the",
+          "stalker",
+          "green",
+          "velvet"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - The Stalker",
+          "description": "The Stalker by Green Velvet\nOn the album Green Velvet"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT6M26S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "230544",
+        "likeCount": "2436",
+        "favoriteCount": "0",
+        "commentCount": "93"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "EUqdM4Q2eGxmPc8eKBwAP2_Y9GE",
+      "id": "y3gF9-Il-Zw",
+      "snippet": {
+        "publishedAt": "2011-04-01T21:05:41Z",
+        "channelId": "UC51O1xm4MuwzpPCNKn6pWoQ",
+        "title": "Green Velvet - I Want To Leave My Body",
+        "description": "Green Velvet - I Want To Leave My Body.\r\n \r\nPortamento Tracks EP, Relief Records, 1995",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/y3gF9-Il-Zw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/y3gF9-Il-Zw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/y3gF9-Il-Zw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/y3gF9-Il-Zw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "megamnd",
+        "tags": [
+          "Green Velvet",
+          "Cajmere",
+          "Curtis Jones",
+          "I want to leave my body"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - I Want To Leave My Body",
+          "description": "Green Velvet - I Want To Leave My Body.\r\n \r\nPortamento Tracks EP, Relief Records, 1995"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT9M1S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "683642",
+        "likeCount": "11348",
+        "favoriteCount": "0",
+        "commentCount": "331"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "OBNByzYIU0GxAkCRy4ZJel05sU4",
+      "id": "JYyY9NYkToc",
+      "snippet": {
+        "publishedAt": "2010-07-01T18:29:02Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet - Harmageddon",
+        "description": "http://www.facebook.com/reliefrecords\r\nC&P 2010 Relief Records.\r\n\r\nAvailable at Beatport.\r\nhttps://www.beatport.com/en-US/html/content/release/detail/258142/Harmageddon",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JYyY9NYkToc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JYyY9NYkToc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JYyY9NYkToc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JYyY9NYkToc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "green",
+          "velvet",
+          "harmageddon",
+          "relief",
+          "cajual",
+          "dance",
+          "music",
+          "techno",
+          "harmaggedon"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Harmageddon",
+          "description": "http://www.facebook.com/reliefrecords\r\nC&P 2010 Relief Records.\r\n\r\nAvailable at Beatport.\r\nhttps://www.beatport.com/en-US/html/content/release/detail/258142/Harmageddon"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M34S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "1744077",
+        "likeCount": "9888",
+        "favoriteCount": "0",
+        "commentCount": "208"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "F6Otl0WRbdGhPO4dWpGLUCgGI60",
+      "id": "Ggw8kmdez_I",
+      "snippet": {
+        "publishedAt": "2021-04-19T20:57:28Z",
+        "channelId": "UCBYxQG5MrupbHf24sxLYksQ",
+        "title": "Green Velvet - Preacher Man (Original Mix)",
+        "description": "Green Velvet - Velvet Tracks\nLabel: © Relief Records / Catalog-Nr: RR701\nGenre: House / Techno\nRelease Date: 1993\nBuy: h ttps://www.discogs.com/de/sell/release/1272821\nh ttps://www.beatport.com/track/preacher-man/6087842\nh ttps://www.deezer.com/de/track/643578312\nh ttps://music.apple.com/de/album/preacher-man/944242935?i=944242959\nh ttps://open.spotify.com/playlist/5Hwq9lgpiu7YMhgy2J5B2u\nInfos: h ttps://www.discogs.com/de/Green-Velvet-Velvet-Tracks/release/1272821\nYou like it? Buy it and support the artists!!!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Ggw8kmdez_I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Ggw8kmdez_I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Ggw8kmdez_I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Ggw8kmdez_I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Ggw8kmdez_I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "DykksiTek",
+        "tags": [
+          "House",
+          "Techno",
+          "Oldschool"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Preacher Man (Original Mix)",
+          "description": "Green Velvet - Velvet Tracks\nLabel: © Relief Records / Catalog-Nr: RR701\nGenre: House / Techno\nRelease Date: 1993\nBuy: h ttps://www.discogs.com/de/sell/release/1272821\nh ttps://www.beatport.com/track/preacher-man/6087842\nh ttps://www.deezer.com/de/track/643578312\nh ttps://music.apple.com/de/album/preacher-man/944242935?i=944242959\nh ttps://open.spotify.com/playlist/5Hwq9lgpiu7YMhgy2J5B2u\nInfos: h ttps://www.discogs.com/de/Green-Velvet-Velvet-Tracks/release/1272821\nYou like it? Buy it and support the artists!!!"
+        },
+        "defaultAudioLanguage": "de"
+      },
+      "contentDetails": {
+        "duration": "PT8M23S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": false,
+        "publicStatsViewable": false,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "2289",
+        "likeCount": "52",
+        "favoriteCount": "0",
+        "commentCount": "2"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "NB1A4MYeWV8aMcYgYodcY88bwnc",
+      "id": "_Y-aZtC0vfw",
+      "snippet": {
+        "publishedAt": "2011-10-09T23:11:35Z",
+        "channelId": "UCCiQZrXzAZEjqK8Qs5QYBxQ",
+        "title": "Green Velvet - Destination Unknown",
+        "description": "Destination Unknown by Green Velvet\nOn the album Green Velvet",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_Y-aZtC0vfw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_Y-aZtC0vfw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_Y-aZtC0vfw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_Y-aZtC0vfw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Brian Wright",
+        "tags": [
+          "destination",
+          "unknown",
+          "green",
+          "velvet"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Destination Unknown",
+          "description": "Destination Unknown by Green Velvet\nOn the album Green Velvet"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT7M56S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "866789",
+        "likeCount": "10530",
+        "favoriteCount": "0",
+        "commentCount": "327"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "_wUGBJ0n4x1OZ9c--DAifD8lhcY",
+      "id": "_rfTZlSjGQ4",
+      "snippet": {
+        "publishedAt": "2014-03-19T16:25:01Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet & Doorly - Money",
+        "description": "Now available on Cajual vs Relief compilation. Enjoy!\n\nCajual Entertainment has been home to both Cajual and Relief Records for more than 20+ years... Both labels have worked together effortlessly creating a undeniable footprint within the electronic dance music scene... Spear headed by Cajmere/Green Velvet, Cajual and Relief Records has created a foundation that has been home to many releases that still bring you to the dance floor to this day...\nThis compilation is the total package including both new releases and crowd favorites from both legendary Chicago Labels... Hear what true House/Techno music is all about.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_rfTZlSjGQ4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_rfTZlSjGQ4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_rfTZlSjGQ4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_rfTZlSjGQ4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_rfTZlSjGQ4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "Green",
+          "Velvet",
+          "Doorly",
+          "Money",
+          "Cajual",
+          "Relief",
+          "Compilation",
+          "Rainbows",
+          "Groove",
+          "Me",
+          "Bigger",
+          "Than",
+          "Prince",
+          "Shake",
+          "it",
+          "Cajmere",
+          "Flash",
+          "la la land",
+          "shake and pop"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet & Doorly - Money",
+          "description": "Now available on Cajual vs Relief compilation. Enjoy!\n\nCajual Entertainment has been home to both Cajual and Relief Records for more than 20+ years... Both labels have worked together effortlessly creating a undeniable footprint within the electronic dance music scene... Spear headed by Cajmere/Green Velvet, Cajual and Relief Records has created a foundation that has been home to many releases that still bring you to the dance floor to this day...\nThis compilation is the total package including both new releases and crowd favorites from both legendary Chicago Labels... Hear what true House/Techno music is all about."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M59S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "65909",
+        "likeCount": "1026",
+        "favoriteCount": "0",
+        "commentCount": "16"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "nciviprsLybrXtW3BCsQQRbbQl8",
+      "id": "o63rChOvHh8",
+      "snippet": {
+        "publishedAt": "2014-02-19T22:12:51Z",
+        "channelId": "UCCS5SaymiWXfZNq6rVfpGpQ",
+        "title": "Green Velvet - War On The Saints",
+        "description": "Artist : Green Velvet\nTitle : War On The Saints\nYear : 2005\nLabel : Relief Records ‎(RR2024)\n\nhttp://www.discogs.com/Green-Velvet-Temptation/release/461434",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/o63rChOvHh8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/o63rChOvHh8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/o63rChOvHh8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Crazy Techno Tracks",
+        "tags": [
+          "Green Velvet - War On The Saints",
+          "War On The Saints",
+          "Green Velvet",
+          "2005",
+          "Relief Records",
+          "RR2024",
+          "Relief",
+          "Records",
+          "War",
+          "Saints",
+          "The Saints",
+          "On",
+          "War on",
+          "Green",
+          "Velvet"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - War On The Saints",
+          "description": "Artist : Green Velvet\nTitle : War On The Saints\nYear : 2005\nLabel : Relief Records ‎(RR2024)\n\nhttp://www.discogs.com/Green-Velvet-Temptation/release/461434"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M5S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "4696",
+        "likeCount": "83",
+        "favoriteCount": "0",
+        "commentCount": "3"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "TCdkBZ8zlsH_cY1CYiGUafhg40M",
+      "id": "vaJO7VAYd2w",
+      "snippet": {
+        "publishedAt": "2017-05-08T15:09:59Z",
+        "channelId": "UC91ZniZQnL2y5qCI4_iCGvQ",
+        "title": "Green Velvet - Stranj",
+        "description": "From the album \"Green Velvet - Whatever\"\n\nLabel - Hussle Recordings ‎\nReleased - 18 November 2002",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vaJO7VAYd2w/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vaJO7VAYd2w/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vaJO7VAYd2w/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vaJO7VAYd2w/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "withoutSugar",
+        "tags": [
+          "techno",
+          "underground",
+          "detroit",
+          "electronic",
+          "detroit techno"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Stranj",
+          "description": "From the album \"Green Velvet - Whatever\"\n\nLabel - Hussle Recordings ‎\nReleased - 18 November 2002"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT4M53S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "4639",
+        "likeCount": "55",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "UKwujuY2JWBjd3D9RtxrTB9FrbY",
+      "id": "m5yPkv6IwOQ",
+      "snippet": {
+        "publishedAt": "2013-10-30T01:12:03Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet & Gary Beck - Stronger",
+        "description": "NOW AVAILABLE ON BEATPORT\n\n20 Years and not just going strong but...UNSHAKABLE\n\nGreen Velvet is both legendary and current.\n\nReach back with him and you will find La La Land...Shake and Pop...Flash.\n\nListen today and you will hear...Lazer Beams...Millie Vanillie...Bigger Than Prince.\n\nWith this new album your tomorrows will be filled with new beats... Robots...Stronger...Dance To My Beat.\n\n\nGreen Velvet clearly wants to say a heartfelt THANK YOU to his fans....to those who discovered his sound 20 years ago...with his first release \"Preacher Man\" and never left...and to those who walked into the club...dropped by the festival tent...last week and found one of their new favorite artist. Because of each of you, Green Velvet and Relief Records are still going strong and bringing great beats to our fans...Thank YOU!!!\n\nHe wants to say thank you for being unshakable...for staying true to the genre of techno ...and exploring with him the many sides of the sound. He wants to thank you for not just following him and his journey but helping him grow...helping him introduce you to artist...like...Boo Williams, Paul Johnson, DJ Sneak, Gene Farris, Nicky Romero and Harvard Bass to name a few. \n\nMost of the beats you hear on this album may be new but the innovation...the richness of the sound...the collaborations...are all a part of his trademark...part of what makes Green Velvet who he is and who he will always be. \n \nThe green mohawk and sunglasses may be what you see when he stands in front of you, but close your eyes and his sound is even more distinctive than his look...he is recognizable by the way he makes you feel.\n\nChicago is his home, where he began, but the world stage is where he lives...because that is where you are. Whether you are in Africa, Antarctica Asia, Australia Europe, North or South America, ...Green Velvet is just as at home there because you welcome him with open arms...jamming with him day or night.\n\nOn this album, he will introduce you, yet again, to new sounds and new artist. Three of the new artist competed in a world wide contest for a spot on this release...and he is so proud to bring them and their sound to you...He brings to you: Saso Recyd of Bitola Macedonia, BOOOOX (Maxime Boiron)...born in France and now living in Vietnam, and Zcarab (Thomas Hughes) of Winter Park, FL.\n\nIn this journey of life, Green Velvet wants you to stay strong...find your own beat...never let negative people or situations dampen your spirit...be positive about who you are and your gifts...know that love conquers all!!!!!\n\nWith all the moving and shaking in the industry and life...Green Velvet through the strength of God still remains...UNSHAKABLE!!!!!!! \n\n\"WHAT CANNOT BE SHAKEN WILL REMAIN\"",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/m5yPkv6IwOQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/m5yPkv6IwOQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/m5yPkv6IwOQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/m5yPkv6IwOQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "gary",
+          "beck",
+          "green velvet",
+          "stronger",
+          "unshakable",
+          "techno"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet & Gary Beck - Stronger",
+          "description": "NOW AVAILABLE ON BEATPORT\n\n20 Years and not just going strong but...UNSHAKABLE\n\nGreen Velvet is both legendary and current.\n\nReach back with him and you will find La La Land...Shake and Pop...Flash.\n\nListen today and you will hear...Lazer Beams...Millie Vanillie...Bigger Than Prince.\n\nWith this new album your tomorrows will be filled with new beats... Robots...Stronger...Dance To My Beat.\n\n\nGreen Velvet clearly wants to say a heartfelt THANK YOU to his fans....to those who discovered his sound 20 years ago...with his first release \"Preacher Man\" and never left...and to those who walked into the club...dropped by the festival tent...last week and found one of their new favorite artist. Because of each of you, Green Velvet and Relief Records are still going strong and bringing great beats to our fans...Thank YOU!!!\n\nHe wants to say thank you for being unshakable...for staying true to the genre of techno ...and exploring with him the many sides of the sound. He wants to thank you for not just following him and his journey but helping him grow...helping him introduce you to artist...like...Boo Williams, Paul Johnson, DJ Sneak, Gene Farris, Nicky Romero and Harvard Bass to name a few. \n\nMost of the beats you hear on this album may be new but the innovation...the richness of the sound...the collaborations...are all a part of his trademark...part of what makes Green Velvet who he is and who he will always be. \n \nThe green mohawk and sunglasses may be what you see when he stands in front of you, but close your eyes and his sound is even more distinctive than his look...he is recognizable by the way he makes you feel.\n\nChicago is his home, where he began, but the world stage is where he lives...because that is where you are. Whether you are in Africa, Antarctica Asia, Australia Europe, North or South America, ...Green Velvet is just as at home there because you welcome him with open arms...jamming with him day or night.\n\nOn this album, he will introduce you, yet again, to new sounds and new artist. Three of the new artist competed in a world wide contest for a spot on this release...and he is so proud to bring them and their sound to you...He brings to you: Saso Recyd of Bitola Macedonia, BOOOOX (Maxime Boiron)...born in France and now living in Vietnam, and Zcarab (Thomas Hughes) of Winter Park, FL.\n\nIn this journey of life, Green Velvet wants you to stay strong...find your own beat...never let negative people or situations dampen your spirit...be positive about who you are and your gifts...know that love conquers all!!!!!\n\nWith all the moving and shaking in the industry and life...Green Velvet through the strength of God still remains...UNSHAKABLE!!!!!!! \n\n\"WHAT CANNOT BE SHAKEN WILL REMAIN\""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT3M35S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "52698",
+        "likeCount": "438",
+        "favoriteCount": "0",
+        "commentCount": "15"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "a0zec5tksGEHwcxjYmjwJGL0fNM",
+      "id": "mfLA1imBbM4",
+      "snippet": {
+        "publishedAt": "2011-09-19T21:29:49Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet - Fake & Phony(1995)",
+        "description": "Classic Green Velvet Track!\r\n\r\nAVAILABLE ON ITUNES \r\nhttp://itunes.apple.com/us/album/lost-found/id341007975\r\n****************************************************************",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mfLA1imBbM4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mfLA1imBbM4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mfLA1imBbM4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mfLA1imBbM4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mfLA1imBbM4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "classic",
+          "answering",
+          "machine",
+          "green velvet",
+          "green velet",
+          "fake",
+          "phony",
+          "cajual",
+          "relief",
+          "electronic music",
+          "acid techno"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Fake & Phony(1995)",
+          "description": "Classic Green Velvet Track!\r\n\r\nAVAILABLE ON ITUNES \r\nhttp://itunes.apple.com/us/album/lost-found/id341007975\r\n****************************************************************"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT7M31S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "93493",
+        "likeCount": "1391",
+        "favoriteCount": "0",
+        "commentCount": "127"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "fldbB0lKpeQnmKfXmrQBvc2k7lg",
+      "id": "aVRSU9Vu3Aw",
+      "snippet": {
+        "publishedAt": "2016-03-24T02:03:10Z",
+        "channelId": "UCLSRJhiFYx_RsyWZZrYLbeg",
+        "title": "Green Velvet - bathroom",
+        "description": "Album: Walk In Love\nYear: 2005\nLabel: Relief Records (http://tinyurl.com/ht2quu7)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aVRSU9Vu3Aw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aVRSU9Vu3Aw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aVRSU9Vu3Aw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aVRSU9Vu3Aw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aVRSU9Vu3Aw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Babes Papes",
+        "tags": [
+          "green velvet bathroom",
+          "green velvet playlist",
+          "green velvet walk in love album",
+          "green velvet walk in love playlist",
+          "bathroom",
+          "walk in love",
+          "relief records",
+          "walk in love playlist",
+          "walk in love album",
+          "green",
+          "velvet",
+          "walk",
+          "in",
+          "love",
+          "playlist",
+          "album"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - bathroom",
+          "description": "Album: Walk In Love\nYear: 2005\nLabel: Relief Records (http://tinyurl.com/ht2quu7)"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M4S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "41901",
+        "likeCount": "513",
+        "favoriteCount": "0",
+        "commentCount": "21"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "M_1LM7OBb-gdie1UZ26LVisBwWw",
+      "id": "WRnj_jCM6lM",
+      "snippet": {
+        "publishedAt": "2013-08-15T22:45:06Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet - Land Of The Lost *Original 1997 Music Video*",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WRnj_jCM6lM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WRnj_jCM6lM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WRnj_jCM6lM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "green",
+          "velvet",
+          "land",
+          "of",
+          "the",
+          "lost",
+          "relief",
+          "records",
+          "techno",
+          "music",
+          "video",
+          "old",
+          "school",
+          "1997"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Land Of The Lost *Original 1997 Music Video*",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT3M54S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "12097",
+        "likeCount": "216",
+        "favoriteCount": "0",
+        "commentCount": "11"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "8ePLP5rw08tEbRduyF3jw147C5Y",
+      "id": "BmX0mRs9K5w",
+      "snippet": {
+        "publishedAt": "2011-05-10T16:58:04Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet - Harmageddon(Pleasurekraft 'sideshow' remix)",
+        "description": "Pleasureful graces Relief Records with an Awesome rendition of Green Velvet's Harmageddon!\r\n\r\nNOW AVAILABLE ON BEATPORT\r\n https://www.beatport.com/en-US/html/content/release/detail/363728/Harmageddon",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/BmX0mRs9K5w/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/BmX0mRs9K5w/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/BmX0mRs9K5w/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/BmX0mRs9K5w/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/BmX0mRs9K5w/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "harmageddon",
+          "harmegedon",
+          "harmagedon",
+          "green velvet",
+          "pleasurekraft",
+          "pleasurkraft",
+          "remix",
+          "relief records",
+          "tech house",
+          "dance music",
+          "electronic music",
+          "dj",
+          "techno",
+          "new single"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Harmageddon(Pleasurekraft 'sideshow' remix)",
+          "description": "Pleasureful graces Relief Records with an Awesome rendition of Green Velvet's Harmageddon!\r\n\r\nNOW AVAILABLE ON BEATPORT\r\n https://www.beatport.com/en-US/html/content/release/detail/363728/Harmageddon"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M35S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "78892",
+        "likeCount": "544",
+        "favoriteCount": "0",
+        "commentCount": "19"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "ws0AmK7RiAUU8Dend7jEY_s7WZs",
+      "id": "EzU4A-nKmLs",
+      "snippet": {
+        "publishedAt": "2021-08-19T09:38:32Z",
+        "channelId": "UCBYxQG5MrupbHf24sxLYksQ",
+        "title": "Green Velvet - Conniption (Original Mix)",
+        "description": "Green Velvet - Velvet Tracks\nLabel: © Relief Records / Catalog-Nr: RR701\nGenre: House / Techno\nRelease Date: 1993\nBuy: https://www.discogs.com/de/sell/release/1272821\nhttps://www.beatport.com/track/conniption/6087852\nhttps://www.deezer.com/search/Green%20Velvet%20-%20Conniption/track\nhttps://music.apple.com/us/album/conniption/944242935?i=944242969\nhttps://open.spotify.com/track/0a1gTbC4sZNCp2btcoHivh\nInfos: https://www.discogs.com/de/Green-Velvet-Velvet-Tracks/release/1272821\nYou like it? Buy it and support the artists!!!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EzU4A-nKmLs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EzU4A-nKmLs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EzU4A-nKmLs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EzU4A-nKmLs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EzU4A-nKmLs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "DykksiTek",
+        "tags": [
+          "House",
+          "Techno",
+          "Oldschool"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Conniption (Original Mix)",
+          "description": "Green Velvet - Velvet Tracks\nLabel: © Relief Records / Catalog-Nr: RR701\nGenre: House / Techno\nRelease Date: 1993\nBuy: https://www.discogs.com/de/sell/release/1272821\nhttps://www.beatport.com/track/conniption/6087852\nhttps://www.deezer.com/search/Green%20Velvet%20-%20Conniption/track\nhttps://music.apple.com/us/album/conniption/944242935?i=944242969\nhttps://open.spotify.com/track/0a1gTbC4sZNCp2btcoHivh\nInfos: https://www.discogs.com/de/Green-Velvet-Velvet-Tracks/release/1272821\nYou like it? Buy it and support the artists!!!"
+        },
+        "defaultAudioLanguage": "de"
+      },
+      "contentDetails": {
+        "duration": "PT11M48S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": false,
+        "publicStatsViewable": false,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "2417",
+        "likeCount": "65",
+        "favoriteCount": "0",
+        "commentCount": "7"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "6CynVkgeDaS_Z9X-8sDXFGCmrnM",
+      "id": "_sno46EspMU",
+      "snippet": {
+        "publishedAt": "2018-05-02T18:45:31Z",
+        "channelId": "UC-ullmdrXnV5a6-x4jkONDg",
+        "title": "Green Velvet ft. Oliver Dollar - Dance To My Beat [Relief]",
+        "description": "https://www.beatport.com/track/dance-to-my-beat-original-mix/4859773",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_sno46EspMU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_sno46EspMU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_sno46EspMU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_sno46EspMU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_sno46EspMU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "DJ Clochá",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "it",
+        "localized": {
+          "title": "Green Velvet ft. Oliver Dollar - Dance To My Beat [Relief]",
+          "description": "https://www.beatport.com/track/dance-to-my-beat-original-mix/4859773"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M27S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "921",
+        "likeCount": "14",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "MFioGVFn32it6kHAwKED1thwZ64",
+      "id": "ZZuPy5MCjQo",
+      "snippet": {
+        "publishedAt": "2013-11-05T11:50:59Z",
+        "channelId": "UCXG_nWfjBJPHsIyC5zhNEhA",
+        "title": "Green Velvet & Nathan Barato - Unstoppable (Original Mix)",
+        "description": "Buy: http://www.beatport.com/release/unshakable/1185783",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ZZuPy5MCjQo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ZZuPy5MCjQo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ZZuPy5MCjQo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ZZuPy5MCjQo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "daftsoundchannel",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet & Nathan Barato - Unstoppable (Original Mix)",
+          "description": "Buy: http://www.beatport.com/release/unshakable/1185783"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT7M22S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "16744",
+        "likeCount": "170",
+        "favoriteCount": "0",
+        "commentCount": "3"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Sds9kpDzp-enSCG96oQx0rdtkBs",
+      "id": "ivYNPCJXYCA",
+      "snippet": {
+        "publishedAt": "2014-08-18T19:16:00Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet & Jay Lumen - It's All About Me (Cajmere Remix)",
+        "description": "Enjoy!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ivYNPCJXYCA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ivYNPCJXYCA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ivYNPCJXYCA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ivYNPCJXYCA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "Green",
+          "Velvet",
+          "Jay",
+          "Lumen",
+          "It's",
+          "All",
+          "About",
+          "Me",
+          "Cajmere",
+          "Remix",
+          "Relief",
+          "Records",
+          "Green Velvet (Record Producer)",
+          "Jay lumen",
+          "its all about me",
+          "it's all about me"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet & Jay Lumen - It's All About Me (Cajmere Remix)",
+          "description": "Enjoy!"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M10S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "68584",
+        "likeCount": "590",
+        "favoriteCount": "0",
+        "commentCount": "16"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "7aRvXud7eTCPo05bAUpZ5val1oQ",
+      "id": "Qe3Q1KJ5p9Y",
+      "snippet": {
+        "publishedAt": "2011-05-27T12:30:02Z",
+        "channelId": "UCalXZpH1sqOw1spoHZG6tUA",
+        "title": "Phil Kieran & Green Velvet - Free Yourself (Original Mix)",
+        "description": " ",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Qe3Q1KJ5p9Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Qe3Q1KJ5p9Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Qe3Q1KJ5p9Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Qe3Q1KJ5p9Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Tekkhead78",
+        "tags": [
+          "Phil",
+          "Kieran",
+          "&",
+          "Green",
+          "Velvet",
+          "Free",
+          "Yourself",
+          "Original",
+          "Mix"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "de",
+        "localized": {
+          "title": "Phil Kieran & Green Velvet - Free Yourself (Original Mix)",
+          "description": " "
+        }
+      },
+      "contentDetails": {
+        "duration": "PT6M55S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "19890",
+        "likeCount": "138",
+        "favoriteCount": "0",
+        "commentCount": "8"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "cRqYzb6ZZPMU50cGfgIDHuQj6NM",
+      "id": "uhOc8LuAuy0",
+      "snippet": {
+        "publishedAt": "2011-10-09T23:22:40Z",
+        "channelId": "UCCiQZrXzAZEjqK8Qs5QYBxQ",
+        "title": "Green Velvet - Abduction",
+        "description": "Abduction by Green Velvet\nOn the album Green Velvet",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uhOc8LuAuy0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uhOc8LuAuy0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uhOc8LuAuy0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uhOc8LuAuy0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Brian Wright",
+        "tags": [
+          "abduction",
+          "green",
+          "velvet"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Abduction",
+          "description": "Abduction by Green Velvet\nOn the album Green Velvet"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT14M8S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "54023",
+        "likeCount": "544",
+        "favoriteCount": "0",
+        "commentCount": "28"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "m5COSWG6OmhtvkX5aHFmKrgzHbg",
+      "id": "vr5eP3DR3K8",
+      "snippet": {
+        "publishedAt": "2012-09-14T01:55:27Z",
+        "channelId": "UCSnSmOXlDPjMsQuoCdhmvhw",
+        "title": "Green Velvet - UFOs",
+        "description": "http://www.discogs.com/Green-Velvet-Walk-In-Love/release/474603\n\nLabel: Relief Records -- RR2025-2 \nFormat: CD, Album \nCountry: US \nReleased: Jun 2005 \nGenre: Electronic\nStyle: House, Techno, Electro",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vr5eP3DR3K8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vr5eP3DR3K8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vr5eP3DR3K8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "TheRealTechnoShit",
+        "tags": [
+          "Green",
+          "Velvet",
+          "UFOs"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - UFOs",
+          "description": "http://www.discogs.com/Green-Velvet-Walk-In-Love/release/474603\n\nLabel: Relief Records -- RR2025-2 \nFormat: CD, Album \nCountry: US \nReleased: Jun 2005 \nGenre: Electronic\nStyle: House, Techno, Electro"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT3M14S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "13210",
+        "likeCount": "208",
+        "favoriteCount": "0",
+        "commentCount": "7"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "fxE-XJU8H2d49DWpROSLtlrShgI",
+      "id": "9ZS7VG45pBg",
+      "snippet": {
+        "publishedAt": "2015-10-29T20:00:01Z",
+        "channelId": "UCuED6By6MiMj4Zv7P7Zq3Og",
+        "title": "Technasia & Green Velvet - Suga (Original Mix)",
+        "description": "Technasia & Green Velvet - Suga (Original Mix) \nDownload on iTunes - http://po.st/iSuga\nSubscribe for more: http://smarturl.it/MOSAUYT\n\n\n\n\nhttp://www.facebook.com/MinistryofSou...\nhttps://soundcloud.com/ministryofsoun...\n\nWelcome to the official TMRW Music YouTube channel, where we bring you the biggest dance hits first from Hussle Recordings, Downright Music, Astrx and more. If you like what you see, don't forget to Subscribe for more: https://TMRW.lnk.to/YouTube\n\nFollow us online:\nhttp://www.tmrw.com.au\nhttp://open.spotify.com/user/husslerecordings\nhttp://www.facebook.com/musictmrw\nhttp://instagram.com/tmrw_music",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9ZS7VG45pBg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9ZS7VG45pBg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9ZS7VG45pBg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9ZS7VG45pBg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9ZS7VG45pBg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "TMRW Music",
+        "tags": [
+          "Technasia",
+          "Green Velvet",
+          "velvet",
+          "technasia",
+          "suga",
+          "mix",
+          "green",
+          "original",
+          "Ministry of Sound",
+          "ministry of sound",
+          "Australia",
+          "AU",
+          "Aus",
+          "dance music",
+          "music",
+          "playlist",
+          "DJ",
+          "official video"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Technasia & Green Velvet - Suga (Original Mix)",
+          "description": "Technasia & Green Velvet - Suga (Original Mix) \nDownload on iTunes - http://po.st/iSuga\nSubscribe for more: http://smarturl.it/MOSAUYT\n\n\n\n\nhttp://www.facebook.com/MinistryofSou...\nhttps://soundcloud.com/ministryofsoun...\n\nWelcome to the official TMRW Music YouTube channel, where we bring you the biggest dance hits first from Hussle Recordings, Downright Music, Astrx and more. If you like what you see, don't forget to Subscribe for more: https://TMRW.lnk.to/YouTube\n\nFollow us online:\nhttp://www.tmrw.com.au\nhttp://open.spotify.com/user/husslerecordings\nhttp://www.facebook.com/musictmrw\nhttp://instagram.com/tmrw_music"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT6M42S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "31269",
+        "likeCount": "398",
+        "favoriteCount": "0",
+        "commentCount": "3"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "IcjZ84qK-5L5hz_3HoXrG_jS1Mg",
+      "id": "1U6KqRj54Lg",
+      "snippet": {
+        "publishedAt": "2016-10-23T15:29:28Z",
+        "channelId": "UCSnSmOXlDPjMsQuoCdhmvhw",
+        "title": "Green Velvet - Stormy Weather",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1U6KqRj54Lg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1U6KqRj54Lg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1U6KqRj54Lg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/1U6KqRj54Lg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/1U6KqRj54Lg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "TheRealTechnoShit",
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Stormy Weather",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M2S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "53659",
+        "likeCount": "1229",
+        "favoriteCount": "0",
+        "commentCount": "24"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "j4fXSi5qn1d12CwzOJda6QadjgE",
+      "id": "kq1UVpVgHmA",
+      "snippet": {
+        "publishedAt": "2010-12-16T23:44:48Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet \"Flash\"(Jamie Jones remix)",
+        "description": "www.facebook.com/reliefrecords\r\nNew Green Velvet Flash remix by Jamie Jones\r\n\r\nOnly on Beatport:\r\nhttps://www.beatport.com/en-US/html/content/release/detail/315015/Flash%20Remixes",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kq1UVpVgHmA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kq1UVpVgHmA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kq1UVpVgHmA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kq1UVpVgHmA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kq1UVpVgHmA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "Green Velvet",
+          "flash",
+          "techno",
+          "uk",
+          "jamie jones",
+          "relief records",
+          "cajual records",
+          "dance",
+          "remixes",
+          "house"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet \"Flash\"(Jamie Jones remix)",
+          "description": "www.facebook.com/reliefrecords\r\nNew Green Velvet Flash remix by Jamie Jones\r\n\r\nOnly on Beatport:\r\nhttps://www.beatport.com/en-US/html/content/release/detail/315015/Flash%20Remixes"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M59S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "420473",
+        "likeCount": "2549",
+        "favoriteCount": "0",
+        "commentCount": "80"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "L_bp3WMU9C5N-Lu3J5vdBM_HUTY",
+      "id": "TXuUmb-UsYY",
+      "snippet": {
+        "publishedAt": "2010-12-17T01:52:15Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet \"Flash\" (Nicky Romero remix)",
+        "description": "www.facebook.com/reliefrecords\r\nNew Green Velvet Flash remix by Nicky Romero\r\n\r\nOnly on Beatport:\r\nhttps://www.beatport.com/en-US/html/content/release/detail/315015/Flash%20Remixes",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TXuUmb-UsYY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TXuUmb-UsYY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TXuUmb-UsYY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TXuUmb-UsYY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TXuUmb-UsYY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "relief",
+          "dutch. house",
+          "techno",
+          "dance",
+          "remix"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet \"Flash\" (Nicky Romero remix)",
+          "description": "www.facebook.com/reliefrecords\r\nNew Green Velvet Flash remix by Nicky Romero\r\n\r\nOnly on Beatport:\r\nhttps://www.beatport.com/en-US/html/content/release/detail/315015/Flash%20Remixes"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT4M16S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "922363",
+        "likeCount": "5031",
+        "favoriteCount": "0",
+        "commentCount": "332"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "CApOyPQMJiNkyR-_61P_HFPB25g",
+      "id": "lbvUTJRYkSU",
+      "snippet": {
+        "publishedAt": "2012-06-06T17:08:32Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet - Preacher Man (2012 Remix)",
+        "description": "Green Velvet reworks 1993 classic",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lbvUTJRYkSU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lbvUTJRYkSU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lbvUTJRYkSU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lbvUTJRYkSU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "rev",
+          "trotter",
+          "green",
+          "velvet",
+          "preacher",
+          "man",
+          "remix",
+          "cajual",
+          "relief",
+          "records",
+          "cajmere",
+          "Chicago",
+          "phil",
+          "kieran",
+          "keiran",
+          "underground",
+          "Curtis Jones (Musical Artist)"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Preacher Man (2012 Remix)",
+          "description": "Green Velvet reworks 1993 classic"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT8M16S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "282585",
+        "likeCount": "3122",
+        "favoriteCount": "0",
+        "commentCount": "138"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Jf474v32vwihwksG0FsvjWaKJF0",
+      "id": "T8lShfBVN3U",
+      "snippet": {
+        "publishedAt": "2013-04-22T20:52:18Z",
+        "channelId": "UCmODgoSE_4b2sxu3Ytmygkg",
+        "title": "Green Velvet - Bigger Than Prince (Original Mix)",
+        "description": "* Artists/s: Green Velvet -- Bigger Than Prince (Original Mix)\n* Release-Date: 2013-04-08 (Beatport)\n* Label: Circus Recordings\n* Genre: Indie/Nu-Disco\n* Beatport: http://www.beatport.com/track/bigger-than-prince-original-mix/4257415 \n* Facebook: https://www.facebook.com/GreenVelvetFanpage \n\n* Picture: http://sangredeltoro.tumblr.com/post/43314782959\n\n------------------------------------------------------------------------------\n\n** (Info) Copyright Infrigement:**\nOBS! We do not own any of these tracks, all tracks are reserved for the producers of these tracks.  If the people behind the track/s ask us to move the material we will do it immediately!\n\nIf you like what you hear please support the owners of the tracks by purchase their material\n\n------------------------------------------------------------------------------\n\n* E-mail: pontussone@gmail.com\n* Soundcloud (pontussONe): http://soundcloud.com/pontussoneoffical \n\n//pontussONe",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/T8lShfBVN3U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/T8lShfBVN3U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/T8lShfBVN3U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/T8lShfBVN3U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "pontussONe",
+        "tags": [
+          "Green Velvet",
+          "Bigger Than Prince",
+          "Big",
+          "Prince",
+          "Circus Recordings",
+          "Indie-Dance",
+          "Nu-Disco",
+          "Indie/Nu-Disco",
+          "Beatport",
+          "Soundcloud",
+          "Youtube",
+          "Tumblr",
+          "Electronic Music",
+          "House",
+          "Dance",
+          "House Music (Musical Genre)"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet - Bigger Than Prince (Original Mix)",
+          "description": "* Artists/s: Green Velvet -- Bigger Than Prince (Original Mix)\n* Release-Date: 2013-04-08 (Beatport)\n* Label: Circus Recordings\n* Genre: Indie/Nu-Disco\n* Beatport: http://www.beatport.com/track/bigger-than-prince-original-mix/4257415 \n* Facebook: https://www.facebook.com/GreenVelvetFanpage \n\n* Picture: http://sangredeltoro.tumblr.com/post/43314782959\n\n------------------------------------------------------------------------------\n\n** (Info) Copyright Infrigement:**\nOBS! We do not own any of these tracks, all tracks are reserved for the producers of these tracks.  If the people behind the track/s ask us to move the material we will do it immediately!\n\nIf you like what you hear please support the owners of the tracks by purchase their material\n\n------------------------------------------------------------------------------\n\n* E-mail: pontussone@gmail.com\n* Soundcloud (pontussONe): http://soundcloud.com/pontussoneoffical \n\n//pontussONe"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M39S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "272172",
+        "likeCount": "1424",
+        "favoriteCount": "0",
+        "commentCount": "60"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "f1prTLEqLx6xmmdlF6qE5u1vTaw",
+      "id": "DFlaCVFijgM",
+      "snippet": {
+        "publishedAt": "2015-12-03T22:35:20Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Patrick Topping & Green Velvet  - When Is Now (Original Mix)",
+        "description": "Now Available",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/DFlaCVFijgM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/DFlaCVFijgM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/DFlaCVFijgM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/DFlaCVFijgM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "Patrick Topping",
+          "Green Velvet (Record Producer)",
+          "Original"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Patrick Topping & Green Velvet  - When Is Now (Original Mix)",
+          "description": "Now Available"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M16S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "741727",
+        "likeCount": "9773",
+        "favoriteCount": "0",
+        "commentCount": "110"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "wOFg_Oq90S8MN-uk4Wi1jVT66JE",
+      "id": "aPQR3xleBjM",
+      "snippet": {
+        "publishedAt": "2013-11-04T17:52:51Z",
+        "channelId": "UCTQqrOsFi1Rxta5R9mpbX3g",
+        "title": "Green Velvet & Craig Williams - Paradise",
+        "description": "NOW AVAILABLE ON BEATPORT\n\n20 Years and not just going strong but...UNSHAKABLE\n\nGreen Velvet is both legendary and current.\n\nReach back with him and you will find La La Land...Shake and Pop...Flash.\n\nListen today and you will hear...Lazer Beams...Millie Vanillie...Bigger Than Prince.\n\nWith this new album your tomorrows will be filled with new beats... Robots...Stronger...Dance To My Beat.\n\n\nGreen Velvet clearly wants to say a heartfelt THANK YOU to his fans....to those who discovered his sound 20 years ago...with his first release \"Preacher Man\" and never left...and to those who walked into the club...dropped by the festival tent...last week and found one of their new favorite artist. Because of each of you, Green Velvet and Relief Records are still going strong and bringing great beats to our fans...Thank YOU!!!\n\nHe wants to say thank you for being unshakable...for staying true to the genre of techno ...and exploring with him the many sides of the sound. He wants to thank you for not just following him and his journey but helping him grow...helping him introduce you to artist...like...Boo Williams, Paul Johnson, DJ Sneak, Gene Farris, Nicky Romero and Harvard Bass to name a few. \n\nMost of the beats you hear on this album may be new but the innovation...the richness of the sound...the collaborations...are all a part of his trademark...part of what makes Green Velvet who he is and who he will always be. \n \nThe green mohawk and sunglasses may be what you see when he stands in front of you, but close your eyes and his sound is even more distinctive than his look...he is recognizable by the way he makes you feel.\n\nChicago is his home, where he began, but the world stage is where he lives...because that is where you are. Whether you are in Africa, Antarctica Asia, Australia Europe, North or South America, ...Green Velvet is just as at home there because you welcome him with open arms...jamming with him day or night.\n\nOn this album, he will introduce you, yet again, to new sounds and new artist. Three of the new artist competed in a world wide contest for a spot on this release...and he is so proud to bring them and their sound to you...He brings to you: Saso Recyd of Bitola Macedonia, BOOOOX (Maxime Boiron)...born in France and now living in Vietnam, and Zcarab (Thomas Hughes) of Winter Park, FL.\n\nIn this journey of life, Green Velvet wants you to stay strong...find your own beat...never let negative people or situations dampen your spirit...be positive about who you are and your gifts...know that love conquers all!!!!!\n\nWith all the moving and shaking in the industry and life...Green Velvet through the strength of God still remains...UNSHAKABLE!!!!!!! \n\n\"WHAT CANNOT BE SHAKEN WILL REMAIN\"",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aPQR3xleBjM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aPQR3xleBjM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aPQR3xleBjM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aPQR3xleBjM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Green Velvet",
+        "tags": [
+          "records",
+          "Green Velvet (Musical Artist)",
+          "craig williams",
+          "paradise",
+          "unshakable",
+          "stronger",
+          "Robots",
+          "Move To My beat"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Green Velvet & Craig Williams - Paradise",
+          "description": "NOW AVAILABLE ON BEATPORT\n\n20 Years and not just going strong but...UNSHAKABLE\n\nGreen Velvet is both legendary and current.\n\nReach back with him and you will find La La Land...Shake and Pop...Flash.\n\nListen today and you will hear...Lazer Beams...Millie Vanillie...Bigger Than Prince.\n\nWith this new album your tomorrows will be filled with new beats... Robots...Stronger...Dance To My Beat.\n\n\nGreen Velvet clearly wants to say a heartfelt THANK YOU to his fans....to those who discovered his sound 20 years ago...with his first release \"Preacher Man\" and never left...and to those who walked into the club...dropped by the festival tent...last week and found one of their new favorite artist. Because of each of you, Green Velvet and Relief Records are still going strong and bringing great beats to our fans...Thank YOU!!!\n\nHe wants to say thank you for being unshakable...for staying true to the genre of techno ...and exploring with him the many sides of the sound. He wants to thank you for not just following him and his journey but helping him grow...helping him introduce you to artist...like...Boo Williams, Paul Johnson, DJ Sneak, Gene Farris, Nicky Romero and Harvard Bass to name a few. \n\nMost of the beats you hear on this album may be new but the innovation...the richness of the sound...the collaborations...are all a part of his trademark...part of what makes Green Velvet who he is and who he will always be. \n \nThe green mohawk and sunglasses may be what you see when he stands in front of you, but close your eyes and his sound is even more distinctive than his look...he is recognizable by the way he makes you feel.\n\nChicago is his home, where he began, but the world stage is where he lives...because that is where you are. Whether you are in Africa, Antarctica Asia, Australia Europe, North or South America, ...Green Velvet is just as at home there because you welcome him with open arms...jamming with him day or night.\n\nOn this album, he will introduce you, yet again, to new sounds and new artist. Three of the new artist competed in a world wide contest for a spot on this release...and he is so proud to bring them and their sound to you...He brings to you: Saso Recyd of Bitola Macedonia, BOOOOX (Maxime Boiron)...born in France and now living in Vietnam, and Zcarab (Thomas Hughes) of Winter Park, FL.\n\nIn this journey of life, Green Velvet wants you to stay strong...find your own beat...never let negative people or situations dampen your spirit...be positive about who you are and your gifts...know that love conquers all!!!!!\n\nWith all the moving and shaking in the industry and life...Green Velvet through the strength of God still remains...UNSHAKABLE!!!!!!! \n\n\"WHAT CANNOT BE SHAKEN WILL REMAIN\""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M36S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "23932",
+        "likeCount": "268",
+        "favoriteCount": "0",
+        "commentCount": "8"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 42,
+    "resultsPerPage": 42
+  }
+}

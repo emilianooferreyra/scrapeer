@@ -19,7 +19,7 @@ export type Playlist = {
   id: string;
   name: string;
   artist: string;
-  kind: 'album' | 'track';
+  kind: 'album' | 'playlist' | 'track';
   coverUrl: string | null;
   sourceUrl: string;
   /** Display name of the source, from the service. */
@@ -34,4 +34,11 @@ export type PlaylistWithSongs = Playlist & {
   songs: Song[];
   trackCount: number;
   duration: number;
+};
+
+/** How the player names each kind of entry. */
+export const KIND_LABEL: Record<Playlist['kind'], string> = {
+  album: 'Álbum',
+  playlist: 'Playlist',
+  track: 'Track',
 };

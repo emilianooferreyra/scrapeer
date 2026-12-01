@@ -19,6 +19,26 @@ describe("parseYouTubeUrl", () => {
     expect(parseYouTubeUrl(new URL(link))).toEqual({ kind: "video", id: ID });
   });
 
+  it.each([
+    [
+      "https://www.youtube.com/playlist?list=PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+      "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+    ],
+    [
+      "https://music.youtube.com/playlist?list=OLAK5uy_m3RUSrG0RAPj6mwVmXxQOpAKU9XjWQJmQ",
+      "OLAK5uy_m3RUSrG0RAPj6mwVmXxQOpAKU9XjWQJmQ",
+    ],
+  ])("%s is a playlist", (link, id) => {
+    expect(parseYouTubeUrl(new URL(link))).toEqual({ kind: "playlist", id });
+  });
+
+  it.each([["https://www.youtube.com/playlist"], ["https://www.youtube.com/playlist?list=x"]])(
+    "%s is not a playlist link",
+    (link) => {
+      expect(parseYouTubeUrl(new URL(link))).toBeNull();
+    },
+  );
+
   it("a video inside a playlist is still that video", () => {
     expect(parseYouTubeUrl(new URL(`https://www.youtube.com/watch?v=${ID}&list=PL123`))).toEqual({
       kind: "video",

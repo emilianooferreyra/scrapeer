@@ -69,7 +69,7 @@ describe("createScrapeer().resolve", () => {
       error: {
         kind: "unsupported",
         message:
-          "For now only MusicBrainz release or recording links and YouTube video links work.",
+          "For now only MusicBrainz release or recording links and YouTube video or playlist links work.",
       },
     });
     expect(get).not.toHaveBeenCalled();
@@ -233,7 +233,7 @@ describe("SOURCES", () => {
       "youtube",
       "youtube",
       null,
-      null,
+      "youtube",
     ]);
   });
 

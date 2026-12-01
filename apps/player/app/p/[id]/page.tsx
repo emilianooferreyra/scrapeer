@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ViewTransition } from 'react';
 import { getPlaylistWithSongs } from '@/lib/library';
+import { KIND_LABEL } from '@/lib/types';
 import { formatDuration } from '@/lib/utils';
 import { Ambient } from '@/app/ambient';
 import { TrackTable } from './track-table';
@@ -45,7 +46,7 @@ export default async function PlaylistPage({
             )}
           </ViewTransition>
           <div>
-            <div className={styles.eyebrow}>{playlist.kind === 'album' ? 'Álbum' : 'Track'} · {playlist.source}</div>
+            <div className={styles.eyebrow}>{KIND_LABEL[playlist.kind]} · {playlist.source}</div>
             <h1 className={styles.title}>{playlist.name}</h1>
             <div className={styles.meta}>
               {playlist.artist ? <span>{playlist.artist}</span> : null}

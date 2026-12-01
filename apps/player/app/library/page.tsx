@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Suspense, ViewTransition } from 'react';
 import { getPlaylists, searchSongs } from '@/lib/library';
+import { KIND_LABEL } from '@/lib/types';
 import { Ambient } from '@/app/ambient';
 import { TrackTable } from '@/app/p/[id]/track-table';
 import screen from '@/app/screen.module.css';
@@ -70,7 +71,7 @@ async function Albums() {
               <ViewTransition name={`cover-${playlist.id}`} share="morph">
                 {playlist.coverUrl ? <img src={playlist.coverUrl} alt="" /> : <div />}
               </ViewTransition>
-              <span className={styles.kind}>{playlist.kind === 'album' ? 'Álbum' : 'Track'}</span>
+              <span className={styles.kind}>{KIND_LABEL[playlist.kind]}</span>
             </div>
             <div className={styles.name}>{playlist.name}</div>
             <div className={styles.artist}>{playlist.artist}</div>

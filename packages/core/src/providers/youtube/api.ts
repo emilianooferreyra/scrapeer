@@ -23,3 +23,27 @@ export const ApiVideo = z.object({
 export type ApiVideo = z.infer<typeof ApiVideo>;
 
 export const ApiVideoList = z.object({ items: z.array(ApiVideo) });
+
+/** playlists.list: the title and how many entries the playlist holds. */
+export const ApiPlaylistList = z.object({
+  items: z.array(
+    z.object({
+      id: z.string(),
+      snippet: z.object({ title: z.string() }),
+      contentDetails: z.object({ itemCount: z.number().int().nonnegative() }),
+    }),
+  ),
+});
+
+/** One playlistItems.list entry; private and deleted videos still appear, with a placeholder title. */
+export const ApiPlaylistItem = z.object({
+  snippet: z.object({ title: z.string(), position: z.number().int().nonnegative() }),
+  contentDetails: z.object({ videoId: z.string() }),
+  status: z.object({ privacyStatus: z.string().optional() }).optional(),
+});
+export type ApiPlaylistItem = z.infer<typeof ApiPlaylistItem>;
+
+export const ApiPlaylistItemList = z.object({
+  items: z.array(ApiPlaylistItem),
+  nextPageToken: z.string().optional(),
+});
