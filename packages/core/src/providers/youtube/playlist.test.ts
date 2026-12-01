@@ -24,7 +24,7 @@ const videos = () => ApiVideoList.parse(JSON.parse(VIDEOS));
 
 type Bodies = { playlists?: string; playlistItems?: string; videos?: string };
 
-async function resolve(bodies: Bodies = {}) {
+async function resolve(bodies: Bodies = {}, link = LINK) {
   const answers = { playlists: PLAYLIST, playlistItems: ITEMS, videos: VIDEOS, ...bodies };
   const get = vi.fn<HttpTransport["get"]>(
     async (url): Promise<Result<TransportResponse, ScrapeError>> => {
@@ -46,7 +46,7 @@ async function resolve(bodies: Bodies = {}) {
       });
     },
   );
-  const result = await youtube.resolve(new URL(LINK), {
+  const result = await youtube.resolve(new URL(link), {
     transport: { id: "http", get },
     logger: silentLogger,
     apiKey: KEY,
@@ -54,8 +54,8 @@ async function resolve(bodies: Bodies = {}) {
   return { result, get };
 }
 
-async function playlist(bodies?: Bodies) {
-  const { result, get } = await resolve(bodies);
+async function playlist(bodies?: Bodies, link?: string) {
+  const { result, get } = await resolve(bodies, link);
   if (!result.ok || result.value.kind !== "collection") throw new Error(JSON.stringify(result));
   return { ...result.value, get };
 }
@@ -144,7 +144,8 @@ describe("youtube.resolve of a playlist", () => {
     expect(page.items).toHaveLength(42);
     expect(page.items[1]).toMatchObject({
       id: hidden[0],
-      title: "Private video",
+      // YouTube's placeholder is not the video's title: missing data is null (AGENTS.md).
+      title: null,
       availability: "unavailable",
       artist: null,
       durationSec: null,
@@ -154,8 +155,70 @@ describe("youtube.resolve of a playlist", () => {
       artworkUrl: null,
       collection: { id: LIST, position: 2 },
     });
-    expect(page.items[2]).toMatchObject({ title: "Deleted video", availability: "unavailable" });
+    expect(page.items[2]).toMatchObject({ title: null, availability: "unavailable" });
     expect(page.items[3]?.availability).toBe("available");
+  });
+
+  it("an empty nextPageToken means there is no further page", async () => {
+    const { page } = await playlist({
+      playlistItems: JSON.stringify({ ...items(), nextPageToken: "" }),
+    });
+    expect(page.nextCursor).toBeNull();
+  });
+
+  it("an untitled video takes the playlist entry's title; with neither, its title is null", async () => {
+    const list = videos();
+    const blank = list.items.map((video, index) =>
+      index < 2 ? { ...video, snippet: { ...video.snippet, title: "  " } } : video,
+    );
+    const entries = items();
+    const changed = entries.items.map((item, index) =>
+      index === 1 ? { ...item, snippet: { ...item.snippet, title: " " } } : item,
+    );
+    const { page } = await playlist({
+      videos: JSON.stringify({ items: blank }),
+      playlistItems: JSON.stringify({ ...entries, items: changed }),
+    });
+    expect(page.items).toHaveLength(42);
+    expect(page.items[0]).toMatchObject({
+      title: "Green Velvet & Patrick Topping - Voicemail",
+      availability: "available",
+    });
+    expect(page.items[1]).toMatchObject({ title: null, availability: "available" });
+  });
+
+  it("a YouTube Music album (OLAK5uy_) is an album, by the artist of its Topic channel", async () => {
+    const album = "OLAK5uy_m3RUSrG0RAPj6mwVmXxQOpAKU9XjWQJmQ";
+    const { collection } = await playlist(
+      {
+        playlists: JSON.stringify({
+          items: [
+            {
+              id: album,
+              snippet: { title: "Whatever", channelTitle: "Green Velvet - Topic" },
+              contentDetails: { itemCount: 42 },
+            },
+          ],
+        }),
+      },
+      `https://music.youtube.com/playlist?list=${album}`,
+    );
+    expect(collection).toMatchObject({ id: album, type: "album", artist: "Green Velvet" });
+  });
+
+  it("a playlist keeps no artist, even when its owner is a Topic channel", async () => {
+    const { collection } = await playlist({
+      playlists: JSON.stringify({
+        items: [
+          {
+            id: LIST,
+            snippet: { title: "Mix", channelTitle: "Green Velvet - Topic" },
+            contentDetails: { itemCount: 42 },
+          },
+        ],
+      }),
+    });
+    expect(collection).toMatchObject({ type: "playlist", artist: null });
   });
 
   it("a playlist YouTube does not return is not_found, after one call", async () => {

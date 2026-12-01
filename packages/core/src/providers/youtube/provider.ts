@@ -85,6 +85,8 @@ function description(raw: string | undefined): string | null {
 const watchUrl = (id: string) => `https://www.youtube.com/watch?v=${id}`;
 const playlistUrl = (id: string) => `https://www.youtube.com/playlist?list=${id}`;
 const VIDEO_PARTS = "snippet,contentDetails,statistics,status";
+/** Playlist ids YouTube Music gives to albums. */
+const ALBUM_PREFIX = "OLAK5uy_";
 
 function withHash(record: Omit<TrackInput, "provenance">, provenance: BaseProvenance): TrackInput {
   return {
@@ -95,7 +97,7 @@ function withHash(record: Omit<TrackInput, "provenance">, provenance: BaseProven
 
 function toTrack(
   video: ApiVideo,
-  title: string,
+  title: string | null,
   provenance: BaseProvenance,
   collection: TrackInput["collection"] = null,
 ): TrackInput {
@@ -130,12 +132,11 @@ function toTrack(
 }
 
 /**
- * A playlist entry videos.list did not return: private or deleted. It keeps its place; its
- * title is the one the playlist shows ("Private video"), and everything else is unknown.
+ * A playlist entry videos.list did not return: private or deleted. It keeps its place; the
+ * title the playlist shows ("Private video") is a placeholder, not data, so it is null too.
  */
 function unavailableTrack(
   videoId: string,
-  title: string,
   collection: TrackInput["collection"],
   provenance: BaseProvenance,
 ): TrackInput {
@@ -146,7 +147,7 @@ function unavailableTrack(
       id: videoId,
       url: watchUrl(videoId),
       artist: null,
-      title,
+      title: null,
       durationSec: null,
       plays: null,
       popularity: null,
@@ -336,18 +337,21 @@ async function resolvePlaylist(
   for (const entry of entries) {
     const place = { id, position: entry.snippet.position + 1 };
     const video = found.get(entry.contentDetails.videoId);
-    const name = cleanText(video?.snippet.title ?? entry.snippet.title);
-    if (name === null) {
-      return err(
-        failure("parse_failed", `YouTube playlist entry ${place.position} has no title.`, url),
-      );
-    }
     items.push(
       video === undefined
-        ? unavailableTrack(entry.contentDetails.videoId, name, place, page.value.provenance)
-        : toTrack(video, name, detailsProvenance, place),
+        ? unavailableTrack(entry.contentDetails.videoId, place, page.value.provenance)
+        : toTrack(
+            video,
+            // One untitled video must not sink the playlist: the entry's title, else null.
+            cleanText(video.snippet.title) ?? cleanText(entry.snippet.title),
+            detailsProvenance,
+            place,
+          ),
     );
   }
+  const token = page.value.data.nextPageToken;
+  // YouTube Music albums are playlists with this prefix; only they have an artist (Topic channel).
+  const isAlbum = id.startsWith(ALBUM_PREFIX);
 
   const collection: Omit<CollectionInput, "provenance"> = {
     schemaVersion: SCHEMA_VERSION,
@@ -355,9 +359,9 @@ async function resolvePlaylist(
     id,
     url: playlistUrl(id),
     title,
-    type: "playlist",
+    type: isAlbum ? "album" : "playlist",
     // A playlist's owner is whoever made the list, not the artist.
-    artist: null,
+    artist: isAlbum ? artist(meta.snippet.channelTitle) : null,
     license: null,
     trackCount: meta.contentDetails.itemCount,
   };
@@ -374,7 +378,7 @@ async function resolvePlaylist(
           ),
         },
       },
-      page: { items, nextCursor: page.value.data.nextPageToken ?? null },
+      page: { items, nextCursor: token === undefined || token === "" ? null : token },
     },
     url,
   );

@@ -29,7 +29,7 @@ export const ApiPlaylistList = z.object({
   items: z.array(
     z.object({
       id: z.string(),
-      snippet: z.object({ title: z.string() }),
+      snippet: z.object({ title: z.string(), channelTitle: z.string().optional() }),
       contentDetails: z.object({ itemCount: z.number().int().nonnegative() }),
     }),
   ),

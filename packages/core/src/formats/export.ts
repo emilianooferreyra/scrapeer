@@ -48,7 +48,7 @@ function truncateUtf8(text: string, maxBytes: number): string {
 /** "Artist - Title (id8).ext": readable, stable for the same link, unique across editions. */
 function fileName(resource: Resource, extension: string): string {
   const { artist, title, id } = resource.kind === "track" ? resource.track : resource.collection;
-  const label = artist === null ? title : `${artist} - ${title}`;
+  const label = [artist, title].filter((part) => part !== null).join(" - ");
   const cleaned = label.replace(/./gsu, safeChar).replace(/^[.\s]+|[.\s]+$/g, "");
   const safe = truncateUtf8(cleaned, MAX_LABEL_BYTES).trimEnd() || "untitled";
   return `${safe} (${id.slice(0, 8)}).${extension}`;

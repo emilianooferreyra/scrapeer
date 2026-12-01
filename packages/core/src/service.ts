@@ -63,7 +63,7 @@ const PROVIDERS: readonly Registered[] = [
       /^((www|m|music)\.)?youtube\.com\/watch\?(.*&)?v=[\w-]{11}(&.*)?$/,
       /^((www|m|music)\.)?youtube\.com\/(shorts|embed|live)\/[\w-]{11}\/?(\?.*)?$/,
       /^youtu\.be\/[\w-]{11}\/?(\?.*)?$/,
-      /^((www|m|music)\.)?youtube\.com\/playlist\?(.*&)?list=[\w-]{10,64}(&.*)?$/,
+      /^((www|m|music)\.)?youtube\.com\/playlist\/?\?(.*&)?list=[\w-]{10,64}(&.*)?$/,
     ],
     retryOnRateLimit: false,
     accepts: "YouTube video or playlist links",
