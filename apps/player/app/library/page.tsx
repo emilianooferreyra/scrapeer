@@ -25,7 +25,7 @@ async function Results({ searchParams }: Props) {
       </div>
       {songs.length > 0 ? (
         <div className={styles.tableBox}>
-          <TrackTable songs={songs} />
+          <TrackTable songs={songs} showAlbum />
         </div>
       ) : (
         <p className={screen.empty}>Ningún track de la biblioteca coincide. Probá con otro título, artista o álbum.</p>
@@ -65,7 +65,7 @@ async function Albums() {
       <Ambient covers={playlists.flatMap((p) => (p.coverUrl ? [p.coverUrl] : []))} />
       <div className={styles.grid}>
         {playlists.map((playlist) => (
-          <Link key={playlist.id} href={`/p/${playlist.id}`} className={styles.item}>
+          <Link key={playlist.id} href={`/p/${playlist.id}?from=library`} className={styles.item}>
             <div className={styles.art}>
               <ViewTransition name={`cover-${playlist.id}`} share="morph">
                 {playlist.coverUrl ? <img src={playlist.coverUrl} alt="" /> : <div />}

@@ -6,7 +6,17 @@ import { formatDuration } from '@/lib/utils';
 import { useEffect, useRef } from 'react';
 import styles from './track-table.module.css';
 
-function TrackRow({ track, index, albumArtist }: { track: Song; index: number; albumArtist: string }) {
+function TrackRow({
+  track,
+  index,
+  albumArtist,
+  showAlbum,
+}: {
+  track: Song;
+  index: number;
+  albumArtist: string;
+  showAlbum: boolean;
+}) {
   const { currentTrack, playTrack, togglePlayPause, isPlaying, setActivePanel, handleKeyNavigation } =
     usePlayback();
   const isCurrentTrack = currentTrack?.id === track.id;
@@ -56,7 +66,13 @@ function TrackRow({ track, index, albumArtist }: { track: Song; index: number; a
       </td>
       <td>
         <div className={styles.name}>{track.name}</div>
-        {track.artist && track.artist !== albumArtist ? <div className={styles.artist}>{track.artist}</div> : null}
+        {showAlbum ? (
+          <div className={styles.artist}>
+            {[track.artist, track.album].filter(Boolean).join(' · ')}
+          </div>
+        ) : track.artist && track.artist !== albumArtist ? (
+          <div className={styles.artist}>{track.artist}</div>
+        ) : null}
       </td>
       <td className={styles.isrc}>{track.isrcs.length > 0 ? `${track.isrcs.length} ISRC` : '—'}</td>
       <td>
@@ -70,7 +86,16 @@ function TrackRow({ track, index, albumArtist }: { track: Song; index: number; a
   );
 }
 
-export function TrackTable({ songs, albumArtist = '' }: { songs: Song[]; albumArtist?: string }) {
+/** `showAlbum`: rows from several albums (search results) say which album each one is from. */
+export function TrackTable({
+  songs,
+  albumArtist = '',
+  showAlbum = false,
+}: {
+  songs: Song[];
+  albumArtist?: string;
+  showAlbum?: boolean;
+}) {
   const tableRef = useRef<HTMLTableElement>(null);
   const { registerPanelRef, setActivePanel, setPlaylist } = usePlayback();
 
@@ -95,7 +120,7 @@ export function TrackTable({ songs, albumArtist = '' }: { songs: Song[]; albumAr
       </thead>
       <tbody>
         {songs.map((track, index) => (
-          <TrackRow key={track.id} track={track} index={index} albumArtist={albumArtist} />
+          <TrackRow key={track.id} track={track} index={index} albumArtist={albumArtist} showAlbum={showAlbum} />
         ))}
       </tbody>
     </table>

@@ -1,13 +1,17 @@
 'use client';
 
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useSearchParams } from 'next/navigation';
 import styles from './top-nav.module.css';
 
 /** The three screens; the server only listens on 127.0.0.1. */
 export function TopNav() {
   const pathname = usePathname();
-  const home = pathname === '/' || pathname.startsWith('/p/');
+  // An album page belongs to the screen it was opened from: Biblioteca adds ?from=library.
+  const fromLibrary = useSearchParams().get('from') === 'library';
+  const album = pathname.startsWith('/p/');
+  const home = pathname === '/' || (album && !fromLibrary);
+  const library = pathname === '/library' || (album && fromLibrary);
   const tab = (active: boolean) => `${styles.tab} ${active ? styles.active : ''}`;
 
   return (
@@ -20,7 +24,7 @@ export function TopNav() {
           <Link href="/" className={tab(home)} aria-current={home ? 'page' : undefined}>
             Inicio
           </Link>
-          <Link href="/library" className={tab(pathname === '/library')} aria-current={pathname === '/library' ? 'page' : undefined}>
+          <Link href="/library" className={tab(library)} aria-current={library ? 'page' : undefined}>
             Biblioteca
           </Link>
           <Link href="/settings" className={tab(pathname === '/settings')} aria-current={pathname === '/settings' ? 'page' : undefined}>

@@ -8,6 +8,7 @@ import {
   type YouTubeMatch,
 } from '@scrapeer/core';
 import { findSong } from '@/lib/library';
+import { readYouTubeKey } from '@/lib/settings';
 
 /**
  * Finds the YouTube video for one library song, on click. Each search costs 101 of the
@@ -52,7 +53,7 @@ export async function GET(request: NextRequest) {
 
   const found = await findYouTubeVideo(
     { artist: song.artist, title: song.name, durationSec: song.duration > 0 ? song.duration : null },
-    { transport, logger: silentLogger, apiKey: process.env.SCRAPEER_YOUTUBE_API_KEY ?? '' }
+    { transport, logger: silentLogger, apiKey: readYouTubeKey() }
   );
   if (!found.ok) {
     return NextResponse.json<YouTubeAnswer>({ error: found.error.message }, { status: 502 });

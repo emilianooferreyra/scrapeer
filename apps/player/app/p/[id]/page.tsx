@@ -8,8 +8,16 @@ import { TrackTable } from './track-table';
 import { PlayAll } from './play-all';
 import styles from './album.module.css';
 
-export default async function PlaylistPage({ params }: { params: Promise<{ id: string }> }) {
+export default async function PlaylistPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ id: string }>;
+  searchParams: Promise<{ from?: string }>;
+}) {
   const id = (await params).id;
+  // Back goes to the screen the album was opened from.
+  const fromLibrary = (await searchParams).from === 'library';
   const playlist = await getPlaylistWithSongs(id);
 
   if (!playlist) {
@@ -25,8 +33,8 @@ export default async function PlaylistPage({ params }: { params: Promise<{ id: s
     <>
       <Ambient covers={playlist.coverUrl ? [playlist.coverUrl] : []} />
       <div className={styles.wrap}>
-        <Link href="/" className={styles.back}>
-          ‹ Inicio
+        <Link href={fromLibrary ? '/library' : '/'} className={styles.back}>
+          ‹ {fromLibrary ? 'Biblioteca' : 'Inicio'}
         </Link>
         <header className={styles.head}>
           <ViewTransition name={`cover-${playlist.id}`} share="morph">

@@ -1,13 +1,13 @@
-import { connection } from 'next/server';
+import { headers } from 'next/headers';
 import { Suspense } from 'react';
 import { readSettings, YOUTUBE_KEY_VARIABLE } from '@/lib/settings';
 import screen from '@/app/screen.module.css';
 import styles from './settings.module.css';
 
 async function Cards() {
-  // Read on every request: the key can change in .env without a rebuild.
-  await connection();
-  const { youtube, host } = readSettings();
+  // Rendered per request: the Host header says where this page was opened from, and the
+  // key is read from the server's environment at runtime (it changes only on restart).
+  const { youtube, access } = readSettings((await headers()).get('host'));
 
   return (
     <div className={styles.list}>
@@ -56,17 +56,27 @@ async function Cards() {
       </section>
 
       <section className={styles.card} aria-labelledby="srv-title">
-        <h2 id="srv-title">Servidor</h2>
         <div className={styles.row}>
-          <span>
-            Escucha solo en <code>{host}</code>
-          </span>
-          <span className={`${styles.badge} ${styles.ok}`}>
+          <h2 id="srv-title">Servidor</h2>
+          <span className={`${styles.badge} ${access.loopback ? styles.ok : styles.missing}`}>
             <i />
-            Local
+            {access.loopback ? 'Local' : 'Expuesto'}
           </span>
         </div>
-        <p>Nadie más en tu red puede abrir el player ni gastar tu cuota. La biblioteca vive en memoria y se borra al reiniciar.</p>
+        {access.loopback ? (
+          <p>
+            Abriste el player desde <code>{access.host}</code>, tu propia máquina. <code>pnpm dev</code> y{' '}
+            <code>pnpm start</code> escuchan solo en <code>127.0.0.1</code>, así nadie en tu red puede abrirlo ni gastar
+            tu cuota.
+          </p>
+        ) : (
+          <p role="alert">
+            Abriste el player desde <code>{access.host ?? 'una dirección desconocida'}</code>, que no es tu máquina: el
+            servidor está escuchando fuera de <code>127.0.0.1</code> y otros en tu red pueden usarlo. Frenalo y arrancalo
+            con <code>pnpm dev</code> desde la raíz del repo.
+          </p>
+        )}
+        <p>La biblioteca vive en memoria y se borra al reiniciar.</p>
       </section>
     </div>
   );
