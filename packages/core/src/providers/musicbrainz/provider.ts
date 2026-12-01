@@ -215,8 +215,12 @@ export const musicbrainz: Provider = {
     { host: HOST, pathPrefix: "/ws/2/", docsUrl: "https://musicbrainz.org/doc/MusicBrainz_API" },
   ],
   capabilities: new Set(["track", "collection"]),
-  // Closed until the terms gate is recorded as passed (ADR-020).
-  policy: { export: false, reviewedAt: null, termsUrl: null },
+  // Terms gate passed (docs/05-providers.md): the core data is CC0.
+  policy: {
+    export: true,
+    reviewedAt: "2026-11-26",
+    termsUrl: "https://musicbrainz.org/doc/About/Data_License",
+  },
   match: matchMusicBrainzUrl,
 
   async resolve(url: URL, ctx: Ctx): Promise<Result<Resource, ScrapeError>> {

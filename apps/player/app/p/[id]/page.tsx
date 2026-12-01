@@ -45,7 +45,7 @@ export default async function PlaylistPage({
             )}
           </ViewTransition>
           <div>
-            <div className={styles.eyebrow}>{playlist.kind === 'album' ? 'Álbum' : 'Track'} · MusicBrainz</div>
+            <div className={styles.eyebrow}>{playlist.kind === 'album' ? 'Álbum' : 'Track'} · {playlist.source}</div>
             <h1 className={styles.title}>{playlist.name}</h1>
             <div className={styles.meta}>
               {playlist.artist ? <span>{playlist.artist}</span> : null}
@@ -53,7 +53,7 @@ export default async function PlaylistPage({
               {minutes > 0 ? <span>{minutes} min</span> : null}
               <span>
                 <a href={playlist.sourceUrl} target="_blank" rel="noreferrer">
-                  MusicBrainz
+                  {playlist.source}
                 </a>
               </span>
             </div>
@@ -64,12 +64,16 @@ export default async function PlaylistPage({
             ) : null}
             <div className={styles.acts}>
               <PlayAll songs={playlist.songs} className={`${styles.btn} ${styles.primary}`} />
-              <a className={styles.btn} href={exportHref('csv')} download>
-                CSV
-              </a>
-              <a className={styles.btn} href={exportHref('json')} download>
-                JSON
-              </a>
+              {playlist.exportable ? (
+                <>
+                  <a className={styles.btn} href={exportHref('csv')} download>
+                    CSV
+                  </a>
+                  <a className={styles.btn} href={exportHref('json')} download>
+                    JSON
+                  </a>
+                </>
+              ) : null}
             </div>
           </div>
         </header>
@@ -82,12 +86,18 @@ export default async function PlaylistPage({
           <div className={styles.sum}>
             <b>{tracks}</b> · {formatDuration(playlist.duration)} en total
           </div>
-          <a className={`${styles.btn} ${styles.mini}`} href={exportHref('csv')} download>
-            CSV
-          </a>
-          <a className={`${styles.btn} ${styles.mini}`} href={exportHref('json')} download>
-            JSON
-          </a>
+          {playlist.exportable ? (
+            <>
+              <a className={`${styles.btn} ${styles.mini}`} href={exportHref('csv')} download>
+                CSV
+              </a>
+              <a className={`${styles.btn} ${styles.mini}`} href={exportHref('json')} download>
+                JSON
+              </a>
+            </>
+          ) : (
+            <span className={styles.sum}>Export pendiente: falta la revisión de términos de {playlist.source}</span>
+          )}
         </div>
       </div>
     </>

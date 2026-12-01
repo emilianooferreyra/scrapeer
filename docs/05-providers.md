@@ -83,10 +83,20 @@ Un provider con `export: false` permite `resolve` y `search`, no guarda tracks e
 
 ### YouTube
 
+**Soporta hoy:** links de video (`watch?v=`, `youtu.be/`, `shorts/`, `embed/`, `live/`, `music.youtube.com`). Un video dentro de una playlist (`watch?v=…&list=…`) resuelve ese video. **Todavía no:** playlists (Fase 3, Y2).
+
+- La clave sale de `SCRAPEER_YOUTUBE_API_KEY` (el provider la declara en `credentialEnv`; el servicio la lee del entorno o del `.env` y la pasa en `ctx.apiKey`). Sin clave → `auth_required` sin tocar la red.
+- Un video cuesta 1 unidad de cuota (`videos.list` con `snippet,contentDetails,statistics,status`).
+- `artist` solo sale de un canal "Artista - Topic" (generado por YouTube); el canal de quien sube el video no es el artista, así que queda `null`.
+- `publishedAt` es la fecha de subida del video, no la del lanzamiento.
+- Un video privado o borrado → `not_found`.
+- Una clave inválida (400) o sin cuota / sin la API habilitada (403) → `auth_required`, con qué revisar.
+- **Export cerrado** hasta completar la puerta (falta la atribución): `policy.export: false`. La CLI guarda igual con `--allow-unreviewed` (solo desarrollo, con un aviso); el player no muestra CSV ni JSON.
+- Un rate limit no se reintenta: cada intento gasta cuota.
 - La clave viaja en la query (`key=`): se redacta en logs, provenance y fixtures.
 - Una playlist pagina con `pageToken`; cada página consume cuota y se cuenta en el budget del run.
 - `viewCount` va a `plays`. Videos privados o eliminados dentro de una playlist → `availability: 'unavailable'`.
-- `status.license` = `creativeCommon` → `License` CC; `youtube` → `all-rights-reserved`. Confirmar el mapeo en la puerta.
+- `status.license` = `creativeCommon` → `License` CC con `code: "by"` (la opción CC de YouTube es Atribución) y `version: null`; `youtube` → `all-rights-reserved`. Confirmar la versión en la puerta.
 - **Solo metadata.** Nunca se descarga audio ni video.
 
 ---
@@ -128,6 +138,8 @@ export const provider: Provider = {
 | Salida validada              | zod antes de devolver.                                                                       |
 
 > Durante el desarrollo, el autor puede exportar localmente una fuente pendiente con `--allow-unreviewed`; queda registrado en el manifest. No aplica a una fuente ya revisada con `export: false`.
+>
+> **Hoy:** `checkExport` (servicio) aplica la puerta en la CLI y el player. MusicBrainz está abierta (`reviewedAt: 2026-11-26`, [Data License](https://musicbrainz.org/doc/About/Data_License)); YouTube, pendiente. Sin manifest todavía: `--allow-unreviewed` avisa por stderr.
 
 ## Checklist: provider "done"
 

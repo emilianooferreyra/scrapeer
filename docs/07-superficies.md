@@ -24,6 +24,8 @@ Si un adaptador tiene lógica de negocio, está mal ubicado.
 
 ```
 scrapeer resolve <url>              # URL → track o colección; guarda en exports/ (--format json|csv, --out <dir>, --stdout)
+                                    # MusicBrainz sin clave; YouTube con SCRAPEER_YOUTUBE_API_KEY (env o .env del directorio)
+                                    # una fuente con la puerta de términos pendiente (YouTube) solo guarda con --allow-unreviewed
 scrapeer search <query> --provider  # búsqueda normalizada
 scrapeer export --run <runId>       # dataset (jsonl + csv), ver 06-dataset.md
 scrapeer providers                  # lista + capabilities
@@ -116,7 +118,7 @@ Ese es el post. No "mirá mi scraper": **"tu agente lee cualquier playlist y te 
 
 > **v1.0, local.** `scrapeer ui` levanta un servidor en `127.0.0.1` y abre el navegador. Es el demo principal del proyecto (ADR-021).
 >
-> **Hoy (ADR-027):** la UI es el player de `apps/player` (`pnpm dev`, solo `127.0.0.1`). `[ CSV ]` y `[ JSON ]` bajan `GET /p/<id>/export?format=csv|json`: el mismo archivo y el mismo nombre que guarda `scrapeer resolve`.
+> **Hoy (ADR-027):** la UI es el player de `apps/player` (`pnpm dev`, solo `127.0.0.1`). `[ CSV ]` y `[ JSON ]` bajan `GET /p/<id>/export?format=csv|json`: el mismo archivo y el mismo nombre que guarda `scrapeer resolve`. Para una fuente con la puerta de términos pendiente no aparecen, y la ruta responde 403. Una canción resuelta desde YouTube se reproduce con su propio video, sin buscar.
 
 ### Decisión: _form-first_, no chat
 

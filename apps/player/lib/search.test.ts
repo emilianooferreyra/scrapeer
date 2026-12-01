@@ -10,6 +10,7 @@ const song = (name: string, artist: string, album: string): Song => ({
   duration: 200,
   imageUrl: null,
   sourceUrl: 'https://musicbrainz.org/recording/x',
+  source: 'MusicBrainz',
   isrcs: [],
 });
 

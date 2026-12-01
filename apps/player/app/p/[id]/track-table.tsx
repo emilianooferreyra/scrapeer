@@ -76,9 +76,9 @@ function TrackRow({
       </td>
       <td className={styles.isrc}>{track.isrcs.length > 0 ? `${track.isrcs.length} ISRC` : '—'}</td>
       <td>
-        <span className={styles.src} title="MusicBrainz">
+        <span className={styles.src}>
           <i />
-          MB
+          {track.source}
         </span>
       </td>
       <td className={`${styles.dur}`}>{track.duration ? formatDuration(track.duration) : '—'}</td>

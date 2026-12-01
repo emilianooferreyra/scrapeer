@@ -8,6 +8,7 @@ import {
   type YouTubeMatch,
 } from '@scrapeer/core';
 import { findSong } from '@/lib/library';
+import { ownVideo } from '@/lib/own-video';
 import { readYouTubeKey } from '@/lib/settings';
 
 /**
@@ -48,6 +49,8 @@ export async function GET(request: NextRequest) {
       { status: 404 }
     );
   }
+  const own = ownVideo(song);
+  if (own !== null) return NextResponse.json<YouTubeAnswer>({ match: own });
   const cached = cache.get(id);
   if (cached !== undefined) return NextResponse.json<YouTubeAnswer>({ match: cached });
 

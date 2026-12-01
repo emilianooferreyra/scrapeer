@@ -55,7 +55,37 @@ async function cli(
 
 const SAVED = "exports/Bob Dylan - Like a Rolling Stone (26244520)";
 
+/** The same track as if a source still waiting for its terms review (YouTube) returned it. */
+if (track.kind !== "track") throw new Error("expected a track");
+const pending = Resource.parse({ ...track, track: { ...track.track, provider: "youtube" } });
+
 describe("scrapeer CLI", () => {
+  it("refuses to save a source whose terms review is pending (ADR-020)", async () => {
+    const out = await cli(["resolve", LINK], ok(pending));
+    expect(out).toMatchObject({
+      code: 1,
+      stdout: "",
+      stderr:
+        "unsupported: YouTube data cannot be exported until its terms review is recorded (ADR-020); for local development, the CLI's --allow-unreviewed skips this. provider=youtube\n",
+    });
+    expect(out.writes).toStrictEqual([]);
+  });
+
+  it("--allow-unreviewed saves it anyway, with a warning", async () => {
+    const out = await cli(["resolve", LINK, "--allow-unreviewed"], ok(pending));
+    expect(out).toMatchObject({
+      code: 0,
+      stdout: "",
+      stderr: `warning: this source's terms review is pending (ADR-020); keep this file for local development only.\nSaved ${SAVED}.json\n`,
+    });
+    expect(out.writes.map(([path]) => path)).toStrictEqual([`${SAVED}.json`]);
+  });
+
+  it("--allow-unreviewed changes nothing for a reviewed source", async () => {
+    const out = await cli(["resolve", LINK, "--allow-unreviewed"]);
+    expect(out).toMatchObject({ code: 0, stdout: "", stderr: `Saved ${SAVED}.json\n` });
+  });
+
   it("resolve <url> saves the JSON in exports/ by default and says where", async () => {
     const out = await cli(["resolve", LINK]);
     expect(out).toMatchObject({ code: 0, stdout: "", stderr: `Saved ${SAVED}.json\n` });

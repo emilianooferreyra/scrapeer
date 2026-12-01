@@ -28,6 +28,17 @@ describe('readSettings', () => {
     expect(JSON.stringify(settings)).not.toContain('AIza-secret-value-123');
   });
 
+  it('lists every source with whether its key is set, never the key', () => {
+    process.env[KEY] = 'AIza-secret-value-123';
+    const { sources } = readSettings('127.0.0.1:3000');
+    expect(sources.map(({ label, keyEnv, configured }) => [label, keyEnv, configured])).toEqual([
+      ['MusicBrainz', null, true],
+      ['YouTube', KEY, true],
+    ]);
+    delete process.env[KEY];
+    expect(readSettings('127.0.0.1:3000').sources[1]?.configured).toBe(false);
+  });
+
   it('says it is missing when the variable is unset or blank', () => {
     delete process.env[KEY];
     expect(readSettings('127.0.0.1:3000').youtube.configured).toBe(false);

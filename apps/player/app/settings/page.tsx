@@ -7,7 +7,7 @@ import styles from './settings.module.css';
 async function Cards() {
   // Rendered per request: the Host header says where this page was opened from, and the
   // key is read from the server's environment at runtime (it changes only on restart).
-  const { youtube, access } = readSettings((await headers()).get('host'));
+  const { youtube, access, sources } = readSettings((await headers()).get('host'));
 
   return (
     <div className={styles.list}>
@@ -45,14 +45,18 @@ async function Cards() {
 
       <section className={styles.card} aria-labelledby="src-title">
         <h2 id="src-title">Fuentes</h2>
-        <div className={styles.row}>
-          <span>MusicBrainz · álbumes y grabaciones</span>
-          <span className={`${styles.badge} ${styles.ok}`}>
-            <i />
-            Sin clave
-          </span>
-        </div>
-        <p>Una consulta por segundo, como pide MusicBrainz. ListenBrainz y las playlists de YouTube llegan en la Fase 3.</p>
+        {sources.map((source) => (
+          <div key={source.label} className={styles.row}>
+            <span>
+              {source.label} · {source.accepts}
+            </span>
+            <span className={`${styles.badge} ${source.configured ? styles.ok : styles.missing}`}>
+              <i />
+              {source.keyEnv === null ? 'Sin clave' : source.configured ? 'Con clave' : 'Falta la clave'}
+            </span>
+          </div>
+        ))}
+        <p>MusicBrainz admite una consulta por segundo; YouTube limita por cuota diaria. ListenBrainz llega en esta fase.</p>
       </section>
 
       <section className={styles.card} aria-labelledby="srv-title">

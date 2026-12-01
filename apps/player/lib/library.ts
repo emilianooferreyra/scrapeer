@@ -1,11 +1,13 @@
 import { connection } from 'next/server';
 import {
+  checkExport,
   exportResource,
   type ExportFile,
   type ExportFormat,
   createScrapeer,
   describeError,
   partialNotice,
+  sourceLabel,
   type Resource,
   type Scrapeer,
   type Track,
@@ -41,6 +43,7 @@ function toSong(playlistId: string, track: Track, album: string, index: number):
     duration: track.durationSec ?? 0,
     imageUrl: track.artworkUrl,
     sourceUrl: track.url,
+    source: sourceLabel(track.provider),
     isrcs: track.isrcs,
   };
 }
@@ -56,7 +59,9 @@ function toPlaylist(resource: Resource): PlaylistWithSongs {
       kind: 'album',
       coverUrl: songs[0]?.imageUrl ?? null,
       sourceUrl: collection.url,
+      source: sourceLabel(collection.provider),
       notice: partialNotice(resource),
+      exportable: checkExport(resource).ok,
       songs,
       trackCount: songs.length,
       duration: songs.reduce((total, song) => total + song.duration, 0),
@@ -68,9 +73,11 @@ function toPlaylist(resource: Resource): PlaylistWithSongs {
     name: resource.track.title,
     artist: song.artist,
     kind: 'track',
-    coverUrl: null,
+    coverUrl: resource.track.artworkUrl,
     sourceUrl: resource.track.url,
+    source: song.source,
     notice: null,
+    exportable: checkExport(resource).ok,
     songs: [song],
     trackCount: 1,
     duration: song.duration,
@@ -109,10 +116,20 @@ export async function searchSongs(query: string): Promise<Song[]> {
   return matchSongs(songs, query);
 }
 
-/** The same file `scrapeer resolve --format` saves, for a link already in the library. */
-export function getExport(id: string, format: ExportFormat): ExportFile | null {
+export type ExportOutcome =
+  | { ok: true; file: ExportFile }
+  | { ok: false; status: 403 | 404; message: string };
+
+/**
+ * The same file `scrapeer resolve --format` saves, for a link already in the library. The
+ * player has no --allow-unreviewed: a source whose terms review is pending does not export.
+ */
+export function getExport(id: string, format: ExportFormat): ExportOutcome {
   const entry = library.get(id);
-  return entry ? exportResource(entry.resource, format) : null;
+  if (!entry) return { ok: false, status: 404, message: 'Not in the library.' };
+  const allowed = checkExport(entry.resource);
+  if (!allowed.ok) return { ok: false, status: 403, message: describeError(allowed.error) };
+  return { ok: true, file: exportResource(entry.resource, format) };
 }
 
 /** A song already in the library; the YouTube search only runs for these. */

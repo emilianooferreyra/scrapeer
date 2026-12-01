@@ -7,8 +7,9 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   if (!isExportFormat(format)) {
     return new Response('Unknown format: use csv or json.\n', { status: 400 });
   }
-  const file = getExport((await params).id, format);
-  if (!file) return new Response('Not in the library.\n', { status: 404 });
+  const outcome = getExport((await params).id, format);
+  if (!outcome.ok) return new Response(`${outcome.message}\n`, { status: outcome.status });
+  const { file } = outcome;
   return new Response(file.text, {
     headers: {
       'Content-Type': file.mediaType,

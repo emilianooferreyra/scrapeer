@@ -9,6 +9,8 @@ export type Song = {
   duration: number;
   imageUrl: string | null;
   sourceUrl: string;
+  /** Display name of the source the row came from ("MusicBrainz", "YouTube"). */
+  source: string;
   isrcs: string[];
 };
 
@@ -20,11 +22,15 @@ export type Playlist = {
   kind: 'album' | 'track';
   coverUrl: string | null;
   sourceUrl: string;
+  /** Display name of the source, from the service. */
+  source: string;
 };
 
 export type PlaylistWithSongs = Playlist & {
   /** Set when the source has more pages than were fetched: the export is partial. */
   notice: string | null;
+  /** False while the source's terms review is pending (ADR-020): no CSV or JSON. */
+  exportable: boolean;
   songs: Song[];
   trackCount: number;
   duration: number;

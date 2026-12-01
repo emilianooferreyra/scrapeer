@@ -50,7 +50,7 @@ export function NowPlaying() {
       {status ? <p className={styles.status}>{status}</p> : null}
       <div className={styles.links}>
         <a href={currentTrack.sourceUrl} target="_blank" rel="noreferrer">
-          MusicBrainz
+          {currentTrack.source}
         </a>
         {trackStatus.kind === 'ready' ? (
           <a href={trackStatus.match.url} target="_blank" rel="noreferrer">
