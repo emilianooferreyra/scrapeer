@@ -8,7 +8,11 @@
 It runs on your machine, with your own API keys, and only through each platform's official API. It is not an AI product: it is a tool that AI can use, through a local MCP server.
 
 > [!IMPORTANT]
-> scrapeer is in early development. The canonical schema and the network layer are being built; it cannot resolve links yet. The feature list below is the v1.0 plan, not what works today. [`STATUS.md`](STATUS.md) always says where things are.
+> scrapeer is in early development. Today it resolves MusicBrainz albums and recordings, from the CLI and from the local player, and exports them as CSV or JSON. The feature list below is the v1.0 plan, not what works today. [`STATUS.md`](STATUS.md) always says where things are.
+
+![Paste a MusicBrainz link in the local player, open the album and download its CSV](docs/media/demo-fase-2.gif)
+
+_The local player: paste a MusicBrainz link, see the album, download the CSV. The cursor and the "Descargado" note were added for the recording._
 
 ---
 

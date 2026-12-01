@@ -1,7 +1,7 @@
 # STATUS
 
-**Última actualización:** 2026-11-27
-**Fase actual:** 1 — rebanada vertical con MusicBrainz (pasos 0 y 1 hechos)
+**Última actualización:** 2026-12-01
+**Fase actual:** 2 — el player como UI local (ADR-027); falta el GIF para cerrarla
 **Nombre:** `scrapeer`
 
 ---
@@ -23,18 +23,24 @@ Link de álbum o track de **MusicBrainz**, playlist de **ListenBrainz**, o playl
 - [x] `git init -b main`
 - [x] Esqueleto: Node 26, TypeScript 7.0.2, Oxlint 1.95 con reglas de tipos, Oxfmt, Vitest 5, tsdown; reglas de capas verificadas con archivos de prueba
 
+## Fase 1 — cerrada (PR #5 a #8)
+
+Transport, MusicBrainz `resolve` de release y recording, CLI `resolve <url>` a JSON y CSV en orden del álbum. `pnpm check` en verde.
+
+## Fase 2 — el player (PR #9 a #11)
+
+- [x] Capa de servicio compartida por la CLI y el player
+- [x] El player escucha solo en `127.0.0.1`
+- [x] Export CSV y JSON desde la página del álbum, con el mismo archivo y nombre que la CLI
+- [x] Errores en la UI con la misma línea que la CLI
+- [x] Rediseño: Inicio con portadas sugeridas, fondo de portadas, página del álbum, reproductor abajo, View Transitions
+- [x] Prueba de punta a punta en un navegador real (2026-12-01): link escrito a mano → CSV en 1,7 s; 21 de 21 chequeos
+- [ ] Alguien ajeno pega un link y baja el CSV en menos de 60 s; se graba el GIF (lo hace Emi)
+
 ## Próximo
 
-**Fase 1 — rebanada vertical con MusicBrainz** ([`docs/10-roadmap.md`](docs/10-roadmap.md)):
-
-0. ~~Esqueleto: `package.json`, `tsconfig` estricto, Oxlint, Oxfmt, Vitest, tsdown, `.gitignore`~~ ✅
-1. ~~`Track`, `Collection`, `License`, `Result` y `ScrapeError` con zod~~ ✅ (`src/core/schema/`, `src/core/result.ts`, `src/core/errors.ts`)
-2. Transport HTTP mínimo: allowlist por salto, timeout, rate limit por host y jitter, `robots.txt` antes del primer request (ADR-024)
-3. MusicBrainz `resolve` de recording y release, con fixtures
-4. CLI `resolve <url>` → JSON y CSV ordenado
-5. `pnpm check` en verde
-
-**Criterio de éxito:** un CSV ordenado generado desde el link real de un álbum de MusicBrainz.
+1. Rediseño, paso 2: Biblioteca (con buscador de tracks) y Ajustes (clave de YouTube)
+2. **Fase 3** ([`docs/10-roadmap.md`](docs/10-roadmap.md)): YouTube video y playlist, ListenBrainz, budget de cuota, vencimiento a 30 días, schema congelado
 
 ## Pendientes que no son código
 
@@ -45,10 +51,11 @@ Link de álbum o track de **MusicBrainz**, playlist de **ListenBrainz**, o playl
 | Registrar scrapeer en el nivel sin costo de MetaBrainz | Fase 3            |
 | Verificar que `scrapeer` esté libre en npm             | Antes de publicar |
 | Crear una API key de YouTube para probar               | Fase 3            |
+| Grabar el GIF de la Fase 2                             | Cerrar la Fase 2  |
 
 ## Bloqueos
 
-Ninguno para la Fase 1.
+Ninguno.
 
 ## Notas para la próxima sesión
 
