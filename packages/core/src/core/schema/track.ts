@@ -27,7 +27,8 @@ export const Track = z.strictObject({
   id: TrackId,
   url: HttpUrl,
   artist: Text.nullable(),
-  title: Text,
+  /** Null only when the source has no title to give (a private or deleted video in a playlist). */
+  title: Text.nullable(),
   durationSec: z.number().int().positive().nullable(),
   /** Plays or views counted by the source. */
   plays: z.number().int().nonnegative().nullable(),

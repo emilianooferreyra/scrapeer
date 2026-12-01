@@ -15,6 +15,9 @@ import {
 import { matchSongs } from './search';
 import type { Playlist, PlaylistWithSongs, Song } from './types';
 
+/** Shown for a track the source gives no title for (a private or deleted video). */
+const UNTITLED = 'No disponible';
+
 /**
  * The library is the set of links resolved in this server session, kept in memory.
  * Nothing is stored on disk yet: storage is still to be decided (no Postgres).
@@ -37,7 +40,7 @@ function toSong(playlistId: string, track: Track, album: string, index: number):
   return {
     // A recording can appear in several playlists and twice in one album: all three parts keep rows apart.
     id: `${playlistId}:${track.id}:${track.collection?.position ?? index + 1}`,
-    name: track.title,
+    name: track.title ?? UNTITLED,
     artist: track.artist ?? '',
     album,
     duration: track.durationSec ?? 0,
@@ -56,7 +59,7 @@ function toPlaylist(resource: Resource): PlaylistWithSongs {
       id: collection.id,
       name: collection.title,
       artist: collection.artist ?? '',
-      kind: 'album',
+      kind: collection.type,
       coverUrl: songs[0]?.imageUrl ?? null,
       sourceUrl: collection.url,
       source: sourceLabel(collection.provider),
@@ -70,7 +73,7 @@ function toPlaylist(resource: Resource): PlaylistWithSongs {
   const song = toSong(resource.track.id, resource.track, '', 0);
   return {
     id: resource.track.id,
-    name: resource.track.title,
+    name: resource.track.title ?? UNTITLED,
     artist: song.artist,
     kind: 'track',
     coverUrl: resource.track.artworkUrl,

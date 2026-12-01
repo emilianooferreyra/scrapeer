@@ -43,7 +43,7 @@ Una sesión ≈ 3–5 h. Los rangos son estimaciones, no compromisos.
 ## Fase 3 — YouTube, ListenBrainz y congelamiento
 
 - [ ] Clave del usuario por env (`SCRAPEER_YOUTUBE_API_KEY`), redactada en logs, provenance y fixtures
-- [ ] `resolve` de video y playlist, con paginación por cursor
+- [ ] `resolve` de video y playlist, con paginación por cursor (video y primera página de playlist: hecho; falta seguir el cursor)
 - [ ] ListenBrainz: `resolve` de playlist con `plays` de escuchas (ADR-025)
 - [ ] Decidir si las filas de MusicBrainz suman escuchas de ListenBrainz y cómo queda su procedencia
 - [ ] Budget de cuota diaria: el run se corta limpio con `budget_exceeded`

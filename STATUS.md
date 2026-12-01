@@ -37,10 +37,20 @@ Transport, MusicBrainz `resolve` de release y recording, CLI `resolve <url>` a J
 - [x] Prueba de punta a punta en un navegador real (2026-12-01): link escrito a mano → CSV en 1,7 s; 21 de 21 chequeos
 - [ ] Alguien ajeno pega un link y baja el CSV en menos de 60 s; se graba el GIF (lo hace Emi)
 
+## Fase 3 — en curso (PR #14 y #15)
+
+- [x] Y1: YouTube `resolve` de video con la clave del usuario; puerta de términos aplicada en la CLI y el player (MusicBrainz abierta, YouTube cerrada)
+- [x] Y2: YouTube `resolve` de playlist, primera página (hasta 50) con `nextCursor`; privados y borrados como `unavailable` con `title: null`; álbumes de YouTube Music como `album`
+- [ ] Y3: seguir el cursor (páginas siguientes)
+- [ ] Y4: budget de cuota diaria → `budget_exceeded`
+- [ ] Y5: ListenBrainz `resolve` de playlist con `plays`
+- [ ] Y6: decidir si las filas de MusicBrainz suman escuchas de ListenBrainz (decisión de Emi)
+- [ ] Y7: vencimiento a 30 días de los datos de YouTube
+- [ ] Y8: congelar `schemaVersion: 1`
+
 ## Próximo
 
-1. Rediseño, paso 2: Biblioteca (con buscador de tracks) y Ajustes (clave de YouTube)
-2. **Fase 3** ([`docs/10-roadmap.md`](docs/10-roadmap.md)): YouTube video y playlist, ListenBrainz, budget de cuota, vencimiento a 30 días, schema congelado
+1. **Y3:** seguir el cursor de una playlist de YouTube
 
 ## Pendientes que no son código
 
@@ -59,6 +69,6 @@ Ninguno.
 
 ## Notas para la próxima sesión
 
-- El schema **no** está congelado: se congela al cerrar la Fase 3, con YouTube.
+- El schema **no** está congelado: se congela al cerrar la Fase 3, con YouTube. Cambio en Y2: `Track.title` ahora admite `null`.
 - Cambiar arquitectura exige un ADR nuevo.
 - No construir nada marcado v2.

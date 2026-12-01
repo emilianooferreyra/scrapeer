@@ -1,0 +1,2128 @@
+{
+  "kind": "youtube#playlistItemListResponse",
+  "etag": "I3L0CskxHzRzBBEtG2mZFwcJqUE",
+  "items": [
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "LSeF3VkIdo0mUW0kz7L4iM1BFXo",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy41NkI0NEY2RDEwNTU3Q0M2",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:23Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet & Patrick Topping - Voicemail",
+        "description": "Green Velvet & Patrick Topping - Voicemail Lyrics...\n\nHi Velvet, this is Taniqua\nMy, time sure does fly\nNot a day goes by where I don't think about you\nI didn't appreciate you putting me on blast \nOn that last record, by the way\nBut I've forgiven you\nAnyway, I'm not calling to have you put me on the guest list for tonight\nBut I was wondering if I could ride with you\nI have to get my hair and nails did \nSo please tell the limo driver to wait for me\n\nMeet me at the club\n\nHi Velvet, this is LeShaun\nYour mom told me that you made your way back to the Lord\nHallelujah \nThe Lord wants you to pick me up on the way to the party\nIt's not all about you, Boo\n\nMeet me at the club\n\nYo Velvet, what's up this is yo boy Tyrone\nMan, I'm so sorry about what happened back in the day\nBut you know it was that californication stuff man\nBut anyway, I've started singing and I want you to sign me to a million Dollar contract \nCheck it out...\nWhat do you desire\nLove or material things\nI can take you higher\nThan you've ever been\n\nMeet me at the club",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "D7-DIrje0Fw"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "D7-DIrje0Fw",
+        "videoPublishedAt": "2014-11-07T23:16:56Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "X-4sclz3Nh4alSaYlmL3VrhjPfo",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4yODlGNEE0NkRGMEEzMEQy",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:24Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Bigger Than Prince (Hot Since 82 Remix)",
+        "description": "►FOLLOW NEW DEEP HOUSE CHANNEL \nhttp://www.youtube.com/user/DeepHouseMatrioshka\n\n___________________________________\n\n\nTO OWNERS & COPYRIGHT HOLDERS:\n\nIf any of the artists/labels have a problem with the use of their content, please message me at alphastudios@yandex.ru\nIf you wish for a track to be removed, please let me know so i can remove it immediately.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/UV9Zi9rUHx8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/UV9Zi9rUHx8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/UV9Zi9rUHx8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/UV9Zi9rUHx8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/UV9Zi9rUHx8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "UV9Zi9rUHx8"
+        },
+        "videoOwnerChannelTitle": "Deep Connection",
+        "videoOwnerChannelId": "UCXTEjQA4NhfnR5N2Ejz7qvA"
+      },
+      "contentDetails": {
+        "videoId": "UV9Zi9rUHx8",
+        "videoPublishedAt": "2013-10-17T15:21:38Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "cg4-epO94Wqg7bPy5oBj399LYtA",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4wMTcyMDhGQUE4NTIzM0Y5",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:26Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - La la land",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NMD_cv4fM4s/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NMD_cv4fM4s/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NMD_cv4fM4s/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NMD_cv4fM4s/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 2,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "NMD_cv4fM4s"
+        },
+        "videoOwnerChannelTitle": "Jc Fabela",
+        "videoOwnerChannelId": "UCT_Hy8nzSc0kPgGT3y8zIsw"
+      },
+      "contentDetails": {
+        "videoId": "NMD_cv4fM4s",
+        "videoPublishedAt": "2012-05-29T17:32:09Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "52iJsFUWmbzYMeTn2eaSgR01KD4",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy41MjE1MkI0OTQ2QzJGNzNG",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:29Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet feat. Walter Phillips - Shake And Pop",
+        "description": "Follow TMRW’s Brand New playlist ► https://ffm.to/brandnewplaylist.oyd\nSubscribe here ► https://TMRW.lnk.to/YouTubeID\n\nClick the 🔔 to stay updated with our new uploads! \n\nThis music industry legend, trailblazer, and currently one of the hottest DJ’s and producers on the underground electronic music scene...Green Velvet... came into existence more than 25 years ago.\n\nWhen this very eccentric, green Mohawk wearing Green Velvet emerged, he sent shock waves throughout the House and Techno music scenes. Crowds everywhere sing along \"Shake & Pop\" along with other notable hits like: 'Bigger than Prince', 'Flash', 'La La Land', 'Lazer Beams' and 'Voicemail' just to name a few.  Even today, more than 25 years later...it is difficult to go to any electronic music festival or set and not hear music from Green Velvet/Relief Records\n\n--\n\nWelcome to the official TMRW Music YouTube channel, where we bring you the biggest dance hits first. If you like what you see, don't forget to Subscribe for more: https://TMRW.lnk.to/YouTube\n\nFollow TMRW Music: \nll Spotify: https://ffm.to/musthavehitsplaylist.oyd\nll Youtube: https://TMRW.lnk.to/YouTube\nll Instagram: http://instagram.com/tmrw_music\nll Facebook: http://www.facebook.com/musictmrw \nll Twitter: https://twitter.com/tmrw_music\nll TikTok: https://TMRW.lnk.to/TikTokID\n\nFollow Green Velvet:\nll Spotify: https://downright.lnk.to/InteruptSpotifyID\nll Facebook: https://www.facebook.com/GreenVelvetFanpage/\nll Instagram: https://www.instagram.com/officialgreenvelvet/\nll Twitter: https://twitter.com/GreenVelvet_\nll Soundcloud: https://soundcloud.com/green-velvet-1\n\n#GreenVelvet\n#WalterPhillips\n#Shake&Pop\n#TMRWmusic",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/huFMl67qc18/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/huFMl67qc18/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/huFMl67qc18/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/huFMl67qc18/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/huFMl67qc18/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 3,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "huFMl67qc18"
+        },
+        "videoOwnerChannelTitle": "TMRW Music",
+        "videoOwnerChannelId": "UCuED6By6MiMj4Zv7P7Zq3Og"
+      },
+      "contentDetails": {
+        "videoId": "huFMl67qc18",
+        "videoPublishedAt": "2009-01-22T16:43:24Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "kMGTGMmcVxn_fOY7GtpViN3RaBc",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4wOTA3OTZBNzVEMTUzOTMy",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:30Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet ft. Russoul- Millie Vanillie",
+        "description": "Green Velvet and Russoul hit the studio again to create another fun and soulful track. This song speaks to those who are fake, phony, fabricated, and MILLIE VANILLIE! Lyrics:\nI'm tired of you playin' me\nAw baby naw\nYou ain't even foolin' me\nThe act is fake and you don't even have to be\nyou're lookin' so Millie Vanillie\nYea, Yea, Yea,\nOne minute you're telling me\nhow much you love me\nthen front like you're not feelin' me\nYou must be chasin' after my money\nGirl you are so Millie Vanillie\nYou ain't gonna worry me\nnaw, naw, naw\nHave me in emergency\nIf I let you'll be the end of me\nJust like Millie Vanillie\nYea, yea, yea\nSaid you were my lady ummm hummm\nTalked about marrying\nI turn around and what do I see\nOooh, you're sleepin' with my homie\nYou both are so\nMillie Vanillie\nImitators, instigators, perpetrators and the haters \nAct like they profound, they ain't movers and shakers. \nThey say they﻿ all get paper they're just crackheads pulling capers.\nLet me drop some knowledge, flowers wither into vapor just like\nMillie Vanillie",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/g6rzavjW6IA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/g6rzavjW6IA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/g6rzavjW6IA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/g6rzavjW6IA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 4,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "g6rzavjW6IA"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "g6rzavjW6IA",
+        "videoPublishedAt": "2011-06-24T19:53:13Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "JcAAGutMMjXHlwPWLOWYPxSCFjk",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4xMkVGQjNCMUM1N0RFNEUx",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:32Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Thoughts",
+        "description": "Thoughts by Green Velvet\nOn the album Green Velvet",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xgXBbs8PKks/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xgXBbs8PKks/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xgXBbs8PKks/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xgXBbs8PKks/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 5,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "xgXBbs8PKks"
+        },
+        "videoOwnerChannelTitle": "Brian Wright",
+        "videoOwnerChannelId": "UCCiQZrXzAZEjqK8Qs5QYBxQ"
+      },
+      "contentDetails": {
+        "videoId": "xgXBbs8PKks",
+        "videoPublishedAt": "2011-10-09T23:03:20Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "QU7FcgtY_wrl1iDhwi4b9_dglKo",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy41MzJCQjBCNDIyRkJDN0VD",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:34Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet, Harvard Bass - Lazer Beams (Original Mix) [Relief Records]",
+        "description": "Release: LAZER BEAMS - Lazer Beams (Original Mix)\nArtist(s): Green Velvet, Harvard Bass\nLabel: Relief Records (Katalog # RR2057)\nErscheinungsdatum: 2012-10-08",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/HhmwXpeledY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/HhmwXpeledY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/HhmwXpeledY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/HhmwXpeledY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/HhmwXpeledY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 6,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "HhmwXpeledY"
+        },
+        "videoOwnerChannelTitle": "Alexander Stöshel",
+        "videoOwnerChannelId": "UCKHAbUbHCYP-_SLy4l0VA0A"
+      },
+      "contentDetails": {
+        "videoId": "HhmwXpeledY",
+        "videoPublishedAt": "2014-04-01T18:40:11Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "StOvXE-jCOJvstTqctcRaj5a74k",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5DQUNERDQ2NkIzRUQxNTY1",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:35Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Flash (1995)",
+        "description": "1995 Classic by Green Velvet",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/l_RfediFJFQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/l_RfediFJFQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/l_RfediFJFQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/l_RfediFJFQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/l_RfediFJFQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 7,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "l_RfediFJFQ"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "l_RfediFJFQ",
+        "videoPublishedAt": "2011-09-19T22:55:26Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "SU39BkeF9EOw9tZrKM83v611gmA",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy45NDk1REZENzhEMzU5MDQz",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:37Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Genedefekt",
+        "description": "From the album \"Green Velvet - Whatever\"\n\nLabel - Hussle Recordings ‎\nReleased - 18 November 2002",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qfHGGQxPsTM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qfHGGQxPsTM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qfHGGQxPsTM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qfHGGQxPsTM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 8,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "qfHGGQxPsTM"
+        },
+        "videoOwnerChannelTitle": "withoutSugar",
+        "videoOwnerChannelId": "UC91ZniZQnL2y5qCI4_iCGvQ"
+      },
+      "contentDetails": {
+        "videoId": "qfHGGQxPsTM",
+        "videoPublishedAt": "2017-05-08T15:03:22Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "2jlRmx_c29DwGn2uqJHvJ2097vA",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5GNjNDRDREMDQxOThCMDQ2",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:39Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet & Jay Lumen - It's All About Me (Original Mix)",
+        "description": "Download on Beatport\nhttp://www.beatport.com/track/its-all-about-me-original-mix/5665867",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TsXGPk8SFF0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TsXGPk8SFF0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TsXGPk8SFF0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TsXGPk8SFF0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 9,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "TsXGPk8SFF0"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "TsXGPk8SFF0",
+        "videoPublishedAt": "2014-08-18T19:16:16Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "DCqj_JqAX08jeI3i__YlTUpkhTk",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy40NzZCMERDMjVEN0RFRThB",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:40Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet & Riva Starr - Robots (Weiss Remix)",
+        "description": "Weiss takes Robots on an eye-opening deep house voyage. Enjoy the ride!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tyGPlglKXg0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tyGPlglKXg0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tyGPlglKXg0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tyGPlglKXg0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 10,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "tyGPlglKXg0"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "tyGPlglKXg0",
+        "videoPublishedAt": "2013-12-19T19:53:06Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "VgKs4HzrYKzaFoq06qz6Wez4pJI",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5EMEEwRUY5M0RDRTU3NDJC",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:42Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - temptation",
+        "description": "Album: Walk in Love\nYear: 2005\nLabel: Relief Records (http://tinyurl.com/ht2quu7)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WIfaQXBBBWQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WIfaQXBBBWQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WIfaQXBBBWQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WIfaQXBBBWQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WIfaQXBBBWQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 11,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "WIfaQXBBBWQ"
+        },
+        "videoOwnerChannelTitle": "Babes Papes",
+        "videoOwnerChannelId": "UCLSRJhiFYx_RsyWZZrYLbeg"
+      },
+      "contentDetails": {
+        "videoId": "WIfaQXBBBWQ",
+        "videoPublishedAt": "2016-03-24T02:38:26Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "-7WEN9k51n3yRsqmsVWksxwQ2bQ",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy45ODRDNTg0QjA4NkFBNkQy",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:43Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet feat. Kid Sister - everybody wants",
+        "description": "hot new",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NCxvNy5XSiM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NCxvNy5XSiM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NCxvNy5XSiM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 12,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "NCxvNy5XSiM"
+        },
+        "videoOwnerChannelTitle": "Electrotrends",
+        "videoOwnerChannelId": "UCjpU3vXyhmTw-6XdCHmznXA"
+      },
+      "contentDetails": {
+        "videoId": "NCxvNy5XSiM",
+        "videoPublishedAt": "2009-11-18T11:21:50Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "AX3iRGkdccOSPfzP6DRxGah5tWE",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4zMDg5MkQ5MEVDMEM1NTg2",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:44Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Lalalalala feat Jamie Principle",
+        "description": "Green Velvet - Lalalalala feat Jamie Principle",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/51nFdsSEYns/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/51nFdsSEYns/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/51nFdsSEYns/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 13,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "51nFdsSEYns"
+        },
+        "videoOwnerChannelTitle": "Alberto Gonzalez Moure",
+        "videoOwnerChannelId": "UCuDm1R5cOmdLGc8VXfgduIw"
+      },
+      "contentDetails": {
+        "videoId": "51nFdsSEYns",
+        "videoPublishedAt": "2008-05-06T13:31:54Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "jBKaUJ569bDzgC5UcYKDEyvy2Pg",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy41Mzk2QTAxMTkzNDk4MDhF",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:46Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - The Stalker",
+        "description": "The Stalker by Green Velvet\nOn the album Green Velvet",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/v_fiBk3BH1Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/v_fiBk3BH1Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/v_fiBk3BH1Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/v_fiBk3BH1Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 14,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "v_fiBk3BH1Q"
+        },
+        "videoOwnerChannelTitle": "Brian Wright",
+        "videoOwnerChannelId": "UCCiQZrXzAZEjqK8Qs5QYBxQ"
+      },
+      "contentDetails": {
+        "videoId": "v_fiBk3BH1Q",
+        "videoPublishedAt": "2011-10-09T22:57:08Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "ZnWj5hPT8O30FXXpUNrMMUFNaTg",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5EQUE1NTFDRjcwMDg0NEMz",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:47Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - I Want To Leave My Body",
+        "description": "Green Velvet - I Want To Leave My Body.\r\n \r\nPortamento Tracks EP, Relief Records, 1995",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/y3gF9-Il-Zw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/y3gF9-Il-Zw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/y3gF9-Il-Zw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/y3gF9-Il-Zw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 15,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "y3gF9-Il-Zw"
+        },
+        "videoOwnerChannelTitle": "megamnd",
+        "videoOwnerChannelId": "UC51O1xm4MuwzpPCNKn6pWoQ"
+      },
+      "contentDetails": {
+        "videoId": "y3gF9-Il-Zw",
+        "videoPublishedAt": "2011-04-01T21:05:41Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "bQHcFDoHNZuPCdNkv3ep4EcMpWo",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy41QTY1Q0UxMTVCODczNThE",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:48Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Harmageddon",
+        "description": "http://www.facebook.com/reliefrecords\r\nC&P 2010 Relief Records.\r\n\r\nAvailable at Beatport.\r\nhttps://www.beatport.com/en-US/html/content/release/detail/258142/Harmageddon",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/JYyY9NYkToc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/JYyY9NYkToc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/JYyY9NYkToc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/JYyY9NYkToc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 16,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "JYyY9NYkToc"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "JYyY9NYkToc",
+        "videoPublishedAt": "2010-07-01T18:29:02Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "2x86B9k6E7T82sG8RhZ7OFiyLAk",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4yMUQyQTQzMjRDNzMyQTMy",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:50Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Preacher Man (Original Mix)",
+        "description": "Green Velvet - Velvet Tracks\nLabel: © Relief Records / Catalog-Nr: RR701\nGenre: House / Techno\nRelease Date: 1993\nBuy: h ttps://www.discogs.com/de/sell/release/1272821\nh ttps://www.beatport.com/track/preacher-man/6087842\nh ttps://www.deezer.com/de/track/643578312\nh ttps://music.apple.com/de/album/preacher-man/944242935?i=944242959\nh ttps://open.spotify.com/playlist/5Hwq9lgpiu7YMhgy2J5B2u\nInfos: h ttps://www.discogs.com/de/Green-Velvet-Velvet-Tracks/release/1272821\nYou like it? Buy it and support the artists!!!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Ggw8kmdez_I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Ggw8kmdez_I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Ggw8kmdez_I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Ggw8kmdez_I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Ggw8kmdez_I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 17,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Ggw8kmdez_I"
+        },
+        "videoOwnerChannelTitle": "DykksiTek",
+        "videoOwnerChannelId": "UCBYxQG5MrupbHf24sxLYksQ"
+      },
+      "contentDetails": {
+        "videoId": "Ggw8kmdez_I",
+        "videoPublishedAt": "2021-04-19T20:57:28Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "0PpYmlf9CkuHqFHaxRJaQ47j398",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy45RTgxNDRBMzUwRjQ0MDhC",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:52Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Destination Unknown",
+        "description": "Destination Unknown by Green Velvet\nOn the album Green Velvet",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_Y-aZtC0vfw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_Y-aZtC0vfw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_Y-aZtC0vfw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_Y-aZtC0vfw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 18,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_Y-aZtC0vfw"
+        },
+        "videoOwnerChannelTitle": "Brian Wright",
+        "videoOwnerChannelId": "UCCiQZrXzAZEjqK8Qs5QYBxQ"
+      },
+      "contentDetails": {
+        "videoId": "_Y-aZtC0vfw",
+        "videoPublishedAt": "2011-10-09T23:11:35Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "E9h7v4FzcXreQVzwa9aFVweA3k0",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5ENDU4Q0M4RDExNzM1Mjcy",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:54Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet & Doorly - Money",
+        "description": "Now available on Cajual vs Relief compilation. Enjoy!\n\nCajual Entertainment has been home to both Cajual and Relief Records for more than 20+ years... Both labels have worked together effortlessly creating a undeniable footprint within the electronic dance music scene... Spear headed by Cajmere/Green Velvet, Cajual and Relief Records has created a foundation that has been home to many releases that still bring you to the dance floor to this day...\nThis compilation is the total package including both new releases and crowd favorites from both legendary Chicago Labels... Hear what true House/Techno music is all about.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_rfTZlSjGQ4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_rfTZlSjGQ4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_rfTZlSjGQ4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_rfTZlSjGQ4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_rfTZlSjGQ4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 19,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_rfTZlSjGQ4"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "_rfTZlSjGQ4",
+        "videoPublishedAt": "2014-03-19T16:25:01Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "c3PptjIL4-RmhOhMZuiiXkBkcwY",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4yMDhBMkNBNjRDMjQxQTg1",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:55Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - War On The Saints",
+        "description": "Artist : Green Velvet\nTitle : War On The Saints\nYear : 2005\nLabel : Relief Records ‎(RR2024)\n\nhttp://www.discogs.com/Green-Velvet-Temptation/release/461434",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/o63rChOvHh8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/o63rChOvHh8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/o63rChOvHh8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 20,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "o63rChOvHh8"
+        },
+        "videoOwnerChannelTitle": "Crazy Techno Tracks",
+        "videoOwnerChannelId": "UCCS5SaymiWXfZNq6rVfpGpQ"
+      },
+      "contentDetails": {
+        "videoId": "o63rChOvHh8",
+        "videoPublishedAt": "2014-02-19T22:12:51Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "B1yQu8KhQs_J9PPyUxB9QSbByJQ",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5GM0Q3M0MzMzY5NTJFNTdE",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:56Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Stranj",
+        "description": "From the album \"Green Velvet - Whatever\"\n\nLabel - Hussle Recordings ‎\nReleased - 18 November 2002",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vaJO7VAYd2w/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vaJO7VAYd2w/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vaJO7VAYd2w/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vaJO7VAYd2w/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 21,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "vaJO7VAYd2w"
+        },
+        "videoOwnerChannelTitle": "withoutSugar",
+        "videoOwnerChannelId": "UC91ZniZQnL2y5qCI4_iCGvQ"
+      },
+      "contentDetails": {
+        "videoId": "vaJO7VAYd2w",
+        "videoPublishedAt": "2017-05-08T15:09:59Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "0zk4iSXSmpEN5DEDC9nmsfawEQc",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4zRjM0MkVCRTg0MkYyQTM0",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:58Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet & Gary Beck - Stronger",
+        "description": "NOW AVAILABLE ON BEATPORT\n\n20 Years and not just going strong but...UNSHAKABLE\n\nGreen Velvet is both legendary and current.\n\nReach back with him and you will find La La Land...Shake and Pop...Flash.\n\nListen today and you will hear...Lazer Beams...Millie Vanillie...Bigger Than Prince.\n\nWith this new album your tomorrows will be filled with new beats... Robots...Stronger...Dance To My Beat.\n\n\nGreen Velvet clearly wants to say a heartfelt THANK YOU to his fans....to those who discovered his sound 20 years ago...with his first release \"Preacher Man\" and never left...and to those who walked into the club...dropped by the festival tent...last week and found one of their new favorite artist. Because of each of you, Green Velvet and Relief Records are still going strong and bringing great beats to our fans...Thank YOU!!!\n\nHe wants to say thank you for being unshakable...for staying true to the genre of techno ...and exploring with him the many sides of the sound. He wants to thank you for not just following him and his journey but helping him grow...helping him introduce you to artist...like...Boo Williams, Paul Johnson, DJ Sneak, Gene Farris, Nicky Romero and Harvard Bass to name a few. \n\nMost of the beats you hear on this album may be new but the innovation...the richness of the sound...the collaborations...are all a part of his trademark...part of what makes Green Velvet who he is and who he will always be. \n \nThe green mohawk and sunglasses may be what you see when he stands in front of you, but close your eyes and his sound is even more distinctive than his look...he is recognizable by the way he makes you feel.\n\nChicago is his home, where he began, but the world stage is where he lives...because that is where you are. Whether you are in Africa, Antarctica Asia, Australia Europe, North or South America, ...Green Velvet is just as at home there because you welcome him with open arms...jamming with him day or night.\n\nOn this album, he will introduce you, yet again, to new sounds and new artist. Three of the new artist competed in a world wide contest for a spot on this release...and he is so proud to bring them and their sound to you...He brings to you: Saso Recyd of Bitola Macedonia, BOOOOX (Maxime Boiron)...born in France and now living in Vietnam, and Zcarab (Thomas Hughes) of Winter Park, FL.\n\nIn this journey of life, Green Velvet wants you to stay strong...find your own beat...never let negative people or situations dampen your spirit...be positive about who you are and your gifts...know that love conquers all!!!!!\n\nWith all the moving and shaking in the industry and life...Green Velvet through the strength of God still remains...UNSHAKABLE!!!!!!! \n\n\"WHAT CANNOT BE SHAKEN WILL REMAIN\"",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/m5yPkv6IwOQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/m5yPkv6IwOQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/m5yPkv6IwOQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/m5yPkv6IwOQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 22,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "m5yPkv6IwOQ"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "m5yPkv6IwOQ",
+        "videoPublishedAt": "2013-10-30T01:12:03Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "rOT_NLFcpENUEiy1wi2TyVPiZRE",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy45NzUwQkI1M0UxNThBMkU0",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:59Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Fake & Phony(1995)",
+        "description": "Classic Green Velvet Track!\r\n\r\nAVAILABLE ON ITUNES \r\nhttp://itunes.apple.com/us/album/lost-found/id341007975\r\n****************************************************************",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mfLA1imBbM4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mfLA1imBbM4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mfLA1imBbM4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mfLA1imBbM4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mfLA1imBbM4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 23,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "mfLA1imBbM4"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "mfLA1imBbM4",
+        "videoPublishedAt": "2011-09-19T21:29:49Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "1mYNSKKm88fLuuNzP3ADdDp0-Yc",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5DNzE1RjZEMUZCMjA0RDBB",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:01Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - bathroom",
+        "description": "Album: Walk In Love\nYear: 2005\nLabel: Relief Records (http://tinyurl.com/ht2quu7)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aVRSU9Vu3Aw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aVRSU9Vu3Aw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aVRSU9Vu3Aw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aVRSU9Vu3Aw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aVRSU9Vu3Aw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 24,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "aVRSU9Vu3Aw"
+        },
+        "videoOwnerChannelTitle": "Babes Papes",
+        "videoOwnerChannelId": "UCLSRJhiFYx_RsyWZZrYLbeg"
+      },
+      "contentDetails": {
+        "videoId": "aVRSU9Vu3Aw",
+        "videoPublishedAt": "2016-03-24T02:03:10Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "CtvNaSnlB3Jt_MJLk9cPi4Ue7KE",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy43MTI1NDIwOTMwQjIxMzNG",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:02Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Land Of The Lost *Original 1997 Music Video*",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WRnj_jCM6lM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WRnj_jCM6lM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WRnj_jCM6lM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 25,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "WRnj_jCM6lM"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "WRnj_jCM6lM",
+        "videoPublishedAt": "2013-08-15T22:45:06Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "kLRGccEAU90PQu_2KV9xm2OD2jk",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5DQ0MyQ0Y4Mzg0M0VGOEYw",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:04Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Harmageddon(Pleasurekraft 'sideshow' remix)",
+        "description": "Pleasureful graces Relief Records with an Awesome rendition of Green Velvet's Harmageddon!\r\n\r\nNOW AVAILABLE ON BEATPORT\r\n https://www.beatport.com/en-US/html/content/release/detail/363728/Harmageddon",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/BmX0mRs9K5w/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/BmX0mRs9K5w/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/BmX0mRs9K5w/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/BmX0mRs9K5w/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/BmX0mRs9K5w/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 26,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "BmX0mRs9K5w"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "BmX0mRs9K5w",
+        "videoPublishedAt": "2011-05-10T16:58:04Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "bcaYcZpOPmgteeq1P8FX4fbMzEA",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4yQUE2Q0JEMTk4NTM3RTZC",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:06Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Conniption (Original Mix)",
+        "description": "Green Velvet - Velvet Tracks\nLabel: © Relief Records / Catalog-Nr: RR701\nGenre: House / Techno\nRelease Date: 1993\nBuy: https://www.discogs.com/de/sell/release/1272821\nhttps://www.beatport.com/track/conniption/6087852\nhttps://www.deezer.com/search/Green%20Velvet%20-%20Conniption/track\nhttps://music.apple.com/us/album/conniption/944242935?i=944242969\nhttps://open.spotify.com/track/0a1gTbC4sZNCp2btcoHivh\nInfos: https://www.discogs.com/de/Green-Velvet-Velvet-Tracks/release/1272821\nYou like it? Buy it and support the artists!!!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EzU4A-nKmLs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EzU4A-nKmLs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EzU4A-nKmLs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EzU4A-nKmLs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EzU4A-nKmLs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 27,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "EzU4A-nKmLs"
+        },
+        "videoOwnerChannelTitle": "DykksiTek",
+        "videoOwnerChannelId": "UCBYxQG5MrupbHf24sxLYksQ"
+      },
+      "contentDetails": {
+        "videoId": "EzU4A-nKmLs",
+        "videoPublishedAt": "2021-08-19T09:38:32Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "6O4oxSWjI-BaDtmOg_8IqvYBif8",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5DMkU4NTY1QUFGQTYwMDE3",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:08Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet ft. Oliver Dollar - Dance To My Beat [Relief]",
+        "description": "https://www.beatport.com/track/dance-to-my-beat-original-mix/4859773",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_sno46EspMU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_sno46EspMU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_sno46EspMU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_sno46EspMU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_sno46EspMU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 28,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_sno46EspMU"
+        },
+        "videoOwnerChannelTitle": "DJ Clochá",
+        "videoOwnerChannelId": "UC-ullmdrXnV5a6-x4jkONDg"
+      },
+      "contentDetails": {
+        "videoId": "_sno46EspMU",
+        "videoPublishedAt": "2018-05-02T18:45:31Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "THcCvveQ-66-dDhpzxqOM2Jl9xo",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy44Mjc5REFBRUE2MTdFRDU0",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:10Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet & Nathan Barato - Unstoppable (Original Mix)",
+        "description": "Buy: http://www.beatport.com/release/unshakable/1185783",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ZZuPy5MCjQo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ZZuPy5MCjQo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ZZuPy5MCjQo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ZZuPy5MCjQo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 29,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ZZuPy5MCjQo"
+        },
+        "videoOwnerChannelTitle": "daftsoundchannel",
+        "videoOwnerChannelId": "UCXG_nWfjBJPHsIyC5zhNEhA"
+      },
+      "contentDetails": {
+        "videoId": "ZZuPy5MCjQo",
+        "videoPublishedAt": "2013-11-05T11:50:59Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "LYtttWH36oWp_ig83neNsvfo2bU",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy43NDhFRTgwOTRERTU4Rjg3",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:12Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet & Jay Lumen - It's All About Me (Cajmere Remix)",
+        "description": "Enjoy!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ivYNPCJXYCA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ivYNPCJXYCA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ivYNPCJXYCA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ivYNPCJXYCA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 30,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ivYNPCJXYCA"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "ivYNPCJXYCA",
+        "videoPublishedAt": "2014-08-18T19:16:00Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "9nQzwtUDZbFdtQZ2IoIT4syrGRM",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy41QUZGQTY5OTE4QTREQUU4",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:14Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Phil Kieran & Green Velvet - Free Yourself (Original Mix)",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Qe3Q1KJ5p9Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Qe3Q1KJ5p9Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Qe3Q1KJ5p9Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Qe3Q1KJ5p9Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 31,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Qe3Q1KJ5p9Y"
+        },
+        "videoOwnerChannelTitle": "Tekkhead78",
+        "videoOwnerChannelId": "UCalXZpH1sqOw1spoHZG6tUA"
+      },
+      "contentDetails": {
+        "videoId": "Qe3Q1KJ5p9Y",
+        "videoPublishedAt": "2011-05-27T12:30:02Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "NO4j3NZ5zjAacfiMXUgJAVtn0t8",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4zRDBDOEZDOUM0MDY5NEEz",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:15Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Abduction",
+        "description": "Abduction by Green Velvet\nOn the album Green Velvet",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/uhOc8LuAuy0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/uhOc8LuAuy0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/uhOc8LuAuy0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/uhOc8LuAuy0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 32,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "uhOc8LuAuy0"
+        },
+        "videoOwnerChannelTitle": "Brian Wright",
+        "videoOwnerChannelId": "UCCiQZrXzAZEjqK8Qs5QYBxQ"
+      },
+      "contentDetails": {
+        "videoId": "uhOc8LuAuy0",
+        "videoPublishedAt": "2011-10-09T23:22:40Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "MFSi3AQLGy9Fyqm-Ay2D9h5MqjU",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5CMEQ2Mjk5NTc3NDZFRUNB",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:16Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - UFOs",
+        "description": "http://www.discogs.com/Green-Velvet-Walk-In-Love/release/474603\n\nLabel: Relief Records -- RR2025-2 \nFormat: CD, Album \nCountry: US \nReleased: Jun 2005 \nGenre: Electronic\nStyle: House, Techno, Electro",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vr5eP3DR3K8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vr5eP3DR3K8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vr5eP3DR3K8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 33,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "vr5eP3DR3K8"
+        },
+        "videoOwnerChannelTitle": "TheRealTechnoShit",
+        "videoOwnerChannelId": "UCSnSmOXlDPjMsQuoCdhmvhw"
+      },
+      "contentDetails": {
+        "videoId": "vr5eP3DR3K8",
+        "videoPublishedAt": "2012-09-14T01:55:27Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "zTzktSfXypMh5VJWGC81qz1VLdc",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy42MTI4Njc2QjM1RjU1MjlG",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:19Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Technasia & Green Velvet - Suga (Original Mix)",
+        "description": "Technasia & Green Velvet - Suga (Original Mix) \nDownload on iTunes - http://po.st/iSuga\nSubscribe for more: http://smarturl.it/MOSAUYT\n\n\n\n\nhttp://www.facebook.com/MinistryofSou...\nhttps://soundcloud.com/ministryofsoun...\n\nWelcome to the official TMRW Music YouTube channel, where we bring you the biggest dance hits first from Hussle Recordings, Downright Music, Astrx and more. If you like what you see, don't forget to Subscribe for more: https://TMRW.lnk.to/YouTube\n\nFollow us online:\nhttp://www.tmrw.com.au\nhttp://open.spotify.com/user/husslerecordings\nhttp://www.facebook.com/musictmrw\nhttp://instagram.com/tmrw_music",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9ZS7VG45pBg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9ZS7VG45pBg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9ZS7VG45pBg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9ZS7VG45pBg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9ZS7VG45pBg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 34,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "9ZS7VG45pBg"
+        },
+        "videoOwnerChannelTitle": "TMRW Music",
+        "videoOwnerChannelId": "UCuED6By6MiMj4Zv7P7Zq3Og"
+      },
+      "contentDetails": {
+        "videoId": "9ZS7VG45pBg",
+        "videoPublishedAt": "2015-10-29T20:00:01Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "fNvQwxLD724DnBLCZcBRg7cwcJA",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy45RjNFMDhGQ0Q2RkFCQTc1",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:31Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Stormy Weather",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1U6KqRj54Lg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1U6KqRj54Lg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1U6KqRj54Lg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/1U6KqRj54Lg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/1U6KqRj54Lg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 35,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "1U6KqRj54Lg"
+        },
+        "videoOwnerChannelTitle": "TheRealTechnoShit",
+        "videoOwnerChannelId": "UCSnSmOXlDPjMsQuoCdhmvhw"
+      },
+      "contentDetails": {
+        "videoId": "1U6KqRj54Lg",
+        "videoPublishedAt": "2016-10-23T15:29:28Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "YB6AFre9xQJNDyloCIAQheAnFsY",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy40QTA3NTU2RkM1QzlCMzYx",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:00:41Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet \"Flash\"(Jamie Jones remix)",
+        "description": "www.facebook.com/reliefrecords\r\nNew Green Velvet Flash remix by Jamie Jones\r\n\r\nOnly on Beatport:\r\nhttps://www.beatport.com/en-US/html/content/release/detail/315015/Flash%20Remixes",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kq1UVpVgHmA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kq1UVpVgHmA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kq1UVpVgHmA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kq1UVpVgHmA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kq1UVpVgHmA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 36,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "kq1UVpVgHmA"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "kq1UVpVgHmA",
+        "videoPublishedAt": "2010-12-16T23:44:48Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "nOSg0uwrgwyK0ZHW6-AaNIZsZnc",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5BRjJDODk5REM0NjkzMUIy",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:01:10Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet \"Flash\" (Nicky Romero remix)",
+        "description": "www.facebook.com/reliefrecords\r\nNew Green Velvet Flash remix by Nicky Romero\r\n\r\nOnly on Beatport:\r\nhttps://www.beatport.com/en-US/html/content/release/detail/315015/Flash%20Remixes",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TXuUmb-UsYY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TXuUmb-UsYY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TXuUmb-UsYY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TXuUmb-UsYY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TXuUmb-UsYY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 37,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "TXuUmb-UsYY"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "TXuUmb-UsYY",
+        "videoPublishedAt": "2010-12-17T01:52:15Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "JShu5Z2vHTbWpn6ZaYSdZ4xqU8s",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4xOTEzQzhBQzU3MDNDNjcz",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:01:13Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Preacher Man (2012 Remix)",
+        "description": "Green Velvet reworks 1993 classic",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lbvUTJRYkSU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lbvUTJRYkSU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lbvUTJRYkSU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lbvUTJRYkSU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 38,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "lbvUTJRYkSU"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "lbvUTJRYkSU",
+        "videoPublishedAt": "2012-06-06T17:08:32Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "SRNcJCWkxBeXgmpkkugB8RQbAIk",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy5GNDg1Njc1QzZERjlFRjE5",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:01:18Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet - Bigger Than Prince (Original Mix)",
+        "description": "* Artists/s: Green Velvet -- Bigger Than Prince (Original Mix)\n* Release-Date: 2013-04-08 (Beatport)\n* Label: Circus Recordings\n* Genre: Indie/Nu-Disco\n* Beatport: http://www.beatport.com/track/bigger-than-prince-original-mix/4257415 \n* Facebook: https://www.facebook.com/GreenVelvetFanpage \n\n* Picture: http://sangredeltoro.tumblr.com/post/43314782959\n\n------------------------------------------------------------------------------\n\n** (Info) Copyright Infrigement:**\nOBS! We do not own any of these tracks, all tracks are reserved for the producers of these tracks.  If the people behind the track/s ask us to move the material we will do it immediately!\n\nIf you like what you hear please support the owners of the tracks by purchase their material\n\n------------------------------------------------------------------------------\n\n* E-mail: pontussone@gmail.com\n* Soundcloud (pontussONe): http://soundcloud.com/pontussoneoffical \n\n//pontussONe",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/T8lShfBVN3U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/T8lShfBVN3U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/T8lShfBVN3U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/T8lShfBVN3U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 39,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "T8lShfBVN3U"
+        },
+        "videoOwnerChannelTitle": "pontussONe",
+        "videoOwnerChannelId": "UCmODgoSE_4b2sxu3Ytmygkg"
+      },
+      "contentDetails": {
+        "videoId": "T8lShfBVN3U",
+        "videoPublishedAt": "2013-04-22T20:52:18Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "nMJ-o3fVWLmZmsWd3vAsgdDwKug",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy4zQzFBN0RGNzNFREFCMjBE",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:01:23Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Patrick Topping & Green Velvet  - When Is Now (Original Mix)",
+        "description": "Now Available",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/DFlaCVFijgM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/DFlaCVFijgM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/DFlaCVFijgM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/DFlaCVFijgM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 40,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "DFlaCVFijgM"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "DFlaCVFijgM",
+        "videoPublishedAt": "2015-12-03T22:35:20Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "8eh4DrhDKkcCyyWjqkwXkxMP6b0",
+      "id": "UExMOVBhcmZhNkRBQldCeVczR3Y1cXJwZWtmNkVnMUc3cy45NkVENTkxRDdCQUFBMDY4",
+      "snippet": {
+        "publishedAt": "2023-10-03T07:01:26Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "Green Velvet & Craig Williams - Paradise",
+        "description": "NOW AVAILABLE ON BEATPORT\n\n20 Years and not just going strong but...UNSHAKABLE\n\nGreen Velvet is both legendary and current.\n\nReach back with him and you will find La La Land...Shake and Pop...Flash.\n\nListen today and you will hear...Lazer Beams...Millie Vanillie...Bigger Than Prince.\n\nWith this new album your tomorrows will be filled with new beats... Robots...Stronger...Dance To My Beat.\n\n\nGreen Velvet clearly wants to say a heartfelt THANK YOU to his fans....to those who discovered his sound 20 years ago...with his first release \"Preacher Man\" and never left...and to those who walked into the club...dropped by the festival tent...last week and found one of their new favorite artist. Because of each of you, Green Velvet and Relief Records are still going strong and bringing great beats to our fans...Thank YOU!!!\n\nHe wants to say thank you for being unshakable...for staying true to the genre of techno ...and exploring with him the many sides of the sound. He wants to thank you for not just following him and his journey but helping him grow...helping him introduce you to artist...like...Boo Williams, Paul Johnson, DJ Sneak, Gene Farris, Nicky Romero and Harvard Bass to name a few. \n\nMost of the beats you hear on this album may be new but the innovation...the richness of the sound...the collaborations...are all a part of his trademark...part of what makes Green Velvet who he is and who he will always be. \n \nThe green mohawk and sunglasses may be what you see when he stands in front of you, but close your eyes and his sound is even more distinctive than his look...he is recognizable by the way he makes you feel.\n\nChicago is his home, where he began, but the world stage is where he lives...because that is where you are. Whether you are in Africa, Antarctica Asia, Australia Europe, North or South America, ...Green Velvet is just as at home there because you welcome him with open arms...jamming with him day or night.\n\nOn this album, he will introduce you, yet again, to new sounds and new artist. Three of the new artist competed in a world wide contest for a spot on this release...and he is so proud to bring them and their sound to you...He brings to you: Saso Recyd of Bitola Macedonia, BOOOOX (Maxime Boiron)...born in France and now living in Vietnam, and Zcarab (Thomas Hughes) of Winter Park, FL.\n\nIn this journey of life, Green Velvet wants you to stay strong...find your own beat...never let negative people or situations dampen your spirit...be positive about who you are and your gifts...know that love conquers all!!!!!\n\nWith all the moving and shaking in the industry and life...Green Velvet through the strength of God still remains...UNSHAKABLE!!!!!!! \n\n\"WHAT CANNOT BE SHAKEN WILL REMAIN\"",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aPQR3xleBjM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aPQR3xleBjM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aPQR3xleBjM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aPQR3xleBjM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "playlistId": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+        "position": 41,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "aPQR3xleBjM"
+        },
+        "videoOwnerChannelTitle": "Green Velvet",
+        "videoOwnerChannelId": "UCTQqrOsFi1Rxta5R9mpbX3g"
+      },
+      "contentDetails": {
+        "videoId": "aPQR3xleBjM",
+        "videoPublishedAt": "2013-11-04T17:52:51Z"
+      },
+      "status": {
+        "privacyStatus": "public"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 42,
+    "resultsPerPage": 50
+  }
+}

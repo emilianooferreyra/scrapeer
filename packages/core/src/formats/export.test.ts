@@ -110,3 +110,18 @@ describe("partialNotice", () => {
     );
   });
 });
+
+describe("a track without a title", () => {
+  it("is named by its artist alone, or untitled", () => {
+    if (album.kind !== "collection") throw new Error("bad fixture");
+    const first = album.page.items[0];
+    if (first === undefined) throw new Error("bad fixture");
+    const id8 = first.id.slice(0, 8);
+    const titled = (artist: string | null): Resource => ({
+      kind: "track",
+      track: { ...first, artist, title: null },
+    });
+    expect(exportResource(titled("Radiohead"), "csv").name).toBe(`Radiohead (${id8}).csv`);
+    expect(exportResource(titled(null), "csv").name).toBe(`untitled (${id8}).csv`);
+  });
+});

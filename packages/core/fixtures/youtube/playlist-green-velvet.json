@@ -1,0 +1,56 @@
+{
+  "kind": "youtube#playlistListResponse",
+  "etag": "DDP1RlMjTsohzeLgCLuKjHMEzCM",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#playlist",
+      "etag": "2e_J0Ar_xUnE7BwSJ-xs9O7IQRs",
+      "id": "PLL9Parfa6DABWByW3Gv5qrpekf6Eg1G7s",
+      "snippet": {
+        "publishedAt": "2023-10-03T06:59:21.147286Z",
+        "channelId": "UC000000000000000000000x",
+        "title": "The Chapters of Green Velvet",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/D7-DIrje0Fw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Playlist Owner",
+        "localized": {
+          "title": "The Chapters of Green Velvet",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "itemCount": 42
+      }
+    }
+  ]
+}

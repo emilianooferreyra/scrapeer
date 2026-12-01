@@ -69,7 +69,7 @@ describe("createScrapeer().resolve", () => {
       error: {
         kind: "unsupported",
         message:
-          "For now only MusicBrainz release or recording links and YouTube video links work.",
+          "For now only MusicBrainz release or recording links and YouTube video or playlist links work.",
       },
     });
     expect(get).not.toHaveBeenCalled();
@@ -222,6 +222,7 @@ describe("SOURCES", () => {
       "https://music.youtube.com/watch?list=RD1&v=dQw4w9WgXcQ",
       "https://www.youtube.com/@RickAstleyYT",
       "https://www.youtube.com/playlist?list=PL590L5WQmH8fJ54F369BLDSqIwcs-TCfs",
+      "https://www.youtube.com/playlist/?list=PL590L5WQmH8fJ54F369BLDSqIwcs-TCfs",
     ];
     expect(links.map(hinted)).toStrictEqual(links.map(routed));
     expect(links.map(hinted)).toStrictEqual([
@@ -233,7 +234,8 @@ describe("SOURCES", () => {
       "youtube",
       "youtube",
       null,
-      null,
+      "youtube",
+      "youtube",
     ]);
   });
 

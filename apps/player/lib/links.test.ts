@@ -12,7 +12,7 @@ describe('detectSource', () => {
     ['https://youtu.be/dQw4w9WgXcQ', 'YouTube'],
     ['https://www.YouTube.com/watch?v=dQw4w9WgXcQ', 'YouTube'],
     ['https://www.youtube.com/@RickAstleyYT', null],
-    ['https://www.youtube.com/playlist?list=PL590L5WQmH8fJ54F369BLDSqIwcs-TCfs', null],
+    ['https://www.youtube.com/playlist?list=PL590L5WQmH8fJ54F369BLDSqIwcs-TCfs', 'YouTube'],
     ['https://musicbrainz.org/release/x', null],
     ['https://example.com/release/x', null],
     ['https://youtube.com.evil.com/watch?v=dQw4w9WgXcQ', null],
